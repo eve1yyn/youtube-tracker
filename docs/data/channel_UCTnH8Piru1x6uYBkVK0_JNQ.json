@@ -834,6 +834,13 @@
       "subscriberCount": 8620,
       "totalViewCount": 7111232,
       "videoCount": 213
+    },
+    {
+      "date": "2026-11-29",
+      "title": "알밤로그",
+      "subscriberCount": 8640,
+      "totalViewCount": 7127377,
+      "videoCount": 214
     }
   ],
   "videos": [
@@ -843,8 +850,8 @@
       "publishedAt": "2026-11-07T11:02:18Z",
       "durationSeconds": 58,
       "isShort": true,
-      "likeRate": 3.57379219060225,
-      "commentRate": 0.03309066843150232,
+      "likeRate": 3.5070468698787285,
+      "commentRate": 0.03277613897082924,
       "dailyStats": [
         {
           "date": "2026-11-08",
@@ -1032,6 +1039,15 @@
           "publishedAt": "2026-11-07T11:02:18Z",
           "viewCount": 3022,
           "likeCount": 108,
+          "commentCount": 1,
+          "durationSeconds": 58
+        },
+        {
+          "date": "2026-11-29",
+          "title": "효과 없음 절대 안먹는 여자의 효과 좋은 찐템 영양제 Best5",
+          "publishedAt": "2026-11-07T11:02:18Z",
+          "viewCount": 3051,
+          "likeCount": 107,
           "commentCount": 1,
           "durationSeconds": 58
         }
@@ -1620,8 +1636,8 @@
       "publishedAt": "2026-11-05T11:00:55Z",
       "durationSeconds": 51,
       "isShort": true,
-      "likeRate": 1.4177215189873418,
-      "commentRate": 0.05063291139240507,
+      "likeRate": 1.341948310139165,
+      "commentRate": 0.049701789264413515,
       "dailyStats": [
         {
           "date": "2026-11-06",
@@ -1827,6 +1843,15 @@
           "publishedAt": "2026-11-05T11:00:55Z",
           "viewCount": 1975,
           "likeCount": 28,
+          "commentCount": 1,
+          "durationSeconds": 51
+        },
+        {
+          "date": "2026-11-29",
+          "title": "화장품에 수 억 쓴 여자의 각질 없는 애기 발 만드는 법🌷",
+          "publishedAt": "2026-11-05T11:00:55Z",
+          "viewCount": 2012,
+          "likeCount": 27,
           "commentCount": 1,
           "durationSeconds": 51
         }
@@ -3574,6 +3599,27 @@
       }
     },
     {
+      "videoId": "AJ9QdATFq6I",
+      "title": "양치 덕후의 충치, 입냄새 잡는 칫솔 추천 BEST 3🌷",
+      "publishedAt": "2026-11-28T11:01:18Z",
+      "durationSeconds": 44,
+      "isShort": true,
+      "likeRate": 2.5570145127850727,
+      "commentRate": 0.03455425017277125,
+      "dailyStats": [
+        {
+          "date": "2026-11-29",
+          "title": "양치 덕후의 충치, 입냄새 잡는 칫솔 추천 BEST 3🌷",
+          "publishedAt": "2026-11-28T11:01:18Z",
+          "viewCount": 2894,
+          "likeCount": 74,
+          "commentCount": 1,
+          "durationSeconds": 44
+        }
+      ],
+      "thumbnailFeatures": null
+    },
+    {
       "videoId": "AWSpVMDiAI0",
       "title": "한국엔 절대 없는 일본 화장품 중 이게 제일 신기해요🥰",
       "publishedAt": "2026-10-20T11:02:47Z",
@@ -3861,8 +3907,8 @@
       "publishedAt": "2026-11-26T11:00:35Z",
       "durationSeconds": 50,
       "isShort": true,
-      "likeRate": 1.6937191249117856,
-      "commentRate": 0.2117148906139732,
+      "likeRate": 1.5625,
+      "commentRate": 0.1953125,
       "dailyStats": [
         {
           "date": "2026-11-27",
@@ -3881,6 +3927,15 @@
           "likeCount": 24,
           "commentCount": 3,
           "durationSeconds": 50
+        },
+        {
+          "date": "2026-11-29",
+          "title": "겨울 속건조 꽉 잡는 보습템 Best4",
+          "publishedAt": "2026-11-26T11:00:35Z",
+          "viewCount": 1536,
+          "likeCount": 24,
+          "commentCount": 3,
+          "durationSeconds": 50
         }
       ],
       "thumbnailFeatures": null
@@ -3891,8 +3946,8 @@
       "publishedAt": "2026-11-24T11:01:04Z",
       "durationSeconds": 60,
       "isShort": true,
-      "likeRate": 1.2208067940552019,
-      "commentRate": 0.10615711252653928,
+      "likeRate": 1.2006003001500751,
+      "commentRate": 0.10005002501250625,
       "dailyStats": [
         {
           "date": "2026-11-25",
@@ -3929,6 +3984,15 @@
           "likeCount": 23,
           "commentCount": 2,
           "durationSeconds": 60
+        },
+        {
+          "date": "2026-11-29",
+          "title": "화장품에 수 억 쓴 언니 집에 물건 훔치러 간 언미새 동생 브이로그🌷",
+          "publishedAt": "2026-11-24T11:01:04Z",
+          "viewCount": 1999,
+          "likeCount": 24,
+          "commentCount": 2,
+          "durationSeconds": 60
         }
       ],
       "thumbnailFeatures": null
@@ -3939,7 +4003,7 @@
       "publishedAt": "2026-11-11T11:01:07Z",
       "durationSeconds": 57,
       "isShort": true,
-      "likeRate": 0.6032171581769437,
+      "likeRate": 0.5277044854881267,
       "commentRate": 0,
       "dailyStats": [
         {
@@ -4092,6 +4156,15 @@
           "publishedAt": "2026-11-11T11:01:07Z",
           "viewCount": 1492,
           "likeCount": 9,
+          "commentCount": 0,
+          "durationSeconds": 57
+        },
+        {
+          "date": "2026-11-29",
+          "title": "GPT가 시킨대로 해 본 여행 공주 1박 2일 Vlog💜",
+          "publishedAt": "2026-11-11T11:01:07Z",
+          "viewCount": 1516,
+          "likeCount": 8,
           "commentCount": 0,
           "durationSeconds": 57
         }
@@ -5385,8 +5458,8 @@
       "publishedAt": "2026-11-14T11:00:35Z",
       "durationSeconds": 60,
       "isShort": true,
-      "likeRate": 2.1473684210526316,
-      "commentRate": 0.12631578947368421,
+      "likeRate": 2.0746887966804977,
+      "commentRate": 0.12448132780082986,
       "dailyStats": [
         {
           "date": "2026-11-15",
@@ -5511,6 +5584,15 @@
           "publishedAt": "2026-11-14T11:00:35Z",
           "viewCount": 2375,
           "likeCount": 51,
+          "commentCount": 3,
+          "durationSeconds": 60
+        },
+        {
+          "date": "2026-11-29",
+          "title": "한번만 써도 피부 좋아지는 고능한 마스크팩 추천 Best3 💜",
+          "publishedAt": "2026-11-14T11:00:35Z",
+          "viewCount": 2410,
+          "likeCount": 50,
           "commentCount": 3,
           "durationSeconds": 60
         }
@@ -7287,8 +7369,8 @@
       "publishedAt": "2026-11-21T11:00:44Z",
       "durationSeconds": 53,
       "isShort": true,
-      "likeRate": 0.669525433995951,
-      "commentRate": 0.019129298114170027,
+      "likeRate": 0.6558320585250594,
+      "commentRate": 0.019690107992669223,
       "dailyStats": [
         {
           "date": "2026-11-22",
@@ -7351,6 +7433,15 @@
           "viewCount": 62731,
           "likeCount": 420,
           "commentCount": 12,
+          "durationSeconds": 53
+        },
+        {
+          "date": "2026-11-29",
+          "title": "일본가면 꼭 사야하는 강추 아이템 best3 💜",
+          "publishedAt": "2026-11-21T11:00:44Z",
+          "viewCount": 66023,
+          "likeCount": 433,
+          "commentCount": 13,
           "durationSeconds": 53
         }
       ],
@@ -10386,8 +10477,8 @@
       "publishedAt": "2026-11-12T11:01:19Z",
       "durationSeconds": 58,
       "isShort": true,
-      "likeRate": 1.691948658109685,
-      "commentRate": 0.038895371450797356,
+      "likeRate": 1.6761904761904762,
+      "commentRate": 0.0380952380952381,
       "dailyStats": [
         {
           "date": "2026-11-13",
@@ -10530,6 +10621,15 @@
           "publishedAt": "2026-11-12T11:01:19Z",
           "viewCount": 5142,
           "likeCount": 87,
+          "commentCount": 2,
+          "durationSeconds": 58
+        },
+        {
+          "date": "2026-11-29",
+          "title": "비싸지만 돈 값하는 백화점 화장품 Best5💜",
+          "publishedAt": "2026-11-12T11:01:19Z",
+          "viewCount": 5250,
+          "likeCount": 88,
           "commentCount": 2,
           "durationSeconds": 58
         }
@@ -11493,7 +11593,7 @@
       "publishedAt": "2026-10-31T11:00:57Z",
       "durationSeconds": 49,
       "isShort": true,
-      "likeRate": 2.3309352517985613,
+      "likeRate": 2.2857142857142856,
       "commentRate": 0,
       "dailyStats": [
         {
@@ -11745,6 +11845,15 @@
           "publishedAt": "2026-10-31T11:00:57Z",
           "viewCount": 3475,
           "likeCount": 81,
+          "commentCount": 0,
+          "durationSeconds": 49
+        },
+        {
+          "date": "2026-11-29",
+          "title": "화장품에 수 억 쓴 여자의 따라 쓰면 무조건 윤기나는 목욕템 Best3 🌷",
+          "publishedAt": "2026-10-31T11:00:57Z",
+          "viewCount": 3500,
+          "likeCount": 80,
           "commentCount": 0,
           "durationSeconds": 49
         }
@@ -14040,8 +14149,8 @@
       "publishedAt": "2026-11-16T09:09:37Z",
       "durationSeconds": 374,
       "isShort": false,
-      "likeRate": 1.0368663594470047,
-      "commentRate": 0.3456221198156682,
+      "likeRate": 1.0169491525423728,
+      "commentRate": 0.4519774011299435,
       "dailyStats": [
         {
           "date": "2026-11-17",
@@ -14149,6 +14258,15 @@
           "viewCount": 868,
           "likeCount": 9,
           "commentCount": 3,
+          "durationSeconds": 374
+        },
+        {
+          "date": "2026-11-29",
+          "title": "30대 여자 요즘 필수템 소개 | 마니스 비타민 C, 로킷 아메리카 바이오해커 NMN, 옵티박, 쥬베룩, 트루타월 사우나모자",
+          "publishedAt": "2026-11-16T09:09:37Z",
+          "viewCount": 885,
+          "likeCount": 9,
+          "commentCount": 4,
           "durationSeconds": 374
         }
       ],
@@ -16401,8 +16519,8 @@
       "publishedAt": "2026-11-02T11:01:01Z",
       "durationSeconds": 54,
       "isShort": true,
-      "likeRate": 1.295731707317073,
-      "commentRate": 0.12703252032520324,
+      "likeRate": 1.2475538160469666,
+      "commentRate": 0.1223091976516634,
       "dailyStats": [
         {
           "date": "2026-11-03",
@@ -16637,6 +16755,15 @@
           "likeCount": 51,
           "commentCount": 5,
           "durationSeconds": 54
+        },
+        {
+          "date": "2026-11-29",
+          "title": "헤어케어에 수 억 쓴 여자의 가을, 겨울 탈모 샴푸 추천Best3 🌷",
+          "publishedAt": "2026-11-02T11:01:01Z",
+          "viewCount": 4088,
+          "likeCount": 51,
+          "commentCount": 5,
+          "durationSeconds": 54
         }
       ],
       "thumbnailFeatures": null
@@ -16647,8 +16774,8 @@
       "publishedAt": "2026-11-18T11:01:21Z",
       "durationSeconds": 43,
       "isShort": true,
-      "likeRate": 0.6274301873453517,
-      "commentRate": 0.02651113467656416,
+      "likeRate": 0.6258573388203018,
+      "commentRate": 0.0257201646090535,
       "dailyStats": [
         {
           "date": "2026-11-19",
@@ -16739,6 +16866,15 @@
           "likeCount": 71,
           "commentCount": 3,
           "durationSeconds": 43
+        },
+        {
+          "date": "2026-11-29",
+          "title": "샤넬에서 지금 당장 사야 하는 아이템!!!❤️",
+          "publishedAt": "2026-11-18T11:01:21Z",
+          "viewCount": 11664,
+          "likeCount": 73,
+          "commentCount": 3,
+          "durationSeconds": 43
         }
       ],
       "thumbnailFeatures": null
@@ -16749,8 +16885,8 @@
       "publishedAt": "2026-11-01T13:48:10Z",
       "durationSeconds": 54,
       "isShort": true,
-      "likeRate": 1.4006514657980456,
-      "commentRate": 0.09771986970684039,
+      "likeRate": 1.3526570048309179,
+      "commentRate": 0.0966183574879227,
       "dailyStats": [
         {
           "date": "2026-11-02",
@@ -16992,6 +17128,15 @@
           "publishedAt": "2026-11-01T13:48:10Z",
           "viewCount": 3070,
           "likeCount": 43,
+          "commentCount": 3,
+          "durationSeconds": 54
+        },
+        {
+          "date": "2026-11-29",
+          "title": "가을 겨울엔 하루 두 번 머리 감으면 진짜 큰 일나요🥺",
+          "publishedAt": "2026-11-01T13:48:10Z",
+          "viewCount": 3105,
+          "likeCount": 42,
           "commentCount": 3,
           "durationSeconds": 54
         }

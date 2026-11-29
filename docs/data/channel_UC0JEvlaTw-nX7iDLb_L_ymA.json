@@ -834,6 +834,13 @@
       "subscriberCount": 114000,
       "totalViewCount": 18275910,
       "videoCount": 75
+    },
+    {
+      "date": "2026-11-29",
+      "title": "아임지현 Jihyun",
+      "subscriberCount": 114000,
+      "totalViewCount": 18344124,
+      "videoCount": 75
     }
   ],
   "videos": [
@@ -1416,8 +1423,8 @@
       "publishedAt": "2026-10-30T10:00:12Z",
       "durationSeconds": 56,
       "isShort": true,
-      "likeRate": 1.2077395628735008,
-      "commentRate": 0.03343223703456057,
+      "likeRate": 1.2043172063174563,
+      "commentRate": 0.03333750052089845,
       "dailyStats": [
         {
           "date": "2026-10-31",
@@ -1676,6 +1683,15 @@
           "title": "시원한 맥주 한잔 하겠습니다",
           "publishedAt": "2026-10-30T10:00:12Z",
           "viewCount": 23929,
+          "likeCount": 289,
+          "commentCount": 8,
+          "durationSeconds": 56
+        },
+        {
+          "date": "2026-11-29",
+          "title": "시원한 맥주 한잔 하겠습니다",
+          "publishedAt": "2026-10-30T10:00:12Z",
+          "viewCount": 23997,
           "likeCount": 289,
           "commentCount": 8,
           "durationSeconds": 56
@@ -2031,8 +2047,8 @@
       "publishedAt": "2026-10-31T09:00:12Z",
       "durationSeconds": 53,
       "isShort": true,
-      "likeRate": 0.691256634629178,
-      "commentRate": 0.018828001721417298,
+      "likeRate": 0.6895142301164888,
+      "commentRate": 0.01865953457789467,
       "dailyStats": [
         {
           "date": "2026-11-01",
@@ -2283,6 +2299,15 @@
           "publishedAt": "2026-10-31T09:00:12Z",
           "viewCount": 111536,
           "likeCount": 771,
+          "commentCount": 21,
+          "durationSeconds": 53
+        },
+        {
+          "date": "2026-11-29",
+          "title": "진원 - 고칠게 🥢",
+          "publishedAt": "2026-10-31T09:00:12Z",
+          "viewCount": 112543,
+          "likeCount": 776,
           "commentCount": 21,
           "durationSeconds": 53
         }
@@ -4878,8 +4903,8 @@
       "publishedAt": "2026-11-07T09:00:10Z",
       "durationSeconds": 1533,
       "isShort": false,
-      "likeRate": 0.7111800382176189,
-      "commentRate": 0.14788556869478525,
+      "likeRate": 0.7123554150617025,
+      "commentRate": 0.14755538853489103,
       "dailyStats": [
         {
           "date": "2026-11-08",
@@ -5067,6 +5092,15 @@
           "publishedAt": "2026-11-07T09:00:10Z",
           "viewCount": 180545,
           "likeCount": 1284,
+          "commentCount": 267,
+          "durationSeconds": 1533
+        },
+        {
+          "date": "2026-11-29",
+          "title": "오랜만에 배우로 돌아갑니다.. Vlog | 송이들 만날 준비 🌹[SUB]",
+          "publishedAt": "2026-11-07T09:00:10Z",
+          "viewCount": 180949,
+          "likeCount": 1289,
           "commentCount": 267,
           "durationSeconds": 1533
         }
@@ -6039,8 +6073,8 @@
       "publishedAt": "2026-11-12T09:00:25Z",
       "durationSeconds": 67,
       "isShort": true,
-      "likeRate": 1.072309736192826,
-      "commentRate": 0.03795786676788764,
+      "likeRate": 1.0673467460092567,
+      "commentRate": 0.03778218569944271,
       "dailyStats": [
         {
           "date": "2026-11-13",
@@ -6182,6 +6216,15 @@
           "title": "마음이 떨리네요... (매우요)",
           "publishedAt": "2026-11-12T09:00:25Z",
           "viewCount": 21076,
+          "likeCount": 226,
+          "commentCount": 8,
+          "durationSeconds": 67
+        },
+        {
+          "date": "2026-11-29",
+          "title": "마음이 떨리네요... (매우요)",
+          "publishedAt": "2026-11-12T09:00:25Z",
+          "viewCount": 21174,
           "likeCount": 226,
           "commentCount": 8,
           "durationSeconds": 67
@@ -7764,8 +7807,8 @@
       "publishedAt": "2026-11-17T09:00:17Z",
       "durationSeconds": 1393,
       "isShort": false,
-      "likeRate": 0.8524312141566064,
-      "commentRate": 0.21199205587664294,
+      "likeRate": 0.8520526723470179,
+      "commentRate": 0.21024676330640701,
       "dailyStats": [
         {
           "date": "2026-11-18",
@@ -7865,6 +7908,15 @@
           "likeCount": 764,
           "commentCount": 190,
           "durationSeconds": 1393
+        },
+        {
+          "date": "2026-11-29",
+          "title": "화장하고 옷입고 출근하고 윤녕이도 만나는 어른이 여자 Vlog [SUB]",
+          "publishedAt": "2026-11-17T09:00:17Z",
+          "viewCount": 90370,
+          "likeCount": 770,
+          "commentCount": 190,
+          "durationSeconds": 1393
         }
       ],
       "thumbnailFeatures": null
@@ -7875,8 +7927,8 @@
       "publishedAt": "2026-11-23T10:30:12Z",
       "durationSeconds": 31,
       "isShort": true,
-      "likeRate": 0.4846230923385232,
-      "commentRate": 0.0028903961769693232,
+      "likeRate": 0.4778588986315442,
+      "commentRate": 0.00275158674835822,
       "dailyStats": [
         {
           "date": "2026-11-24",
@@ -7920,6 +7972,15 @@
           "publishedAt": "2026-11-23T10:30:12Z",
           "viewCount": 103792,
           "likeCount": 503,
+          "commentCount": 3,
+          "durationSeconds": 31
+        },
+        {
+          "date": "2026-11-29",
+          "title": "지난 날들에 대한 반성이랄까..? #아임지현",
+          "publishedAt": "2026-11-23T10:30:12Z",
+          "viewCount": 109028,
+          "likeCount": 521,
           "commentCount": 3,
           "durationSeconds": 31
         }
@@ -8340,8 +8401,8 @@
       "publishedAt": "2026-11-16T09:00:15Z",
       "durationSeconds": 14,
       "isShort": true,
-      "likeRate": 1.4082093176040447,
-      "commentRate": 0.04855894198634637,
+      "likeRate": 1.4021994176349193,
+      "commentRate": 0.0480592542334549,
       "dailyStats": [
         {
           "date": "2026-11-17",
@@ -8448,6 +8509,15 @@
           "publishedAt": "2026-11-16T09:00:15Z",
           "viewCount": 35009,
           "likeCount": 493,
+          "commentCount": 17,
+          "durationSeconds": 14
+        },
+        {
+          "date": "2026-11-29",
+          "title": "포토부스에서 영상(만) 잘 찍고 온 사람 🙋🏻‍♀️.. #photobooth",
+          "publishedAt": "2026-11-16T09:00:15Z",
+          "viewCount": 35373,
+          "likeCount": 496,
           "commentCount": 17,
           "durationSeconds": 14
         }
@@ -8709,8 +8779,8 @@
       "publishedAt": "2026-11-24T11:08:49Z",
       "durationSeconds": 20,
       "isShort": true,
-      "likeRate": 0.6600623576498684,
-      "commentRate": 0.00884505671892621,
+      "likeRate": 0.6264597601045089,
+      "commentRate": 0.007917342939709433,
       "dailyStats": [
         {
           "date": "2026-11-25",
@@ -8745,6 +8815,15 @@
           "publishedAt": "2026-11-24T11:08:49Z",
           "viewCount": 90446,
           "likeCount": 597,
+          "commentCount": 8,
+          "durationSeconds": 20
+        },
+        {
+          "date": "2026-11-29",
+          "title": "어른여자 사랑해 (제니도 사랑해)",
+          "publishedAt": "2026-11-24T11:08:49Z",
+          "viewCount": 101044,
+          "likeCount": 633,
           "commentCount": 8,
           "durationSeconds": 20
         }
@@ -9977,12 +10056,12 @@
     },
     {
       "videoId": "k6Kjbf4iBas",
-      "title": "여자들의.. 우정이란? 👩🏻‍❤️‍💋‍👩🏻 | 다시 돌아온 도쿄 Vlog🗼",
+      "title": "여자들의.. 우정이란? 👩🏻‍❤️‍💋‍👩🏻 | 다시 돌아온 도쿄 Vlog🗼[SUB]",
       "publishedAt": "2026-11-27T09:00:10Z",
       "durationSeconds": 1784,
       "isShort": false,
-      "likeRate": 0.9724224669468389,
-      "commentRate": 0.4816098653332925,
+      "likeRate": 0.8221179569494176,
+      "commentRate": 0.3796765032720089,
       "dailyStats": [
         {
           "date": "2026-11-28",
@@ -9991,6 +10070,15 @@
           "viewCount": 65198,
           "likeCount": 634,
           "commentCount": 314,
+          "durationSeconds": 1784
+        },
+        {
+          "date": "2026-11-29",
+          "title": "여자들의.. 우정이란? 👩🏻‍❤️‍💋‍👩🏻 | 다시 돌아온 도쿄 Vlog🗼[SUB]",
+          "publishedAt": "2026-11-27T09:00:10Z",
+          "viewCount": 97188,
+          "likeCount": 799,
+          "commentCount": 369,
           "durationSeconds": 1784
         }
       ],
@@ -10002,8 +10090,8 @@
       "publishedAt": "2026-11-15T09:00:34Z",
       "durationSeconds": 29,
       "isShort": true,
-      "likeRate": 1.0205908683974934,
-      "commentRate": 0.07162041181736795,
+      "likeRate": 1.0008779631255487,
+      "commentRate": 0.07023705004389816,
       "dailyStats": [
         {
           "date": "2026-11-16",
@@ -10118,6 +10206,15 @@
           "title": "우리 곧 만나 💌",
           "publishedAt": "2026-11-15T09:00:34Z",
           "viewCount": 5585,
+          "likeCount": 57,
+          "commentCount": 4,
+          "durationSeconds": 29
+        },
+        {
+          "date": "2026-11-29",
+          "title": "우리 곧 만나 💌",
+          "publishedAt": "2026-11-15T09:00:34Z",
+          "viewCount": 5695,
           "likeCount": 57,
           "commentCount": 4,
           "durationSeconds": 29
@@ -10608,8 +10705,8 @@
       "publishedAt": "2026-11-01T09:00:36Z",
       "durationSeconds": 33,
       "isShort": true,
-      "likeRate": 0.9371503170458784,
-      "commentRate": 0.013987318164863856,
+      "likeRate": 0.9390980939098095,
+      "commentRate": 0.01394700139470014,
       "dailyStats": [
         {
           "date": "2026-11-02",
@@ -10853,6 +10950,15 @@
           "likeCount": 201,
           "commentCount": 3,
           "durationSeconds": 33
+        },
+        {
+          "date": "2026-11-29",
+          "title": "언니랑 살자 ㅋ",
+          "publishedAt": "2026-11-01T09:00:36Z",
+          "viewCount": 21510,
+          "likeCount": 202,
+          "commentCount": 3,
+          "durationSeconds": 33
         }
       ],
       "thumbnailFeatures": null
@@ -10863,7 +10969,7 @@
       "publishedAt": "2026-11-25T11:00:05Z",
       "durationSeconds": 14,
       "isShort": true,
-      "likeRate": 0.7531183807954813,
+      "likeRate": 0.7021713298044723,
       "commentRate": 0,
       "dailyStats": [
         {
@@ -10890,6 +10996,15 @@
           "publishedAt": "2026-11-25T11:00:05Z",
           "viewCount": 8498,
           "likeCount": 64,
+          "commentCount": 0,
+          "durationSeconds": 14
+        },
+        {
+          "date": "2026-11-29",
+          "title": "고마 중안부 팍팍 쳐주이소",
+          "publishedAt": "2026-11-25T11:00:05Z",
+          "viewCount": 9257,
+          "likeCount": 65,
           "commentCount": 0,
           "durationSeconds": 14
         }
@@ -12516,8 +12631,8 @@
       "publishedAt": "2026-11-13T09:00:23Z",
       "durationSeconds": 17,
       "isShort": true,
-      "likeRate": 0.45834300301694125,
-      "commentRate": 0.00696217219772569,
+      "likeRate": 0.451148377688662,
+      "commentRate": 0.006835581480131243,
       "dailyStats": [
         {
           "date": "2026-11-14",
@@ -12651,6 +12766,15 @@
           "publishedAt": "2026-11-13T09:00:23Z",
           "viewCount": 86180,
           "likeCount": 395,
+          "commentCount": 6,
+          "durationSeconds": 17
+        },
+        {
+          "date": "2026-11-29",
+          "title": "너 이런 언니 만나봤어?",
+          "publishedAt": "2026-11-13T09:00:23Z",
+          "viewCount": 87776,
+          "likeCount": 396,
           "commentCount": 6,
           "durationSeconds": 17
         }

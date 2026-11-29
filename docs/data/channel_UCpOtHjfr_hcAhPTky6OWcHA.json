@@ -834,6 +834,13 @@
       "subscriberCount": 1010000,
       "totalViewCount": 16542884,
       "videoCount": 210
+    },
+    {
+      "date": "2026-11-29",
+      "title": "세빈 SEBIN",
+      "subscriberCount": 1010000,
+      "totalViewCount": 16557632,
+      "videoCount": 210
     }
   ],
   "videos": [
@@ -843,8 +850,8 @@
       "publishedAt": "2026-11-10T09:47:49Z",
       "durationSeconds": 880,
       "isShort": false,
-      "likeRate": 2.1703932151117966,
-      "commentRate": 0.20817270624518117,
+      "likeRate": 2.1671469740634004,
+      "commentRate": 0.207492795389049,
       "dailyStats": [
         {
           "date": "2026-11-11",
@@ -1005,6 +1012,15 @@
           "publishedAt": "2026-11-10T09:47:49Z",
           "viewCount": 25940,
           "likeCount": 563,
+          "commentCount": 54,
+          "durationSeconds": 880
+        },
+        {
+          "date": "2026-11-29",
+          "title": "요청 많았던 청순 메이크업˚✧₊⁎ 🐰",
+          "publishedAt": "2026-11-10T09:47:49Z",
+          "viewCount": 26025,
+          "likeCount": 564,
           "commentCount": 54,
           "durationSeconds": 880
         }
@@ -5304,8 +5320,8 @@
       "publishedAt": "2026-11-01T09:44:38Z",
       "durationSeconds": 988,
       "isShort": false,
-      "likeRate": 1.916013480252944,
-      "commentRate": 0.19311598318754972,
+      "likeRate": 1.9038302355331476,
+      "commentRate": 0.19188802769207614,
       "dailyStats": [
         {
           "date": "2026-11-02",
@@ -5549,6 +5565,15 @@
           "likeCount": 506,
           "commentCount": 51,
           "durationSeconds": 988
+        },
+        {
+          "date": "2026-11-29",
+          "title": "와 이건 꼭 사야해.. 한중일 나라별 렌즈 추천🇰🇷🇨🇳🇯🇵 존예 렌즈들만 모아둠!!!",
+          "publishedAt": "2026-11-01T09:44:38Z",
+          "viewCount": 26578,
+          "likeCount": 506,
+          "commentCount": 51,
+          "durationSeconds": 988
         }
       ],
       "thumbnailFeatures": null
@@ -5559,8 +5584,8 @@
       "publishedAt": "2026-11-15T10:45:57Z",
       "durationSeconds": 1148,
       "isShort": false,
-      "likeRate": 1.5339162374735498,
-      "commentRate": 0.06787239988821016,
+      "likeRate": 1.5249693208375996,
+      "commentRate": 0.06643895042091029,
       "dailyStats": [
         {
           "date": "2026-11-16",
@@ -5678,6 +5703,15 @@
           "likeCount": 1921,
           "commentCount": 85,
           "durationSeconds": 1148
+        },
+        {
+          "date": "2026-11-29",
+          "title": "새 집 미리 공개 🏠 이사집 보러 갔다가 운동하고 혼밥해먹는 자취생의 일상",
+          "publishedAt": "2026-11-15T10:45:57Z",
+          "viewCount": 127937,
+          "likeCount": 1951,
+          "commentCount": 85,
+          "durationSeconds": 1148
         }
       ],
       "thumbnailFeatures": null
@@ -5688,8 +5722,8 @@
       "publishedAt": "2026-11-22T10:00:12Z",
       "durationSeconds": 970,
       "isShort": false,
-      "likeRate": 2.27757687383482,
-      "commentRate": 0.11904494508209609,
+      "likeRate": 2.2496528982992015,
+      "commentRate": 0.11931620964942728,
       "dailyStats": [
         {
           "date": "2026-11-23",
@@ -5743,6 +5777,15 @@
           "viewCount": 44521,
           "likeCount": 1014,
           "commentCount": 53,
+          "durationSeconds": 970
+        },
+        {
+          "date": "2026-11-29",
+          "title": "이사, 플리마켓 그리고 1일 육아까지,,🍼 정신없었던 3일 브이로그",
+          "publishedAt": "2026-11-22T10:00:12Z",
+          "viewCount": 46096,
+          "likeCount": 1037,
+          "commentCount": 55,
           "durationSeconds": 970
         }
       ],
