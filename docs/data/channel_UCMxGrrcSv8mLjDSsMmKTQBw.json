@@ -841,9 +841,37 @@
       "subscriberCount": 8090,
       "totalViewCount": 2695646,
       "videoCount": 280
+    },
+    {
+      "date": "2026-11-30",
+      "title": "소소한 나의 미니멀라이프",
+      "subscriberCount": 8090,
+      "totalViewCount": 2696165,
+      "videoCount": 281
     }
   ],
   "videos": [
+    {
+      "videoId": "2Bq8YntsYak",
+      "title": "빈병 재사용 하기.",
+      "publishedAt": "2026-11-30T06:44:56Z",
+      "durationSeconds": 41,
+      "isShort": true,
+      "likeRate": 4.022988505747127,
+      "commentRate": 0,
+      "dailyStats": [
+        {
+          "date": "2026-11-30",
+          "title": "빈병 재사용 하기.",
+          "publishedAt": "2026-11-30T06:44:56Z",
+          "viewCount": 174,
+          "likeCount": 7,
+          "commentCount": 0,
+          "durationSeconds": 41
+        }
+      ],
+      "thumbnailFeatures": null
+    },
     {
       "videoId": "2gs6z-_K7sk",
       "title": "생활은 가볍게 여행은 꽉차게~",
@@ -1132,7 +1160,7 @@
       "publishedAt": "2026-11-27T06:35:15Z",
       "durationSeconds": 580,
       "isShort": false,
-      "likeRate": 1.196105702364395,
+      "likeRate": 1.1583011583011582,
       "commentRate": 0,
       "dailyStats": [
         {
@@ -1159,6 +1187,15 @@
           "publishedAt": "2026-11-27T06:35:15Z",
           "viewCount": 3595,
           "likeCount": 43,
+          "commentCount": 0,
+          "durationSeconds": 580
+        },
+        {
+          "date": "2026-11-30",
+          "title": "매일이 깔끔한 집을 유지하려면",
+          "publishedAt": "2026-11-27T06:35:15Z",
+          "viewCount": 3885,
+          "likeCount": 45,
           "commentCount": 0,
           "durationSeconds": 580
         }
@@ -3895,7 +3932,7 @@
       "publishedAt": "2026-11-13T07:00:07Z",
       "durationSeconds": 602,
       "isShort": false,
-      "likeRate": 4.159869494290375,
+      "likeRate": 4.096385542168675,
       "commentRate": 0,
       "dailyStats": [
         {
@@ -4038,6 +4075,15 @@
           "title": "[나래이션]다 갖추고 살 필요 없는 삶!",
           "publishedAt": "2026-11-13T07:00:07Z",
           "viewCount": 1226,
+          "likeCount": 51,
+          "commentCount": 0,
+          "durationSeconds": 602
+        },
+        {
+          "date": "2026-11-30",
+          "title": "[나래이션]다 갖추고 살 필요 없는 삶!",
+          "publishedAt": "2026-11-13T07:00:07Z",
+          "viewCount": 1245,
           "likeCount": 51,
           "commentCount": 0,
           "durationSeconds": 602

@@ -841,6 +841,13 @@
       "subscriberCount": 1010000,
       "totalViewCount": 16557632,
       "videoCount": 210
+    },
+    {
+      "date": "2026-11-30",
+      "title": "세빈 SEBIN",
+      "subscriberCount": 1010000,
+      "totalViewCount": 16594964,
+      "videoCount": 211
     }
   ],
   "videos": [
@@ -850,8 +857,8 @@
       "publishedAt": "2026-11-10T09:47:49Z",
       "durationSeconds": 880,
       "isShort": false,
-      "likeRate": 2.1671469740634004,
-      "commentRate": 0.207492795389049,
+      "likeRate": 2.163093415007657,
+      "commentRate": 0.20673813169984687,
       "dailyStats": [
         {
           "date": "2026-11-11",
@@ -1021,6 +1028,15 @@
           "publishedAt": "2026-11-10T09:47:49Z",
           "viewCount": 26025,
           "likeCount": 564,
+          "commentCount": 54,
+          "durationSeconds": 880
+        },
+        {
+          "date": "2026-11-30",
+          "title": "요청 많았던 청순 메이크업˚✧₊⁎ 🐰",
+          "publishedAt": "2026-11-10T09:47:49Z",
+          "viewCount": 26120,
+          "likeCount": 565,
           "commentCount": 54,
           "durationSeconds": 880
         }
@@ -5320,8 +5336,8 @@
       "publishedAt": "2026-11-01T09:44:38Z",
       "durationSeconds": 988,
       "isShort": false,
-      "likeRate": 1.9038302355331476,
-      "commentRate": 0.19188802769207614,
+      "likeRate": 1.9066133313394893,
+      "commentRate": 0.19066133313394895,
       "dailyStats": [
         {
           "date": "2026-11-02",
@@ -5574,6 +5590,15 @@
           "likeCount": 506,
           "commentCount": 51,
           "durationSeconds": 988
+        },
+        {
+          "date": "2026-11-30",
+          "title": "와 이건 꼭 사야해.. 한중일 나라별 렌즈 추천🇰🇷🇨🇳🇯🇵 존예 렌즈들만 모아둠!!!",
+          "publishedAt": "2026-11-01T09:44:38Z",
+          "viewCount": 26749,
+          "likeCount": 510,
+          "commentCount": 51,
+          "durationSeconds": 988
         }
       ],
       "thumbnailFeatures": null
@@ -5584,8 +5609,8 @@
       "publishedAt": "2026-11-15T10:45:57Z",
       "durationSeconds": 1148,
       "isShort": false,
-      "likeRate": 1.5249693208375996,
-      "commentRate": 0.06643895042091029,
+      "likeRate": 1.520938741455723,
+      "commentRate": 0.06506280474269574,
       "dailyStats": [
         {
           "date": "2026-11-16",
@@ -5712,6 +5737,36 @@
           "likeCount": 1951,
           "commentCount": 85,
           "durationSeconds": 1148
+        },
+        {
+          "date": "2026-11-30",
+          "title": "새 집 미리 공개 🏠 이사집 보러 갔다가 운동하고 혼밥해먹는 자취생의 일상",
+          "publishedAt": "2026-11-15T10:45:57Z",
+          "viewCount": 130643,
+          "likeCount": 1987,
+          "commentCount": 85,
+          "durationSeconds": 1148
+        }
+      ],
+      "thumbnailFeatures": null
+    },
+    {
+      "videoId": "cyUzfXevFAs",
+      "title": "집에서도 정신없는 집순이의 24시간🏠 여행 짐싸기부터 옷 정리, 고양이들과의 하루🐱",
+      "publishedAt": "2026-11-29T10:00:17Z",
+      "durationSeconds": 1058,
+      "isShort": false,
+      "likeRate": 2.6774549466715705,
+      "commentRate": 0.13975726369988967,
+      "dailyStats": [
+        {
+          "date": "2026-11-30",
+          "title": "집에서도 정신없는 집순이의 24시간🏠 여행 짐싸기부터 옷 정리, 고양이들과의 하루🐱",
+          "publishedAt": "2026-11-29T10:00:17Z",
+          "viewCount": 27190,
+          "likeCount": 728,
+          "commentCount": 38,
+          "durationSeconds": 1058
         }
       ],
       "thumbnailFeatures": null
@@ -5722,8 +5777,8 @@
       "publishedAt": "2026-11-22T10:00:12Z",
       "durationSeconds": 970,
       "isShort": false,
-      "likeRate": 2.2496528982992015,
-      "commentRate": 0.11931620964942728,
+      "likeRate": 2.2373479548748976,
+      "commentRate": 0.11554379109682571,
       "dailyStats": [
         {
           "date": "2026-11-23",
@@ -5785,6 +5840,15 @@
           "publishedAt": "2026-11-22T10:00:12Z",
           "viewCount": 46096,
           "likeCount": 1037,
+          "commentCount": 55,
+          "durationSeconds": 970
+        },
+        {
+          "date": "2026-11-30",
+          "title": "이사, 플리마켓 그리고 1일 육아까지,,🍼 정신없었던 3일 브이로그",
+          "publishedAt": "2026-11-22T10:00:12Z",
+          "viewCount": 47601,
+          "likeCount": 1065,
           "commentCount": 55,
           "durationSeconds": 970
         }

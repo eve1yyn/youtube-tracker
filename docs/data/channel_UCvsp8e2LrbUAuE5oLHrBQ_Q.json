@@ -841,6 +841,13 @@
       "subscriberCount": 727000,
       "totalViewCount": 127595770,
       "videoCount": 360
+    },
+    {
+      "date": "2026-11-30",
+      "title": "효뎡 Dyeong",
+      "subscriberCount": 727000,
+      "totalViewCount": 127607608,
+      "videoCount": 360
     }
   ],
   "videos": [
@@ -1132,8 +1139,8 @@
       "publishedAt": "2026-10-31T12:50:24Z",
       "durationSeconds": 46,
       "isShort": true,
-      "likeRate": 1.999095431931253,
-      "commentRate": 0.027137042062415198,
+      "likeRate": 2.000180196414091,
+      "commentRate": 0.02702946211370394,
       "dailyStats": [
         {
           "date": "2026-11-01",
@@ -1393,6 +1400,15 @@
           "publishedAt": "2026-10-31T12:50:24Z",
           "viewCount": 11055,
           "likeCount": 221,
+          "commentCount": 3,
+          "durationSeconds": 46
+        },
+        {
+          "date": "2026-11-30",
+          "title": "가을맞이 보늬밤 만들기🌰 오래 두고 먹는 달달한 밤조림 | Candied Chestnuts",
+          "publishedAt": "2026-10-31T12:50:24Z",
+          "viewCount": 11099,
+          "likeCount": 222,
           "commentCount": 3,
           "durationSeconds": 46
         }
@@ -2797,8 +2813,8 @@
       "publishedAt": "2026-11-17T09:00:32Z",
       "durationSeconds": 1114,
       "isShort": false,
-      "likeRate": 1.2369813329784047,
-      "commentRate": 0.1306026020696769,
+      "likeRate": 1.2305969478253052,
+      "commentRate": 0.12955803137184382,
       "dailyStats": [
         {
           "date": "2026-11-18",
@@ -2907,6 +2923,15 @@
           "likeCount": 2974,
           "commentCount": 314,
           "durationSeconds": 1114
+        },
+        {
+          "date": "2026-11-30",
+          "title": "결혼 소식💍 이사 앞두고 부지런히 냉털하고 상견례 선물 만드는 일상 | 곶감샌드·육회깻잎무침·밥버거 도시락·바질포카치아·감바스·된장술밥",
+          "publishedAt": "2026-11-17T09:00:32Z",
+          "viewCount": 244678,
+          "likeCount": 3011,
+          "commentCount": 317,
+          "durationSeconds": 1114
         }
       ],
       "thumbnailFeatures": null
@@ -2917,8 +2942,8 @@
       "publishedAt": "2026-11-26T11:56:31Z",
       "durationSeconds": 42,
       "isShort": true,
-      "likeRate": 2.201933404940924,
-      "commentRate": 0.021482277121374866,
+      "likeRate": 2.2341911031318573,
+      "commentRate": 0.01994813484939158,
       "dailyStats": [
         {
           "date": "2026-11-27",
@@ -2944,6 +2969,15 @@
           "publishedAt": "2026-11-26T11:56:31Z",
           "viewCount": 9310,
           "likeCount": 205,
+          "commentCount": 2,
+          "durationSeconds": 42
+        },
+        {
+          "date": "2026-11-30",
+          "title": "출근 전 밥버거 대량생산🍙 한 번에 만들어 냉동해두는 도시락 | Rice Burger Meal Prep",
+          "publishedAt": "2026-11-26T11:56:31Z",
+          "viewCount": 10026,
+          "likeCount": 224,
           "commentCount": 2,
           "durationSeconds": 42
         }
@@ -4357,8 +4391,8 @@
       "publishedAt": "2026-11-27T03:56:13Z",
       "durationSeconds": 31,
       "isShort": true,
-      "likeRate": 2.3874586509420395,
-      "commentRate": 0.028764562059542646,
+      "likeRate": 2.206389335784877,
+      "commentRate": 0.022983222247759134,
       "dailyStats": [
         {
           "date": "2026-11-27",
@@ -4384,6 +4418,15 @@
           "publishedAt": "2026-11-27T03:56:13Z",
           "viewCount": 6953,
           "likeCount": 166,
+          "commentCount": 2,
+          "durationSeconds": 31
+        },
+        {
+          "date": "2026-11-30",
+          "title": "우삼겹으로 초간단 갈비탕🥩 뜨끈하게 한 그릇 | Beef Galbitang",
+          "publishedAt": "2026-11-27T03:56:13Z",
+          "viewCount": 8702,
+          "likeCount": 192,
           "commentCount": 2,
           "durationSeconds": 31
         }
@@ -4951,8 +4994,8 @@
       "publishedAt": "2026-11-10T14:53:33Z",
       "durationSeconds": 67,
       "isShort": true,
-      "likeRate": 3.3476715915466615,
-      "commentRate": 0.037404151860856556,
+      "likeRate": 3.347591593825553,
+      "commentRate": 0.037195462153617256,
       "dailyStats": [
         {
           "date": "2026-11-11",
@@ -5122,6 +5165,15 @@
           "publishedAt": "2026-11-10T14:53:33Z",
           "viewCount": 10694,
           "likeCount": 358,
+          "commentCount": 4,
+          "durationSeconds": 67
+        },
+        {
+          "date": "2026-11-30",
+          "title": "보늬밤 커피 파운드케이크🌰 밤 페이스트까지 넣은 진한 가을 베이킹 | Chestnut Coffee Pound Cake",
+          "publishedAt": "2026-11-10T14:53:33Z",
+          "viewCount": 10754,
+          "likeCount": 360,
           "commentCount": 4,
           "durationSeconds": 67
         }

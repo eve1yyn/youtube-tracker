@@ -841,6 +841,13 @@
       "subscriberCount": 44900,
       "totalViewCount": 1683928,
       "videoCount": 38
+    },
+    {
+      "date": "2026-11-30",
+      "title": "설아의날들 (Seola's Moments)",
+      "subscriberCount": 44900,
+      "totalViewCount": 1685562,
+      "videoCount": 38
     }
   ],
   "videos": [
@@ -1792,8 +1799,8 @@
       "publishedAt": "2026-10-31T10:00:22Z",
       "durationSeconds": 729,
       "isShort": false,
-      "likeRate": 2.916844349680171,
-      "commentRate": 0.37526652452025583,
+      "likeRate": 2.898550724637681,
+      "commentRate": 0.3729129587253157,
       "dailyStats": [
         {
           "date": "2026-11-01",
@@ -2052,6 +2059,15 @@
           "title": "만복이와 나의 특별한 가을소풍",
           "publishedAt": "2026-10-31T10:00:22Z",
           "viewCount": 11725,
+          "likeCount": 342,
+          "commentCount": 44,
+          "durationSeconds": 729
+        },
+        {
+          "date": "2026-11-30",
+          "title": "만복이와 나의 특별한 가을소풍",
+          "publishedAt": "2026-10-31T10:00:22Z",
+          "viewCount": 11799,
           "likeCount": 342,
           "commentCount": 44,
           "durationSeconds": 729

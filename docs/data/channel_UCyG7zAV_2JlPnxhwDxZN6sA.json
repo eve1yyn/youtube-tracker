@@ -841,6 +841,13 @@
       "subscriberCount": 2990000,
       "totalViewCount": 360254117,
       "videoCount": 233
+    },
+    {
+      "date": "2026-11-30",
+      "title": "지현꿍",
+      "subscriberCount": 2990000,
+      "totalViewCount": 360304244,
+      "videoCount": 233
     }
   ],
   "videos": [
@@ -1246,8 +1253,8 @@
       "publishedAt": "2026-11-25T15:19:44Z",
       "durationSeconds": 1207,
       "isShort": false,
-      "likeRate": 1.2269782045445843,
-      "commentRate": 0.09572472122833962,
+      "likeRate": 1.1943406156482055,
+      "commentRate": 0.09142909827091442,
       "dailyStats": [
         {
           "date": "2026-11-26",
@@ -1283,6 +1290,15 @@
           "viewCount": 235049,
           "likeCount": 2884,
           "commentCount": 225,
+          "durationSeconds": 1207
+        },
+        {
+          "date": "2026-11-30",
+          "title": "vlog | MBA 진학 준비부터 결과 발표 🎓 | 정전(?)된 집에서 요리하고 🚘 차에서 혼밥하는 자취생 일상 | 겨울 집밥으로 참치 무조림, 고등어 덮밥, 슬랩 샌드위치",
+          "publishedAt": "2026-11-25T15:19:44Z",
+          "viewCount": 260311,
+          "likeCount": 3109,
+          "commentCount": 238,
           "durationSeconds": 1207
         }
       ],
@@ -2422,8 +2438,8 @@
       "publishedAt": "2026-11-01T12:02:22Z",
       "durationSeconds": 1750,
       "isShort": false,
-      "likeRate": 1.1570309842098199,
-      "commentRate": 0.05493322180224664,
+      "likeRate": 1.1542565731515144,
+      "commentRate": 0.054595312247961984,
       "dailyStats": [
         {
           "date": "2026-11-02",
@@ -2674,6 +2690,15 @@
           "publishedAt": "2026-11-01T12:02:22Z",
           "viewCount": 320389,
           "likeCount": 3707,
+          "commentCount": 176,
+          "durationSeconds": 1750
+        },
+        {
+          "date": "2026-11-30",
+          "title": "vlog | 프라이빗한 1인 사우나 🧖🏻‍♀️♨️ 즐기고 매콤한 등갈비찜 만들어먹는 집순이 일상 | 비오는 날 곰돌이 식빵 굽고 요즘 푹빠진 사우나 꿀템",
+          "publishedAt": "2026-11-01T12:02:22Z",
+          "viewCount": 322372,
+          "likeCount": 3721,
           "commentCount": 176,
           "durationSeconds": 1750
         }

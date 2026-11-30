@@ -841,6 +841,13 @@
       "subscriberCount": 789000,
       "totalViewCount": 237627861,
       "videoCount": 777
+    },
+    {
+      "date": "2026-11-30",
+      "title": "에바EVA",
+      "subscriberCount": 789000,
+      "totalViewCount": 238092205,
+      "videoCount": 778
     }
   ],
   "videos": [
@@ -1174,8 +1181,8 @@
       "publishedAt": "2026-11-09T12:40:56Z",
       "durationSeconds": 78,
       "isShort": true,
-      "likeRate": 1.3786197341527318,
-      "commentRate": 0.01691838479723087,
+      "likeRate": 1.3664092924836233,
+      "commentRate": 0.01710825473290863,
       "dailyStats": [
         {
           "date": "2026-11-10",
@@ -1355,6 +1362,15 @@
           "viewCount": 218697,
           "likeCount": 3015,
           "commentCount": 37,
+          "durationSeconds": 78
+        },
+        {
+          "date": "2026-11-30",
+          "title": "해외 바이럴 핀터엉니 머리 따라하기",
+          "publishedAt": "2026-11-09T12:40:56Z",
+          "viewCount": 222115,
+          "likeCount": 3035,
+          "commentCount": 38,
           "durationSeconds": 78
         }
       ],
@@ -2035,8 +2051,8 @@
       "publishedAt": "2026-11-24T12:22:02Z",
       "durationSeconds": 11,
       "isShort": true,
-      "likeRate": 1.3184002821993916,
-      "commentRate": 0.028219939150756206,
+      "likeRate": 1.3052893632984346,
+      "commentRate": 0.027282338096374863,
       "dailyStats": [
         {
           "date": "2026-11-25",
@@ -2080,6 +2096,15 @@
           "publishedAt": "2026-11-24T12:22:02Z",
           "viewCount": 113395,
           "likeCount": 1495,
+          "commentCount": 32,
+          "durationSeconds": 11
+        },
+        {
+          "date": "2026-11-30",
+          "title": "왜케 입을 옷이 없냐",
+          "publishedAt": "2026-11-24T12:22:02Z",
+          "viewCount": 117292,
+          "likeCount": 1531,
           "commentCount": 32,
           "durationSeconds": 11
         }
@@ -2641,8 +2666,8 @@
       "publishedAt": "2026-11-21T12:19:52Z",
       "durationSeconds": 4785,
       "isShort": false,
-      "likeRate": 0.8263229738738452,
-      "commentRate": 0.09396527094377956,
+      "likeRate": 0.8186436528338842,
+      "commentRate": 0.09089239809034153,
       "dailyStats": [
         {
           "date": "2026-11-22",
@@ -2714,6 +2739,15 @@
           "viewCount": 315010,
           "likeCount": 2603,
           "commentCount": 296,
+          "durationSeconds": 4785
+        },
+        {
+          "date": "2026-11-30",
+          "title": "이 지독한 사랑 이제 끝낼 때도 됐잖아",
+          "publishedAt": "2026-11-21T12:19:52Z",
+          "viewCount": 326760,
+          "likeCount": 2675,
+          "commentCount": 297,
           "durationSeconds": 4785
         }
       ],
@@ -3007,8 +3041,8 @@
       "publishedAt": "2026-11-27T12:33:50Z",
       "durationSeconds": 150,
       "isShort": true,
-      "likeRate": 1.9345328467556273,
-      "commentRate": 0.04140695305555709,
+      "likeRate": 1.8700340937358246,
+      "commentRate": 0.03755676192427191,
       "dailyStats": [
         {
           "date": "2026-11-28",
@@ -3026,6 +3060,15 @@
           "viewCount": 181129,
           "likeCount": 3504,
           "commentCount": 75,
+          "durationSeconds": 150
+        },
+        {
+          "date": "2026-11-30",
+          "title": "스트레스 쇼핑으로 푸는 여자의 내돈내산템",
+          "publishedAt": "2026-11-27T12:33:50Z",
+          "viewCount": 205023,
+          "likeCount": 3834,
+          "commentCount": 77,
           "durationSeconds": 150
         }
       ],
@@ -5011,8 +5054,8 @@
       "publishedAt": "2026-11-07T12:46:00Z",
       "durationSeconds": 67,
       "isShort": true,
-      "likeRate": 1.1794712714989832,
-      "commentRate": 0.019991038499982766,
+      "likeRate": 1.1745328869208338,
+      "commentRate": 0.01957554811534723,
       "dailyStats": [
         {
           "date": "2026-11-08",
@@ -5209,6 +5252,15 @@
           "publishedAt": "2026-11-07T12:46:00Z",
           "viewCount": 145065,
           "likeCount": 1711,
+          "commentCount": 29,
+          "durationSeconds": 67
+        },
+        {
+          "date": "2026-11-30",
+          "title": "뉴욕 쇼핑템 언박싱 ㄱㄱ",
+          "publishedAt": "2026-11-07T12:46:00Z",
+          "viewCount": 148144,
+          "likeCount": 1740,
           "commentCount": 29,
           "durationSeconds": 67
         }
@@ -6349,8 +6401,8 @@
       "publishedAt": "2026-11-25T12:21:28Z",
       "durationSeconds": 10,
       "isShort": true,
-      "likeRate": 0.9964478808542204,
-      "commentRate": 0.04065678540350076,
+      "likeRate": 0.9794957983193276,
+      "commentRate": 0.03966386554621849,
       "dailyStats": [
         {
           "date": "2026-11-26",
@@ -6386,6 +6438,15 @@
           "viewCount": 140198,
           "likeCount": 1397,
           "commentCount": 57,
+          "durationSeconds": 10
+        },
+        {
+          "date": "2026-11-30",
+          "title": "하루 동안 입은 것들",
+          "publishedAt": "2026-11-25T12:21:28Z",
+          "viewCount": 148750,
+          "likeCount": 1457,
+          "commentCount": 59,
           "durationSeconds": 10
         }
       ],
@@ -6679,8 +6740,8 @@
       "publishedAt": "2026-11-08T12:27:45Z",
       "durationSeconds": 1419,
       "isShort": false,
-      "likeRate": 0.9119780532110772,
-      "commentRate": 0.07496838558465042,
+      "likeRate": 0.9087071110327782,
+      "commentRate": 0.07459841867747662,
       "dailyStats": [
         {
           "date": "2026-11-09",
@@ -6870,6 +6931,15 @@
           "likeCount": 2214,
           "commentCount": 182,
           "durationSeconds": 1419
+        },
+        {
+          "date": "2026-11-30",
+          "title": "갓생 포기 선언",
+          "publishedAt": "2026-11-08T12:27:45Z",
+          "viewCount": 243973,
+          "likeCount": 2217,
+          "commentCount": 182,
+          "durationSeconds": 1419
         }
       ],
       "thumbnailFeatures": null
@@ -6880,8 +6950,8 @@
       "publishedAt": "2026-11-28T12:18:25Z",
       "durationSeconds": 112,
       "isShort": true,
-      "likeRate": 1.5839424020944692,
-      "commentRate": 0.027817170284716922,
+      "likeRate": 1.4830642109246877,
+      "commentRate": 0.02325911441907405,
       "dailyStats": [
         {
           "date": "2026-11-29",
@@ -6890,6 +6960,15 @@
           "viewCount": 183340,
           "likeCount": 2904,
           "commentCount": 51,
+          "durationSeconds": 112
+        },
+        {
+          "date": "2026-11-30",
+          "title": "해외여행 당일치기로 다녀올 수 있을까?",
+          "publishedAt": "2026-11-28T12:18:25Z",
+          "viewCount": 253664,
+          "likeCount": 3762,
+          "commentCount": 59,
           "durationSeconds": 112
         }
       ],
@@ -8593,8 +8672,8 @@
       "publishedAt": "2026-11-14T12:27:37Z",
       "durationSeconds": 90,
       "isShort": true,
-      "likeRate": 1.7978439709175076,
-      "commentRate": 0.02893154544768422,
+      "likeRate": 1.778169176150747,
+      "commentRate": 0.028229778120080883,
       "dailyStats": [
         {
           "date": "2026-11-15",
@@ -8730,6 +8809,15 @@
           "likeCount": 5717,
           "commentCount": 92,
           "durationSeconds": 90
+        },
+        {
+          "date": "2026-11-30",
+          "title": "인스타 속 보여주기식 아침",
+          "publishedAt": "2026-11-14T12:27:37Z",
+          "viewCount": 325897,
+          "likeCount": 5795,
+          "commentCount": 92,
+          "durationSeconds": 90
         }
       ],
       "thumbnailFeatures": null
@@ -8740,8 +8828,8 @@
       "publishedAt": "2026-11-02T13:23:53Z",
       "durationSeconds": 82,
       "isShort": true,
-      "likeRate": 0.9576675762367741,
-      "commentRate": 0.008355740019255617,
+      "likeRate": 0.9529580868414926,
+      "commentRate": 0.008252318963213132,
       "dailyStats": [
         {
           "date": "2026-11-03",
@@ -8983,6 +9071,15 @@
           "publishedAt": "2026-11-02T13:23:53Z",
           "viewCount": 801844,
           "likeCount": 7679,
+          "commentCount": 67,
+          "durationSeconds": 82
+        },
+        {
+          "date": "2026-11-30",
+          "title": "비행 전 24시간 동안 하는 것들",
+          "publishedAt": "2026-11-02T13:23:53Z",
+          "viewCount": 811893,
+          "likeCount": 7737,
           "commentCount": 67,
           "durationSeconds": 82
         }
@@ -9289,8 +9386,8 @@
       "publishedAt": "2026-11-01T13:32:34Z",
       "durationSeconds": 1674,
       "isShort": false,
-      "likeRate": 0.7981867606418626,
-      "commentRate": 0.06965308996167198,
+      "likeRate": 0.7981516488132745,
+      "commentRate": 0.06938818375491343,
       "dailyStats": [
         {
           "date": "2026-11-02",
@@ -9543,6 +9640,15 @@
           "likeCount": 2120,
           "commentCount": 185,
           "durationSeconds": 1674
+        },
+        {
+          "date": "2026-11-30",
+          "title": "밥찷이기",
+          "publishedAt": "2026-11-01T13:32:34Z",
+          "viewCount": 266616,
+          "likeCount": 2128,
+          "commentCount": 185,
+          "durationSeconds": 1674
         }
       ],
       "thumbnailFeatures": null
@@ -9553,8 +9659,8 @@
       "publishedAt": "2026-11-20T12:28:59Z",
       "durationSeconds": 92,
       "isShort": true,
-      "likeRate": 1.038376328190332,
-      "commentRate": 0.02001450556244724,
+      "likeRate": 1.0134397058934315,
+      "commentRate": 0.019587015315539285,
       "dailyStats": [
         {
           "date": "2026-11-21",
@@ -9635,6 +9741,15 @@
           "viewCount": 504634,
           "likeCount": 5240,
           "commentCount": 101,
+          "durationSeconds": 92
+        },
+        {
+          "date": "2026-11-30",
+          "title": "16시간 비행 동안 하는 것들",
+          "publishedAt": "2026-11-20T12:28:59Z",
+          "viewCount": 530964,
+          "likeCount": 5381,
+          "commentCount": 104,
           "durationSeconds": 92
         }
       ],
@@ -9918,6 +10033,27 @@
           "likeCount": 1511,
           "commentCount": 140,
           "durationSeconds": 1199
+        }
+      ],
+      "thumbnailFeatures": null
+    },
+    {
+      "videoId": "jWoCCyTlbtc",
+      "title": "약속 없는 싱글 여성의 혼자 보내는 주말",
+      "publishedAt": "2026-11-29T12:22:17Z",
+      "durationSeconds": 2091,
+      "isShort": false,
+      "likeRate": 1.065693986781204,
+      "commentRate": 0.13523551932344147,
+      "dailyStats": [
+        {
+          "date": "2026-11-30",
+          "title": "약속 없는 싱글 여성의 혼자 보내는 주말",
+          "publishedAt": "2026-11-29T12:22:17Z",
+          "viewCount": 105002,
+          "likeCount": 1119,
+          "commentCount": 142,
+          "durationSeconds": 2091
         }
       ],
       "thumbnailFeatures": null
@@ -11758,8 +11894,8 @@
       "publishedAt": "2026-11-23T12:18:34Z",
       "durationSeconds": 94,
       "isShort": true,
-      "likeRate": 1.6919769075795283,
-      "commentRate": 0.04909678839284203,
+      "likeRate": 1.6637244404142912,
+      "commentRate": 0.04887632681541791,
       "dailyStats": [
         {
           "date": "2026-11-24",
@@ -11814,6 +11950,15 @@
           "likeCount": 4997,
           "commentCount": 145,
           "durationSeconds": 94
+        },
+        {
+          "date": "2026-11-30",
+          "title": "첫 루이비통 언박싱",
+          "publishedAt": "2026-11-23T12:18:34Z",
+          "viewCount": 310989,
+          "likeCount": 5174,
+          "commentCount": 152,
+          "durationSeconds": 94
         }
       ],
       "thumbnailFeatures": null
@@ -11824,8 +11969,8 @@
       "publishedAt": "2026-11-26T12:06:05Z",
       "durationSeconds": 110,
       "isShort": true,
-      "likeRate": 1.6838067942341735,
-      "commentRate": 0.044255247407906935,
+      "likeRate": 1.634680876637686,
+      "commentRate": 0.046075563924836735,
       "dailyStats": [
         {
           "date": "2026-11-27",
@@ -11852,6 +11997,15 @@
           "viewCount": 47452,
           "likeCount": 799,
           "commentCount": 21,
+          "durationSeconds": 110
+        },
+        {
+          "date": "2026-11-30",
+          "title": "청바지만 100벌 넘는 사람의 원픽 청바지 추천",
+          "publishedAt": "2026-11-26T12:06:05Z",
+          "viewCount": 49918,
+          "likeCount": 816,
+          "commentCount": 23,
           "durationSeconds": 110
         }
       ],

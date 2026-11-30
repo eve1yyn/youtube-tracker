@@ -841,6 +841,13 @@
       "subscriberCount": 1220000,
       "totalViewCount": 150721078,
       "videoCount": 420
+    },
+    {
+      "date": "2026-11-30",
+      "title": "ondo온도",
+      "subscriberCount": 1220000,
+      "totalViewCount": 150755144,
+      "videoCount": 420
     }
   ],
   "videos": [
@@ -850,8 +857,8 @@
       "publishedAt": "2026-11-13T08:01:57Z",
       "durationSeconds": 86,
       "isShort": true,
-      "likeRate": 2.1729311988758973,
-      "commentRate": 0.04516485170873689,
+      "likeRate": 2.1722036563790055,
+      "commentRate": 0.04423039119323766,
       "dailyStats": [
         {
           "date": "2026-11-14",
@@ -996,6 +1003,15 @@
           "likeCount": 433,
           "commentCount": 9,
           "durationSeconds": 86
+        },
+        {
+          "date": "2026-11-30",
+          "title": "#vlog",
+          "publishedAt": "2026-11-13T08:01:57Z",
+          "viewCount": 20348,
+          "likeCount": 442,
+          "commentCount": 9,
+          "durationSeconds": 86
         }
       ],
       "thumbnailFeatures": null
@@ -1006,8 +1022,8 @@
       "publishedAt": "2026-11-19T13:54:08Z",
       "durationSeconds": 41,
       "isShort": true,
-      "likeRate": 2.248861629960041,
-      "commentRate": 0.05575689991636465,
+      "likeRate": 2.2153622662066463,
+      "commentRate": 0.06355547485019067,
       "dailyStats": [
         {
           "date": "2026-11-20",
@@ -1098,6 +1114,15 @@
           "likeCount": 242,
           "commentCount": 6,
           "durationSeconds": 41
+        },
+        {
+          "date": "2026-11-30",
+          "title": "디저트를 음료로 만들면 맛있을까? 💗",
+          "publishedAt": "2026-11-19T13:54:08Z",
+          "viewCount": 11014,
+          "likeCount": 244,
+          "commentCount": 7,
+          "durationSeconds": 41
         }
       ],
       "thumbnailFeatures": null
@@ -1108,8 +1133,8 @@
       "publishedAt": "2026-11-22T06:00:02Z",
       "durationSeconds": 1932,
       "isShort": false,
-      "likeRate": 1.3255393414357206,
-      "commentRate": 0.10513478279153875,
+      "likeRate": 1.312438466733387,
+      "commentRate": 0.10170787869911554,
       "dailyStats": [
         {
           "date": "2026-11-23",
@@ -1173,6 +1198,15 @@
           "likeCount": 1576,
           "commentCount": 125,
           "durationSeconds": 1932
+        },
+        {
+          "date": "2026-11-30",
+          "title": "디저트 신메뉴N번째 도전..🍰나의 또간집,그릇쇼핑하고 혼밥하는 일상",
+          "publishedAt": "2026-11-22T06:00:02Z",
+          "viewCount": 122901,
+          "likeCount": 1613,
+          "commentCount": 125,
+          "durationSeconds": 1932
         }
       ],
       "thumbnailFeatures": null
@@ -1183,8 +1217,8 @@
       "publishedAt": "2026-11-05T08:11:05Z",
       "durationSeconds": 88,
       "isShort": true,
-      "likeRate": 1.045777975429429,
-      "commentRate": 0.010423036299961087,
+      "likeRate": 1.0410157457064968,
+      "commentRate": 0.01030028772137035,
       "dailyStats": [
         {
           "date": "2026-11-06",
@@ -1401,6 +1435,15 @@
           "likeCount": 1505,
           "commentCount": 15,
           "durationSeconds": 88
+        },
+        {
+          "date": "2026-11-30",
+          "title": "연희동 작은 카페를 운영하는 나의 일상#카페#브이로그#vlog #디저트카페브이로그",
+          "publishedAt": "2026-11-05T08:11:05Z",
+          "viewCount": 145627,
+          "likeCount": 1516,
+          "commentCount": 15,
+          "durationSeconds": 88
         }
       ],
       "thumbnailFeatures": null
@@ -1411,8 +1454,8 @@
       "publishedAt": "2026-11-01T05:00:36Z",
       "durationSeconds": 1537,
       "isShort": false,
-      "likeRate": 1.3703641601756018,
-      "commentRate": 0.10898891818971693,
+      "likeRate": 1.369498837862883,
+      "commentRate": 0.1086180442675498,
       "dailyStats": [
         {
           "date": "2026-11-01",
@@ -1672,6 +1715,15 @@
           "publishedAt": "2026-11-01T05:00:36Z",
           "viewCount": 131206,
           "likeCount": 1798,
+          "commentCount": 143,
+          "durationSeconds": 1537
+        },
+        {
+          "date": "2026-11-30",
+          "title": "카페 운영하는 일상🍰카페에 대한 고민,집에서 완벽하게 휴무를 보내는 방법..🏠",
+          "publishedAt": "2026-11-01T05:00:36Z",
+          "viewCount": 131654,
+          "likeCount": 1803,
           "commentCount": 143,
           "durationSeconds": 1537
         }
@@ -2152,8 +2204,8 @@
       "publishedAt": "2026-11-20T08:20:09Z",
       "durationSeconds": 112,
       "isShort": true,
-      "likeRate": 1.186790914201113,
-      "commentRate": 0.020584765689945925,
+      "likeRate": 1.1912658372026022,
+      "commentRate": 0.020770101773498688,
       "dailyStats": [
         {
           "date": "2026-11-21",
@@ -2235,6 +2287,15 @@
           "likeCount": 1499,
           "commentCount": 26,
           "durationSeconds": 112
+        },
+        {
+          "date": "2026-11-30",
+          "title": "연희동 작은 카페에서 보내는 일상 ☕️🤎",
+          "publishedAt": "2026-11-20T08:20:09Z",
+          "viewCount": 149253,
+          "likeCount": 1778,
+          "commentCount": 31,
+          "durationSeconds": 112
         }
       ],
       "thumbnailFeatures": null
@@ -2245,8 +2306,8 @@
       "publishedAt": "2026-11-10T02:47:30Z",
       "durationSeconds": 83,
       "isShort": true,
-      "likeRate": 1.8978207533554625,
-      "commentRate": 0.021648145475537596,
+      "likeRate": 1.8865227954837787,
+      "commentRate": 0.021437759039588396,
       "dailyStats": [
         {
           "date": "2026-11-10",
@@ -2425,6 +2486,15 @@
           "publishedAt": "2026-11-10T02:47:30Z",
           "viewCount": 13858,
           "likeCount": 263,
+          "commentCount": 3,
+          "durationSeconds": 83
+        },
+        {
+          "date": "2026-11-30",
+          "title": "#vlog",
+          "publishedAt": "2026-11-10T02:47:30Z",
+          "viewCount": 13994,
+          "likeCount": 264,
           "commentCount": 3,
           "durationSeconds": 83
         }
@@ -3568,8 +3638,8 @@
       "publishedAt": "2026-11-10T02:47:45Z",
       "durationSeconds": 78,
       "isShort": true,
-      "likeRate": 2.5168918918918917,
-      "commentRate": 0.033783783783783786,
+      "likeRate": 2.526837324525186,
+      "commentRate": 0.03303055326176713,
       "dailyStats": [
         {
           "date": "2026-11-10",
@@ -3748,6 +3818,15 @@
           "publishedAt": "2026-11-10T02:47:45Z",
           "viewCount": 5920,
           "likeCount": 149,
+          "commentCount": 2,
+          "durationSeconds": 78
+        },
+        {
+          "date": "2026-11-30",
+          "title": "#vlog",
+          "publishedAt": "2026-11-10T02:47:45Z",
+          "viewCount": 6055,
+          "likeCount": 153,
           "commentCount": 2,
           "durationSeconds": 78
         }
@@ -4324,8 +4403,8 @@
       "publishedAt": "2026-11-10T02:47:34Z",
       "durationSeconds": 72,
       "isShort": true,
-      "likeRate": 2.689052689052689,
-      "commentRate": 0.12285012285012285,
+      "likeRate": 2.678810608090008,
+      "commentRate": 0.12054647736405037,
       "dailyStats": [
         {
           "date": "2026-11-10",
@@ -4504,6 +4583,15 @@
           "publishedAt": "2026-11-10T02:47:34Z",
           "viewCount": 7326,
           "likeCount": 197,
+          "commentCount": 9,
+          "durationSeconds": 72
+        },
+        {
+          "date": "2026-11-30",
+          "title": "#vlog",
+          "publishedAt": "2026-11-10T02:47:34Z",
+          "viewCount": 7466,
+          "likeCount": 200,
           "commentCount": 9,
           "durationSeconds": 72
         }
@@ -4798,8 +4886,8 @@
       "publishedAt": "2026-11-10T02:49:25Z",
       "durationSeconds": 84,
       "isShort": true,
-      "likeRate": 2.4319066147859925,
-      "commentRate": 0.03242542153047989,
+      "likeRate": 2.388434946574481,
+      "commentRate": 0.03142677561282212,
       "dailyStats": [
         {
           "date": "2026-11-10",
@@ -4980,6 +5068,15 @@
           "likeCount": 150,
           "commentCount": 2,
           "durationSeconds": 84
+        },
+        {
+          "date": "2026-11-30",
+          "title": "#vlog",
+          "publishedAt": "2026-11-10T02:49:25Z",
+          "viewCount": 6364,
+          "likeCount": 152,
+          "commentCount": 2,
+          "durationSeconds": 84
         }
       ],
       "thumbnailFeatures": null
@@ -4990,8 +5087,8 @@
       "publishedAt": "2026-11-10T02:46:44Z",
       "durationSeconds": 73,
       "isShort": true,
-      "likeRate": 2.6409344845099034,
-      "commentRate": 0.050787201625190445,
+      "likeRate": 2.6029282943311225,
+      "commentRate": 0.05005631335252158,
       "dailyStats": [
         {
           "date": "2026-11-10",
@@ -5169,6 +5266,15 @@
           "title": "#vlog",
           "publishedAt": "2026-11-10T02:46:44Z",
           "viewCount": 7876,
+          "likeCount": 208,
+          "commentCount": 4,
+          "durationSeconds": 73
+        },
+        {
+          "date": "2026-11-30",
+          "title": "#vlog",
+          "publishedAt": "2026-11-10T02:46:44Z",
+          "viewCount": 7991,
           "likeCount": 208,
           "commentCount": 4,
           "durationSeconds": 73

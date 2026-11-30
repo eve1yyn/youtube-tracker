@@ -841,6 +841,13 @@
       "subscriberCount": 2380000,
       "totalViewCount": 440037372,
       "videoCount": 332
+    },
+    {
+      "date": "2026-11-30",
+      "title": "planD플랜디",
+      "subscriberCount": 2380000,
+      "totalViewCount": 440608900,
+      "videoCount": 333
     }
   ],
   "videos": [
@@ -850,8 +857,8 @@
       "publishedAt": "2026-11-23T09:00:40Z",
       "durationSeconds": 76,
       "isShort": true,
-      "likeRate": 2.698613840902038,
-      "commentRate": 0.04913623668149374,
+      "likeRate": 2.6879056946508646,
+      "commentRate": 0.04827051814590399,
       "dailyStats": [
         {
           "date": "2026-11-24",
@@ -904,6 +911,15 @@
           "publishedAt": "2026-11-23T09:00:40Z",
           "viewCount": 77336,
           "likeCount": 2087,
+          "commentCount": 38,
+          "durationSeconds": 76
+        },
+        {
+          "date": "2026-11-30",
+          "title": "주말에도 일하는 자취생의 월동준비",
+          "publishedAt": "2026-11-23T09:00:40Z",
+          "viewCount": 78723,
+          "likeCount": 2116,
           "commentCount": 38,
           "durationSeconds": 76
         }
@@ -1198,8 +1214,8 @@
       "publishedAt": "2026-11-15T09:01:30Z",
       "durationSeconds": 2084,
       "isShort": false,
-      "likeRate": 1.4345913365015068,
-      "commentRate": 0.0331819846533321,
+      "likeRate": 1.4210948509485095,
+      "commentRate": 0.03278048780487805,
       "dailyStats": [
         {
           "date": "2026-11-16",
@@ -1325,6 +1341,15 @@
           "viewCount": 1133145,
           "likeCount": 16256,
           "commentCount": 376,
+          "durationSeconds": 2084
+        },
+        {
+          "date": "2026-11-30",
+          "title": "남대문에서 5만원에 안경 맞추기. 가방사고 영화보는 일상. 대패 꿔바로우, 김파스타,커트러리 만들기",
+          "publishedAt": "2026-11-15T09:01:30Z",
+          "viewCount": 1153125,
+          "likeCount": 16387,
+          "commentCount": 378,
           "durationSeconds": 2084
         }
       ],
@@ -3412,8 +3437,8 @@
       "publishedAt": "2026-11-27T10:53:33Z",
       "durationSeconds": 2159,
       "isShort": false,
-      "likeRate": 1.7523383449614793,
-      "commentRate": 0.05616573111224381,
+      "likeRate": 1.5658691469052082,
+      "commentRate": 0.0464035952698596,
       "dailyStats": [
         {
           "date": "2026-11-28",
@@ -3432,6 +3457,15 @@
           "likeCount": 10795,
           "commentCount": 346,
           "durationSeconds": 2159
+        },
+        {
+          "date": "2026-11-30",
+          "title": "집에서 백팩 만들고🎒 모란시장가는 자취일상. 호빵버거, 엽떡꿀떡",
+          "publishedAt": "2026-11-27T10:53:33Z",
+          "viewCount": 793042,
+          "likeCount": 12418,
+          "commentCount": 368,
+          "durationSeconds": 2159
         }
       ],
       "thumbnailFeatures": null
@@ -3442,8 +3476,8 @@
       "publishedAt": "2026-11-18T05:03:46Z",
       "durationSeconds": 94,
       "isShort": true,
-      "likeRate": 3.3155998975178216,
-      "commentRate": 0.06179072536283212,
+      "likeRate": 3.2996290534880934,
+      "commentRate": 0.06132583462965179,
       "dailyStats": [
         {
           "date": "2026-11-18",
@@ -3550,6 +3584,15 @@
           "publishedAt": "2026-11-18T05:03:46Z",
           "viewCount": 66353,
           "likeCount": 2200,
+          "commentCount": 41,
+          "durationSeconds": 94
+        },
+        {
+          "date": "2026-11-30",
+          "title": "인절미 만원어치로 찰떡 디저트 만들기🍓",
+          "publishedAt": "2026-11-18T05:03:46Z",
+          "viewCount": 66856,
+          "likeCount": 2206,
           "commentCount": 41,
           "durationSeconds": 94
         }
@@ -3907,8 +3950,8 @@
       "publishedAt": "2026-11-05T10:43:37Z",
       "durationSeconds": 2512,
       "isShort": false,
-      "likeRate": 1.5035299113541059,
-      "commentRate": 0.033744587595641265,
+      "likeRate": 1.4995454352751647,
+      "commentRate": 0.033727289428190546,
       "dailyStats": [
         {
           "date": "2026-11-06",
@@ -4125,6 +4168,36 @@
           "likeCount": 15862,
           "commentCount": 356,
           "durationSeconds": 2512
+        },
+        {
+          "date": "2026-11-30",
+          "title": "모란시장 5일장 투어, 시장표 인절미로 고디바 찹쌀떡🍓 디저트 3종 만들어 먹는 자취일상",
+          "publishedAt": "2026-11-05T10:43:37Z",
+          "viewCount": 1061455,
+          "likeCount": 15917,
+          "commentCount": 358,
+          "durationSeconds": 2512
+        }
+      ],
+      "thumbnailFeatures": null
+    },
+    {
+      "videoId": "oHdqiJn4HsU",
+      "title": "나혼자 북촌 한옥숙소 여행🍁 도시락싸서 북악산 트레킹, 단풍 구경하는 자취일상",
+      "publishedAt": "2026-11-29T11:00:33Z",
+      "durationSeconds": 2479,
+      "isShort": false,
+      "likeRate": 2.542253205801614,
+      "commentRate": 0.08714131703939958,
+      "dailyStats": [
+        {
+          "date": "2026-11-30",
+          "title": "나혼자 북촌 한옥숙소 여행🍁 도시락싸서 북악산 트레킹, 단풍 구경하는 자취일상",
+          "publishedAt": "2026-11-29T11:00:33Z",
+          "viewCount": 290333,
+          "likeCount": 7381,
+          "commentCount": 253,
+          "durationSeconds": 2479
         }
       ],
       "thumbnailFeatures": null
