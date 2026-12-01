@@ -848,6 +848,13 @@
       "subscriberCount": 1010000,
       "totalViewCount": 16594964,
       "videoCount": 211
+    },
+    {
+      "date": "2026-12-02",
+      "title": "세빈 SEBIN",
+      "subscriberCount": 1010000,
+      "totalViewCount": 16624019,
+      "videoCount": 212
     }
   ],
   "videos": [
@@ -857,8 +864,8 @@
       "publishedAt": "2026-11-10T09:47:49Z",
       "durationSeconds": 880,
       "isShort": false,
-      "likeRate": 2.163093415007657,
-      "commentRate": 0.20673813169984687,
+      "likeRate": 2.158602048197358,
+      "commentRate": 0.2055811474473674,
       "dailyStats": [
         {
           "date": "2026-11-11",
@@ -1037,6 +1044,15 @@
           "publishedAt": "2026-11-10T09:47:49Z",
           "viewCount": 26120,
           "likeCount": 565,
+          "commentCount": 54,
+          "durationSeconds": 880
+        },
+        {
+          "date": "2026-12-02",
+          "title": "요청 많았던 청순 메이크업˚✧₊⁎ 🐰",
+          "publishedAt": "2026-11-10T09:47:49Z",
+          "viewCount": 26267,
+          "likeCount": 567,
           "commentCount": 54,
           "durationSeconds": 880
         }
@@ -5609,8 +5625,8 @@
       "publishedAt": "2026-11-15T10:45:57Z",
       "durationSeconds": 1148,
       "isShort": false,
-      "likeRate": 1.520938741455723,
-      "commentRate": 0.06506280474269574,
+      "likeRate": 1.5099252519659707,
+      "commentRate": 0.0643476569222366,
       "dailyStats": [
         {
           "date": "2026-11-16",
@@ -5746,6 +5762,15 @@
           "likeCount": 1987,
           "commentCount": 85,
           "durationSeconds": 1148
+        },
+        {
+          "date": "2026-12-02",
+          "title": "새 집 미리 공개 🏠 이사집 보러 갔다가 운동하고 혼밥해먹는 자취생의 일상",
+          "publishedAt": "2026-11-15T10:45:57Z",
+          "viewCount": 133649,
+          "likeCount": 2018,
+          "commentCount": 86,
+          "durationSeconds": 1148
         }
       ],
       "thumbnailFeatures": null
@@ -5756,8 +5781,8 @@
       "publishedAt": "2026-11-29T10:00:17Z",
       "durationSeconds": 1058,
       "isShort": false,
-      "likeRate": 2.6774549466715705,
-      "commentRate": 0.13975726369988967,
+      "likeRate": 2.3035594358629954,
+      "commentRate": 0.105216028654578,
       "dailyStats": [
         {
           "date": "2026-11-30",
@@ -5766,6 +5791,15 @@
           "viewCount": 27190,
           "likeCount": 728,
           "commentCount": 38,
+          "durationSeconds": 1058
+        },
+        {
+          "date": "2026-12-02",
+          "title": "집에서도 정신없는 집순이의 24시간🏠 여행 짐싸기부터 옷 정리, 고양이들과의 하루🐱",
+          "publishedAt": "2026-11-29T10:00:17Z",
+          "viewCount": 44670,
+          "likeCount": 1029,
+          "commentCount": 47,
           "durationSeconds": 1058
         }
       ],
@@ -5777,8 +5811,8 @@
       "publishedAt": "2026-11-22T10:00:12Z",
       "durationSeconds": 970,
       "isShort": false,
-      "likeRate": 2.2373479548748976,
-      "commentRate": 0.11554379109682571,
+      "likeRate": 2.241783554769446,
+      "commentRate": 0.11311751881864177,
       "dailyStats": [
         {
           "date": "2026-11-23",
@@ -5849,6 +5883,15 @@
           "publishedAt": "2026-11-22T10:00:12Z",
           "viewCount": 47601,
           "likeCount": 1065,
+          "commentCount": 55,
+          "durationSeconds": 970
+        },
+        {
+          "date": "2026-12-02",
+          "title": "이사, 플리마켓 그리고 1일 육아까지,,🍼 정신없었던 3일 브이로그",
+          "publishedAt": "2026-11-22T10:00:12Z",
+          "viewCount": 48622,
+          "likeCount": 1090,
           "commentCount": 55,
           "durationSeconds": 970
         }
@@ -7867,6 +7910,27 @@
           "likeCount": 1686,
           "commentCount": 105,
           "durationSeconds": 1025
+        }
+      ],
+      "thumbnailFeatures": null
+    },
+    {
+      "videoId": "tpD1kmgtmb0",
+      "title": "여자의 변신과정 ㅎㄷㄷ",
+      "publishedAt": "2026-12-01T05:51:20Z",
+      "durationSeconds": 13,
+      "isShort": true,
+      "likeRate": 5.152371976123154,
+      "commentRate": 0.15708451146716934,
+      "dailyStats": [
+        {
+          "date": "2026-12-02",
+          "title": "여자의 변신과정 ㅎㄷㄷ",
+          "publishedAt": "2026-12-01T05:51:20Z",
+          "viewCount": 6366,
+          "likeCount": 328,
+          "commentCount": 10,
+          "durationSeconds": 13
         }
       ],
       "thumbnailFeatures": null

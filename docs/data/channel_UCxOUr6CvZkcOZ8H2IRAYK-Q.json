@@ -848,6 +848,13 @@
       "subscriberCount": 126000,
       "totalViewCount": 9188875,
       "videoCount": 114
+    },
+    {
+      "date": "2026-12-02",
+      "title": "némo 김네모",
+      "subscriberCount": 126000,
+      "totalViewCount": 9210570,
+      "videoCount": 115
     }
   ],
   "videos": [
@@ -3168,6 +3175,27 @@
       }
     },
     {
+      "videoId": "SXNTBD4WXv4",
+      "title": "연말은 핑계고, 집순이 집밥 브이로그 | 크림 진짬뽕, 매운 등갈비찜, 마라샹궈, 딸기 요거트 롤케이크",
+      "publishedAt": "2026-11-30T12:02:24Z",
+      "durationSeconds": 1354,
+      "isShort": false,
+      "likeRate": 2.0198297150860642,
+      "commentRate": 0.2580074453577089,
+      "dailyStats": [
+        {
+          "date": "2026-12-02",
+          "title": "연말은 핑계고, 집순이 집밥 브이로그 | 크림 진짬뽕, 매운 등갈비찜, 마라샹궈, 딸기 요거트 롤케이크",
+          "publishedAt": "2026-11-30T12:02:24Z",
+          "viewCount": 27131,
+          "likeCount": 548,
+          "commentCount": 70,
+          "durationSeconds": 1354
+        }
+      ],
+      "thumbnailFeatures": null
+    },
+    {
       "videoId": "WPG-aYuzwRA",
       "title": "효자 연어 야무지게 먹기",
       "publishedAt": "2026-07-21T15:10:54Z",
@@ -3650,8 +3678,8 @@
       "publishedAt": "2026-11-09T13:14:36Z",
       "durationSeconds": 1330,
       "isShort": false,
-      "likeRate": 1.3317892298784018,
-      "commentRate": 0.04612681931045312,
+      "likeRate": 1.331346539667699,
+      "commentRate": 0.0457741677866729,
       "dailyStats": [
         {
           "date": "2026-11-10",
@@ -3839,6 +3867,15 @@
           "publishedAt": "2026-11-09T13:14:36Z",
           "viewCount": 101893,
           "likeCount": 1357,
+          "commentCount": 47,
+          "durationSeconds": 1330
+        },
+        {
+          "date": "2026-12-02",
+          "title": "NO배달, 악성 집밥파가 바로 나예요 | 오는정 김밥, 치즈폭탄 라볶퀸, 목살 김치찜, 꽃게라면, 무생채비빔밥 등",
+          "publishedAt": "2026-11-09T13:14:36Z",
+          "viewCount": 102678,
+          "likeCount": 1367,
           "commentCount": 47,
           "durationSeconds": 1330
         }
@@ -6050,8 +6087,8 @@
       "publishedAt": "2026-11-22T13:19:33Z",
       "durationSeconds": 1334,
       "isShort": false,
-      "likeRate": 1.9034943169814509,
-      "commentRate": 0.17957493556428783,
+      "likeRate": 1.878734369546024,
+      "commentRate": 0.1765804981212656,
       "dailyStats": [
         {
           "date": "2026-11-23",
@@ -6123,6 +6160,15 @@
           "viewCount": 47334,
           "likeCount": 901,
           "commentCount": 85,
+          "durationSeconds": 1334
+        },
+        {
+          "date": "2026-12-02",
+          "title": "사는 게 버거워도 집밥 처하자. 콩불, 어묵탕, 서울엄마 파기름 떡볶이, 크림탑 스초생, 나폴리탄 스파게티, 청국장 처하자",
+          "publishedAt": "2026-11-22T13:19:33Z",
+          "viewCount": 48703,
+          "likeCount": 915,
+          "commentCount": 86,
           "durationSeconds": 1334
         }
       ],

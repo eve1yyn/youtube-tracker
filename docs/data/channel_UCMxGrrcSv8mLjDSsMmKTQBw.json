@@ -848,6 +848,13 @@
       "subscriberCount": 8090,
       "totalViewCount": 2696165,
       "videoCount": 281
+    },
+    {
+      "date": "2026-12-02",
+      "title": "소소한 나의 미니멀라이프",
+      "subscriberCount": 8090,
+      "totalViewCount": 2699190,
+      "videoCount": 282
     }
   ],
   "videos": [
@@ -857,7 +864,7 @@
       "publishedAt": "2026-11-30T06:44:56Z",
       "durationSeconds": 41,
       "isShort": true,
-      "likeRate": 4.022988505747127,
+      "likeRate": 0.5651595744680852,
       "commentRate": 0,
       "dailyStats": [
         {
@@ -866,6 +873,15 @@
           "publishedAt": "2026-11-30T06:44:56Z",
           "viewCount": 174,
           "likeCount": 7,
+          "commentCount": 0,
+          "durationSeconds": 41
+        },
+        {
+          "date": "2026-12-02",
+          "title": "빈병 재사용 하기.",
+          "publishedAt": "2026-11-30T06:44:56Z",
+          "viewCount": 3008,
+          "likeCount": 17,
           "commentCount": 0,
           "durationSeconds": 41
         }
@@ -1160,7 +1176,7 @@
       "publishedAt": "2026-11-27T06:35:15Z",
       "durationSeconds": 580,
       "isShort": false,
-      "likeRate": 1.1583011583011582,
+      "likeRate": 1.2077294685990339,
       "commentRate": 0,
       "dailyStats": [
         {
@@ -1196,6 +1212,15 @@
           "publishedAt": "2026-11-27T06:35:15Z",
           "viewCount": 3885,
           "likeCount": 45,
+          "commentCount": 0,
+          "durationSeconds": 580
+        },
+        {
+          "date": "2026-12-02",
+          "title": "매일이 깔끔한 집을 유지하려면",
+          "publishedAt": "2026-11-27T06:35:15Z",
+          "viewCount": 4140,
+          "likeCount": 50,
           "commentCount": 0,
           "durationSeconds": 580
         }
@@ -3468,6 +3493,27 @@
       "thumbnailFeatures": null
     },
     {
+      "videoId": "idke92JSZ5M",
+      "title": "믿고 먹는 국산 간장(봄동비빔뱝)",
+      "publishedAt": "2026-12-01T04:48:24Z",
+      "durationSeconds": 49,
+      "isShort": true,
+      "likeRate": 1.3050570962479608,
+      "commentRate": 0,
+      "dailyStats": [
+        {
+          "date": "2026-12-02",
+          "title": "믿고 먹는 국산 간장(봄동비빔뱝)",
+          "publishedAt": "2026-12-01T04:48:24Z",
+          "viewCount": 613,
+          "likeCount": 8,
+          "commentCount": 0,
+          "durationSeconds": 49
+        }
+      ],
+      "thumbnailFeatures": null
+    },
+    {
       "videoId": "rLttgwqm9ow",
       "title": "여름에 더 단순해야 하는 이유",
       "publishedAt": "2026-07-19T12:45:37Z",
@@ -3932,7 +3978,7 @@
       "publishedAt": "2026-11-13T07:00:07Z",
       "durationSeconds": 602,
       "isShort": false,
-      "likeRate": 4.096385542168675,
+      "likeRate": 4.163393558523174,
       "commentRate": 0,
       "dailyStats": [
         {
@@ -4085,6 +4131,15 @@
           "publishedAt": "2026-11-13T07:00:07Z",
           "viewCount": 1245,
           "likeCount": 51,
+          "commentCount": 0,
+          "durationSeconds": 602
+        },
+        {
+          "date": "2026-12-02",
+          "title": "[나래이션]다 갖추고 살 필요 없는 삶!",
+          "publishedAt": "2026-11-13T07:00:07Z",
+          "viewCount": 1273,
+          "likeCount": 53,
           "commentCount": 0,
           "durationSeconds": 602
         }

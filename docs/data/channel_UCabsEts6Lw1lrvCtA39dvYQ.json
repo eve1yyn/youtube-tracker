@@ -848,6 +848,13 @@
       "subscriberCount": 89000,
       "totalViewCount": 15690308,
       "videoCount": 226
+    },
+    {
+      "date": "2026-12-02",
+      "title": "소수콩",
+      "subscriberCount": 89000,
+      "totalViewCount": 15699367,
+      "videoCount": 227
     }
   ],
   "videos": [
@@ -1703,8 +1710,8 @@
       "publishedAt": "2026-11-26T21:44:33Z",
       "durationSeconds": 51,
       "isShort": true,
-      "likeRate": 1.4215998302567368,
-      "commentRate": 0.1273074474856779,
+      "likeRate": 1.3660104459622338,
+      "commentRate": 0.12053033346725592,
       "dailyStats": [
         {
           "date": "2026-11-27",
@@ -1741,6 +1748,15 @@
           "likeCount": 67,
           "commentCount": 6,
           "durationSeconds": 51
+        },
+        {
+          "date": "2026-12-02",
+          "title": "불닭이 6천원이면 사드실 건가요",
+          "publishedAt": "2026-11-26T21:44:33Z",
+          "viewCount": 4978,
+          "likeCount": 68,
+          "commentCount": 6,
+          "durationSeconds": 51
         }
       ],
       "thumbnailFeatures": null
@@ -1751,8 +1767,8 @@
       "publishedAt": "2026-11-29T18:30:56Z",
       "durationSeconds": 30,
       "isShort": true,
-      "likeRate": 1.7269293038316245,
-      "commentRate": 0.10793308148947653,
+      "likeRate": 1.8036072144288577,
+      "commentRate": 0.08016032064128256,
       "dailyStats": [
         {
           "date": "2026-11-30",
@@ -1760,6 +1776,15 @@
           "publishedAt": "2026-11-29T18:30:56Z",
           "viewCount": 1853,
           "likeCount": 32,
+          "commentCount": 2,
+          "durationSeconds": 30
+        },
+        {
+          "date": "2026-12-02",
+          "title": "아~~공부하기시러~~~",
+          "publishedAt": "2026-11-29T18:30:56Z",
+          "viewCount": 2495,
+          "likeCount": 45,
           "commentCount": 2,
           "durationSeconds": 30
         }
@@ -1772,8 +1797,8 @@
       "publishedAt": "2026-11-18T18:17:38Z",
       "durationSeconds": 36,
       "isShort": true,
-      "likeRate": 1.8524051389303853,
-      "commentRate": 0.05975500448162533,
+      "likeRate": 1.8694362017804154,
+      "commentRate": 0.11869436201780414,
       "dailyStats": [
         {
           "date": "2026-11-19",
@@ -1881,6 +1906,15 @@
           "viewCount": 3347,
           "likeCount": 62,
           "commentCount": 2,
+          "durationSeconds": 36
+        },
+        {
+          "date": "2026-12-02",
+          "title": "유럽 교환학생의 게으른 하루..",
+          "publishedAt": "2026-11-18T18:17:38Z",
+          "viewCount": 3370,
+          "likeCount": 63,
+          "commentCount": 4,
           "durationSeconds": 36
         }
       ],
@@ -3020,8 +3054,8 @@
       "publishedAt": "2026-11-27T23:19:41Z",
       "durationSeconds": 53,
       "isShort": true,
-      "likeRate": 2.1933889403768925,
-      "commentRate": 0.030892801977139325,
+      "likeRate": 2.116991643454039,
+      "commentRate": 0.02785515320334262,
       "dailyStats": [
         {
           "date": "2026-11-28",
@@ -3047,6 +3081,15 @@
           "publishedAt": "2026-11-27T23:19:41Z",
           "viewCount": 3237,
           "likeCount": 71,
+          "commentCount": 1,
+          "durationSeconds": 53
+        },
+        {
+          "date": "2026-12-02",
+          "title": "혼술하는 외톨이.",
+          "publishedAt": "2026-11-27T23:19:41Z",
+          "viewCount": 3590,
+          "likeCount": 76,
           "commentCount": 1,
           "durationSeconds": 53
         }
@@ -3341,8 +3384,8 @@
       "publishedAt": "2026-11-15T13:01:17Z",
       "durationSeconds": 50,
       "isShort": true,
-      "likeRate": 3.045186640471513,
-      "commentRate": 0.19646365422396855,
+      "likeRate": 3.02734375,
+      "commentRate": 0.1953125,
       "dailyStats": [
         {
           "date": "2026-11-16",
@@ -3475,6 +3518,15 @@
           "title": "덴마크🩷나 (니가뭔데,)",
           "publishedAt": "2026-11-15T13:01:17Z",
           "viewCount": 1018,
+          "likeCount": 31,
+          "commentCount": 2,
+          "durationSeconds": 50
+        },
+        {
+          "date": "2026-12-02",
+          "title": "덴마크🩷나 (니가뭔데,)",
+          "publishedAt": "2026-11-15T13:01:17Z",
+          "viewCount": 1024,
           "likeCount": 31,
           "commentCount": 2,
           "durationSeconds": 50
@@ -3770,8 +3822,8 @@
       "publishedAt": "2026-11-19T21:05:37Z",
       "durationSeconds": 41,
       "isShort": true,
-      "likeRate": 1.5175537938844847,
-      "commentRate": 0.13590033975084936,
+      "likeRate": 1.5137821961138724,
+      "commentRate": 0.13556258472661548,
       "dailyStats": [
         {
           "date": "2026-11-20",
@@ -3868,6 +3920,15 @@
           "title": "폐급 교환학생의 나날..하",
           "publishedAt": "2026-11-19T21:05:37Z",
           "viewCount": 4415,
+          "likeCount": 67,
+          "commentCount": 6,
+          "durationSeconds": 41
+        },
+        {
+          "date": "2026-12-02",
+          "title": "폐급 교환학생의 나날..하",
+          "publishedAt": "2026-11-19T21:05:37Z",
+          "viewCount": 4426,
           "likeCount": 67,
           "commentCount": 6,
           "durationSeconds": 41
@@ -4478,8 +4539,8 @@
       "publishedAt": "2026-11-13T19:14:38Z",
       "durationSeconds": 57,
       "isShort": true,
-      "likeRate": 1.6671221645258267,
-      "commentRate": 0.2732987154960372,
+      "likeRate": 1.6662114176454519,
+      "commentRate": 0.27314941272876264,
       "dailyStats": [
         {
           "date": "2026-11-14",
@@ -4630,6 +4691,15 @@
           "title": "폴란드에서도 삼시세빵.",
           "publishedAt": "2026-11-13T19:14:38Z",
           "viewCount": 3659,
+          "likeCount": 61,
+          "commentCount": 10,
+          "durationSeconds": 57
+        },
+        {
+          "date": "2026-12-02",
+          "title": "폴란드에서도 삼시세빵.",
+          "publishedAt": "2026-11-13T19:14:38Z",
+          "viewCount": 3661,
           "likeCount": 61,
           "commentCount": 10,
           "durationSeconds": 57
@@ -8051,8 +8121,8 @@
       "publishedAt": "2026-11-21T00:19:43Z",
       "durationSeconds": 44,
       "isShort": true,
-      "likeRate": 2.260061919504644,
-      "commentRate": 0.09287925696594426,
+      "likeRate": 2.2290076335877864,
+      "commentRate": 0.0916030534351145,
       "dailyStats": [
         {
           "date": "2026-11-21",
@@ -8140,6 +8210,15 @@
           "title": "22살 인생 첫 클럽",
           "publishedAt": "2026-11-21T00:19:43Z",
           "viewCount": 3230,
+          "likeCount": 73,
+          "commentCount": 3,
+          "durationSeconds": 44
+        },
+        {
+          "date": "2026-12-02",
+          "title": "22살 인생 첫 클럽",
+          "publishedAt": "2026-11-21T00:19:43Z",
+          "viewCount": 3275,
           "likeCount": 73,
           "commentCount": 3,
           "durationSeconds": 44
@@ -8435,8 +8514,8 @@
       "publishedAt": "2026-11-04T20:57:50Z",
       "durationSeconds": 60,
       "isShort": true,
-      "likeRate": 1.7999999999999998,
-      "commentRate": 0.08571428571428572,
+      "likeRate": 1.797945205479452,
+      "commentRate": 0.08561643835616438,
       "dailyStats": [
         {
           "date": "2026-11-05",
@@ -8668,6 +8747,15 @@
           "title": "어찌저찌 살아가는 중..",
           "publishedAt": "2026-11-04T20:57:50Z",
           "viewCount": 3500,
+          "likeCount": 63,
+          "commentCount": 3,
+          "durationSeconds": 60
+        },
+        {
+          "date": "2026-12-02",
+          "title": "어찌저찌 살아가는 중..",
+          "publishedAt": "2026-11-04T20:57:50Z",
+          "viewCount": 3504,
           "likeCount": 63,
           "commentCount": 3,
           "durationSeconds": 60
@@ -10937,8 +11025,8 @@
       "publishedAt": "2026-11-25T21:30:08Z",
       "durationSeconds": 41,
       "isShort": true,
-      "likeRate": 2.161987737979994,
-      "commentRate": 0.06453694740238787,
+      "likeRate": 2.095531587057011,
+      "commentRate": 0.061633281972265024,
       "dailyStats": [
         {
           "date": "2026-11-26",
@@ -10984,6 +11072,15 @@
           "likeCount": 67,
           "commentCount": 2,
           "durationSeconds": 41
+        },
+        {
+          "date": "2026-12-02",
+          "title": "번아웃이 온 성균관대생",
+          "publishedAt": "2026-11-25T21:30:08Z",
+          "viewCount": 3245,
+          "likeCount": 68,
+          "commentCount": 2,
+          "durationSeconds": 41
         }
       ],
       "thumbnailFeatures": null
@@ -10994,8 +11091,8 @@
       "publishedAt": "2026-11-22T20:09:04Z",
       "durationSeconds": 52,
       "isShort": true,
-      "likeRate": 1.8331990330378727,
-      "commentRate": 0.020145044319097503,
+      "likeRate": 1.8156424581005588,
+      "commentRate": 0.019952114924181964,
       "dailyStats": [
         {
           "date": "2026-11-23",
@@ -11065,6 +11162,15 @@
           "title": "제발나너무공부하기싫어 와 미쳤다너무하기싫네",
           "publishedAt": "2026-11-22T20:09:04Z",
           "viewCount": 4964,
+          "likeCount": 91,
+          "commentCount": 1,
+          "durationSeconds": 52
+        },
+        {
+          "date": "2026-12-02",
+          "title": "제발나너무공부하기싫어 와 미쳤다너무하기싫네",
+          "publishedAt": "2026-11-22T20:09:04Z",
+          "viewCount": 5012,
           "likeCount": 91,
           "commentCount": 1,
           "durationSeconds": 52
@@ -11642,8 +11748,8 @@
       "publishedAt": "2026-11-23T18:04:30Z",
       "durationSeconds": 47,
       "isShort": true,
-      "likeRate": 1.9404915912031047,
-      "commentRate": 0.129366106080207,
+      "likeRate": 1.9206145966709345,
+      "commentRate": 0.12804097311139565,
       "dailyStats": [
         {
           "date": "2026-11-24",
@@ -11707,6 +11813,15 @@
           "likeCount": 30,
           "commentCount": 2,
           "durationSeconds": 47
+        },
+        {
+          "date": "2026-12-02",
+          "title": "나는 진짜 개똥벌레다",
+          "publishedAt": "2026-11-23T18:04:30Z",
+          "viewCount": 1562,
+          "likeCount": 30,
+          "commentCount": 2,
+          "durationSeconds": 47
         }
       ],
       "thumbnailFeatures": null
@@ -11717,8 +11832,8 @@
       "publishedAt": "2026-11-24T21:10:49Z",
       "durationSeconds": 67,
       "isShort": true,
-      "likeRate": 3.3264033264033266,
-      "commentRate": 0.4158004158004158,
+      "likeRate": 3.3143939393939394,
+      "commentRate": 0.3787878787878788,
       "dailyStats": [
         {
           "date": "2026-11-25",
@@ -11771,6 +11886,15 @@
           "publishedAt": "2026-11-24T21:10:49Z",
           "viewCount": 962,
           "likeCount": 32,
+          "commentCount": 4,
+          "durationSeconds": 67
+        },
+        {
+          "date": "2026-12-02",
+          "title": "행복하면 됐지.",
+          "publishedAt": "2026-11-24T21:10:49Z",
+          "viewCount": 1056,
+          "likeCount": 35,
           "commentCount": 4,
           "durationSeconds": 67
         }
@@ -12065,8 +12189,8 @@
       "publishedAt": "2026-11-14T18:21:18Z",
       "durationSeconds": 47,
       "isShort": true,
-      "likeRate": 1.6960352422907488,
-      "commentRate": 0.04405286343612335,
+      "likeRate": 1.6952884191985909,
+      "commentRate": 0.044033465433729636,
       "dailyStats": [
         {
           "date": "2026-11-15",
@@ -12208,6 +12332,15 @@
           "title": "폴란드 빠이🇵🇱🇵🇱",
           "publishedAt": "2026-11-14T18:21:18Z",
           "viewCount": 4540,
+          "likeCount": 77,
+          "commentCount": 2,
+          "durationSeconds": 47
+        },
+        {
+          "date": "2026-12-02",
+          "title": "폴란드 빠이🇵🇱🇵🇱",
+          "publishedAt": "2026-11-14T18:21:18Z",
+          "viewCount": 4542,
           "likeCount": 77,
           "commentCount": 2,
           "durationSeconds": 47
@@ -16472,8 +16605,8 @@
       "publishedAt": "2026-11-05T21:33:11Z",
       "durationSeconds": 54,
       "isShort": true,
-      "likeRate": 1.5589569160997732,
-      "commentRate": 0.08503401360544217,
+      "likeRate": 1.5558698727015559,
+      "commentRate": 0.08486562942008487,
       "dailyStats": [
         {
           "date": "2026-11-06",
@@ -16696,6 +16829,15 @@
           "title": "덴마크에서 엽떡 먹는 권력.",
           "publishedAt": "2026-11-05T21:33:11Z",
           "viewCount": 3528,
+          "likeCount": 55,
+          "commentCount": 3,
+          "durationSeconds": 54
+        },
+        {
+          "date": "2026-12-02",
+          "title": "덴마크에서 엽떡 먹는 권력.",
+          "publishedAt": "2026-11-05T21:33:11Z",
+          "viewCount": 3535,
           "likeCount": 55,
           "commentCount": 3,
           "durationSeconds": 54
@@ -18119,8 +18261,8 @@
       "publishedAt": "2026-11-28T22:05:41Z",
       "durationSeconds": 42,
       "isShort": true,
-      "likeRate": 3.858520900321544,
-      "commentRate": 0.8038585209003215,
+      "likeRate": 3.753351206434316,
+      "commentRate": 0.6702412868632708,
       "dailyStats": [
         {
           "date": "2026-11-29",
@@ -18137,6 +18279,15 @@
           "publishedAt": "2026-11-28T22:05:41Z",
           "viewCount": 622,
           "likeCount": 24,
+          "commentCount": 5,
+          "durationSeconds": 42
+        },
+        {
+          "date": "2026-12-02",
+          "title": "크리스마스 한정 맥주!!!🩷🩷🩷🩷",
+          "publishedAt": "2026-11-28T22:05:41Z",
+          "viewCount": 746,
+          "likeCount": 28,
           "commentCount": 5,
           "durationSeconds": 42
         }
@@ -18701,8 +18852,8 @@
       "publishedAt": "2026-11-17T17:24:33Z",
       "durationSeconds": 35,
       "isShort": true,
-      "likeRate": 1.7524024872809498,
-      "commentRate": 0.05652911249293386,
+      "likeRate": 1.7484489565707841,
+      "commentRate": 0.05640157924421885,
       "dailyStats": [
         {
           "date": "2026-11-18",
@@ -18820,6 +18971,36 @@
           "likeCount": 62,
           "commentCount": 2,
           "durationSeconds": 35
+        },
+        {
+          "date": "2026-12-02",
+          "title": "손바닥만한 빵 하나에 만원, 쥬글게",
+          "publishedAt": "2026-11-17T17:24:33Z",
+          "viewCount": 3546,
+          "likeCount": 62,
+          "commentCount": 2,
+          "durationSeconds": 35
+        }
+      ],
+      "thumbnailFeatures": null
+    },
+    {
+      "videoId": "iZVU1VruRq4",
+      "title": "[#35 대딩로그] 제가 대학교 3학년 기말고사를 친다네요.... 진짜 ㅁㅊ겟다;;;",
+      "publishedAt": "2026-11-30T10:00:11Z",
+      "durationSeconds": 1151,
+      "isShort": false,
+      "likeRate": 0.9696969696969697,
+      "commentRate": 0.19047619047619047,
+      "dailyStats": [
+        {
+          "date": "2026-12-02",
+          "title": "[#35 대딩로그] 제가 대학교 3학년 기말고사를 친다네요.... 진짜 ㅁㅊ겟다;;;",
+          "publishedAt": "2026-11-30T10:00:11Z",
+          "viewCount": 5775,
+          "likeCount": 56,
+          "commentCount": 11,
+          "durationSeconds": 1151
         }
       ],
       "thumbnailFeatures": null
@@ -19772,8 +19953,8 @@
       "publishedAt": "2026-11-02T10:07:28Z",
       "durationSeconds": 1150,
       "isShort": false,
-      "likeRate": 0.3115794244278269,
-      "commentRate": 0.09630636755041921,
+      "likeRate": 0.31082226617688613,
+      "commentRate": 0.09607233681831025,
       "dailyStats": [
         {
           "date": "2026-11-03",
@@ -20023,6 +20204,15 @@
           "title": "3년 전 수능 치고 성균관대 왔다가. 각자 유럽 교환학생 가서. 유럽에서 만나기 [#33 대딩로그]",
           "publishedAt": "2026-11-02T10:07:28Z",
           "viewCount": 17652,
+          "likeCount": 55,
+          "commentCount": 17,
+          "durationSeconds": 1150
+        },
+        {
+          "date": "2026-12-02",
+          "title": "3년 전 수능 치고 성균관대 왔다가. 각자 유럽 교환학생 가서. 유럽에서 만나기 [#33 대딩로그]",
+          "publishedAt": "2026-11-02T10:07:28Z",
+          "viewCount": 17695,
           "likeCount": 55,
           "commentCount": 17,
           "durationSeconds": 1150
@@ -23150,8 +23340,8 @@
       "publishedAt": "2026-11-12T20:20:46Z",
       "durationSeconds": 60,
       "isShort": true,
-      "likeRate": 1.5710233471525201,
-      "commentRate": 0.04363953742090334,
+      "likeRate": 1.5706806282722512,
+      "commentRate": 0.04363001745200698,
       "dailyStats": [
         {
           "date": "2026-11-13",
@@ -23311,6 +23501,15 @@
           "title": "유럽 교환학생은 공부 안하나요",
           "publishedAt": "2026-11-12T20:20:46Z",
           "viewCount": 4583,
+          "likeCount": 72,
+          "commentCount": 2,
+          "durationSeconds": 60
+        },
+        {
+          "date": "2026-12-02",
+          "title": "유럽 교환학생은 공부 안하나요",
+          "publishedAt": "2026-11-12T20:20:46Z",
+          "viewCount": 4584,
           "likeCount": 72,
           "commentCount": 2,
           "durationSeconds": 60
@@ -23581,6 +23780,15 @@
         },
         {
           "date": "2026-11-30",
+          "title": "나 여기서 살아도 되니?💋",
+          "publishedAt": "2026-11-01T22:26:27Z",
+          "viewCount": 3652,
+          "likeCount": 67,
+          "commentCount": 6,
+          "durationSeconds": 44
+        },
+        {
+          "date": "2026-12-02",
           "title": "나 여기서 살아도 되니?💋",
           "publishedAt": "2026-11-01T22:26:27Z",
           "viewCount": 3652,
@@ -26147,8 +26355,8 @@
       "publishedAt": "2026-11-20T09:04:08Z",
       "durationSeconds": 1003,
       "isShort": false,
-      "likeRate": 0.8512769153730596,
-      "commentRate": 0.3672174929060257,
+      "likeRate": 0.8492569002123143,
+      "commentRate": 0.3593009962436714,
       "dailyStats": [
         {
           "date": "2026-11-21",
@@ -26237,6 +26445,15 @@
           "publishedAt": "2026-11-20T09:04:08Z",
           "viewCount": 5991,
           "likeCount": 51,
+          "commentCount": 22,
+          "durationSeconds": 1003
+        },
+        {
+          "date": "2026-12-02",
+          "title": "[#34 대딩로그] 해리포터 덕분에 성균관대 온 여성의 해리포터 마을 여행.  / 수능 너무 수고 많으셨어요!!!!",
+          "publishedAt": "2026-11-20T09:04:08Z",
+          "viewCount": 6123,
+          "likeCount": 52,
           "commentCount": 22,
           "durationSeconds": 1003
         }
@@ -26813,8 +27030,8 @@
       "publishedAt": "2026-11-21T20:53:45Z",
       "durationSeconds": 53,
       "isShort": true,
-      "likeRate": 1.6929588303193535,
-      "commentRate": 0.15390534821085033,
+      "likeRate": 1.685178092684795,
+      "commentRate": 0.15319800842589046,
       "dailyStats": [
         {
           "date": "2026-11-22",
@@ -26896,6 +27113,15 @@
           "likeCount": 44,
           "commentCount": 4,
           "durationSeconds": 53
+        },
+        {
+          "date": "2026-12-02",
+          "title": "말차초코칩쿠키 바나나브레드",
+          "publishedAt": "2026-11-21T20:53:45Z",
+          "viewCount": 2611,
+          "likeCount": 44,
+          "commentCount": 4,
+          "durationSeconds": 53
         }
       ],
       "thumbnailFeatures": null
@@ -26906,8 +27132,8 @@
       "publishedAt": "2026-11-03T20:50:49Z",
       "durationSeconds": 47,
       "isShort": true,
-      "likeRate": 1.777434312210201,
-      "commentRate": 0.13523956723338484,
+      "likeRate": 1.7757189731712024,
+      "commentRate": 0.13510905230650455,
       "dailyStats": [
         {
           "date": "2026-11-04",
@@ -27148,6 +27374,15 @@
           "title": "성균관대에서 덴마크 공대 간 교환학생",
           "publishedAt": "2026-11-03T20:50:49Z",
           "viewCount": 5176,
+          "likeCount": 92,
+          "commentCount": 7,
+          "durationSeconds": 47
+        },
+        {
+          "date": "2026-12-02",
+          "title": "성균관대에서 덴마크 공대 간 교환학생",
+          "publishedAt": "2026-11-03T20:50:49Z",
+          "viewCount": 5181,
           "likeCount": 92,
           "commentCount": 7,
           "durationSeconds": 47
@@ -29101,6 +29336,15 @@
         },
         {
           "date": "2026-11-30",
+          "title": "이런 날도 잇는 거지……",
+          "publishedAt": "2026-11-02T20:42:24Z",
+          "viewCount": 3467,
+          "likeCount": 60,
+          "commentCount": 6,
+          "durationSeconds": 32
+        },
+        {
+          "date": "2026-12-02",
           "title": "이런 날도 잇는 거지……",
           "publishedAt": "2026-11-02T20:42:24Z",
           "viewCount": 3467,

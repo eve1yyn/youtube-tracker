@@ -848,6 +848,13 @@
       "subscriberCount": 2990000,
       "totalViewCount": 360304244,
       "videoCount": 233
+    },
+    {
+      "date": "2026-12-02",
+      "title": "지현꿍",
+      "subscriberCount": 2990000,
+      "totalViewCount": 360345366,
+      "videoCount": 233
     }
   ],
   "videos": [
@@ -1253,8 +1260,8 @@
       "publishedAt": "2026-11-25T15:19:44Z",
       "durationSeconds": 1207,
       "isShort": false,
-      "likeRate": 1.1943406156482055,
-      "commentRate": 0.09142909827091442,
+      "likeRate": 1.147426006452518,
+      "commentRate": 0.08521531771636975,
       "dailyStats": [
         {
           "date": "2026-11-26",
@@ -1299,6 +1306,15 @@
           "viewCount": 260311,
           "likeCount": 3109,
           "commentCount": 238,
+          "durationSeconds": 1207
+        },
+        {
+          "date": "2026-12-02",
+          "title": "vlog | MBA 진학 준비부터 결과 발표 🎓 | 정전(?)된 집에서 요리하고 🚘 차에서 혼밥하는 자취생 일상 | 겨울 집밥으로 참치 무조림, 고등어 덮밥, 슬랩 샌드위치",
+          "publishedAt": "2026-11-25T15:19:44Z",
+          "viewCount": 285160,
+          "likeCount": 3272,
+          "commentCount": 243,
           "durationSeconds": 1207
         }
       ],
