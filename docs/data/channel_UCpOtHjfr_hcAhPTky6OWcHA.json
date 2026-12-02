@@ -855,6 +855,13 @@
       "subscriberCount": 1010000,
       "totalViewCount": 16624019,
       "videoCount": 212
+    },
+    {
+      "date": "2026-12-03",
+      "title": "세빈 SEBIN",
+      "subscriberCount": 1010000,
+      "totalViewCount": 16675636,
+      "videoCount": 213
     }
   ],
   "videos": [
@@ -864,8 +871,8 @@
       "publishedAt": "2026-11-10T09:47:49Z",
       "durationSeconds": 880,
       "isShort": false,
-      "likeRate": 2.158602048197358,
-      "commentRate": 0.2055811474473674,
+      "likeRate": 2.1639443665441314,
+      "commentRate": 0.2046462273089021,
       "dailyStats": [
         {
           "date": "2026-11-11",
@@ -1053,6 +1060,15 @@
           "publishedAt": "2026-11-10T09:47:49Z",
           "viewCount": 26267,
           "likeCount": 567,
+          "commentCount": 54,
+          "durationSeconds": 880
+        },
+        {
+          "date": "2026-12-03",
+          "title": "요청 많았던 청순 메이크업˚✧₊⁎ 🐰",
+          "publishedAt": "2026-11-10T09:47:49Z",
+          "viewCount": 26387,
+          "likeCount": 571,
           "commentCount": 54,
           "durationSeconds": 880
         }
@@ -3355,6 +3371,27 @@
       "thumbnailFeatures": null
     },
     {
+      "videoId": "DsQTYmhWOkY",
+      "title": "GRWM 딸기우유 메컵했어~🍓🐰",
+      "publishedAt": "2026-12-02T13:07:47Z",
+      "durationSeconds": 123,
+      "isShort": true,
+      "likeRate": 5.545343137254902,
+      "commentRate": 0.24509803921568626,
+      "dailyStats": [
+        {
+          "date": "2026-12-03",
+          "title": "GRWM 딸기우유 메컵했어~🍓🐰",
+          "publishedAt": "2026-12-02T13:07:47Z",
+          "viewCount": 3264,
+          "likeCount": 181,
+          "commentCount": 8,
+          "durationSeconds": 123
+        }
+      ],
+      "thumbnailFeatures": null
+    },
+    {
       "videoId": "LCTs7vg6tP4",
       "title": "상해 패션위크 준비🖤",
       "publishedAt": "2026-10-19T02:39:54Z",
@@ -5625,8 +5662,8 @@
       "publishedAt": "2026-11-15T10:45:57Z",
       "durationSeconds": 1148,
       "isShort": false,
-      "likeRate": 1.5099252519659707,
-      "commentRate": 0.0643476569222366,
+      "likeRate": 1.4988569286297109,
+      "commentRate": 0.06321809507707461,
       "dailyStats": [
         {
           "date": "2026-11-16",
@@ -5771,6 +5808,15 @@
           "likeCount": 2018,
           "commentCount": 86,
           "durationSeconds": 1148
+        },
+        {
+          "date": "2026-12-03",
+          "title": "새 집 미리 공개 🏠 이사집 보러 갔다가 운동하고 혼밥해먹는 자취생의 일상",
+          "publishedAt": "2026-11-15T10:45:57Z",
+          "viewCount": 136037,
+          "likeCount": 2039,
+          "commentCount": 86,
+          "durationSeconds": 1148
         }
       ],
       "thumbnailFeatures": null
@@ -5781,8 +5827,8 @@
       "publishedAt": "2026-11-29T10:00:17Z",
       "durationSeconds": 1058,
       "isShort": false,
-      "likeRate": 2.3035594358629954,
-      "commentRate": 0.105216028654578,
+      "likeRate": 2.1179417289771263,
+      "commentRate": 0.09024273453902537,
       "dailyStats": [
         {
           "date": "2026-11-30",
@@ -5801,6 +5847,15 @@
           "likeCount": 1029,
           "commentCount": 47,
           "durationSeconds": 1058
+        },
+        {
+          "date": "2026-12-03",
+          "title": "집에서도 정신없는 집순이의 24시간🏠 여행 짐싸기부터 옷 정리, 고양이들과의 하루🐱",
+          "publishedAt": "2026-11-29T10:00:17Z",
+          "viewCount": 54298,
+          "likeCount": 1150,
+          "commentCount": 49,
+          "durationSeconds": 1058
         }
       ],
       "thumbnailFeatures": null
@@ -5811,8 +5866,8 @@
       "publishedAt": "2026-11-22T10:00:12Z",
       "durationSeconds": 970,
       "isShort": false,
-      "likeRate": 2.241783554769446,
-      "commentRate": 0.11311751881864177,
+      "likeRate": 2.2323591151299853,
+      "commentRate": 0.11101243339253995,
       "dailyStats": [
         {
           "date": "2026-11-23",
@@ -5892,6 +5947,15 @@
           "publishedAt": "2026-11-22T10:00:12Z",
           "viewCount": 48622,
           "likeCount": 1090,
+          "commentCount": 55,
+          "durationSeconds": 970
+        },
+        {
+          "date": "2026-12-03",
+          "title": "이사, 플리마켓 그리고 1일 육아까지,,🍼 정신없었던 3일 브이로그",
+          "publishedAt": "2026-11-22T10:00:12Z",
+          "viewCount": 49544,
+          "likeCount": 1106,
           "commentCount": 55,
           "durationSeconds": 970
         }
@@ -7920,8 +7984,8 @@
       "publishedAt": "2026-12-01T05:51:20Z",
       "durationSeconds": 13,
       "isShort": true,
-      "likeRate": 5.152371976123154,
-      "commentRate": 0.15708451146716934,
+      "likeRate": 4.394074404098909,
+      "commentRate": 0.07239919803965249,
       "dailyStats": [
         {
           "date": "2026-12-02",
@@ -7930,6 +7994,15 @@
           "viewCount": 6366,
           "likeCount": 328,
           "commentCount": 10,
+          "durationSeconds": 13
+        },
+        {
+          "date": "2026-12-03",
+          "title": "여자의 변신과정 ㅎㄷㄷ",
+          "publishedAt": "2026-12-01T05:51:20Z",
+          "viewCount": 17956,
+          "likeCount": 789,
+          "commentCount": 13,
           "durationSeconds": 13
         }
       ],
