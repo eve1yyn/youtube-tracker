@@ -869,6 +869,13 @@
       "subscriberCount": 8790,
       "totalViewCount": 1459779,
       "videoCount": 28
+    },
+    {
+      "date": "2026-12-05",
+      "title": "김곰돌자취일기",
+      "subscriberCount": 8790,
+      "totalViewCount": 1459792,
+      "videoCount": 28
     }
   ],
   "videos": [
@@ -2288,8 +2295,8 @@
       "publishedAt": "2026-11-06T14:01:38Z",
       "durationSeconds": 35,
       "isShort": true,
-      "likeRate": 4.787234042553192,
-      "commentRate": 1.5957446808510638,
+      "likeRate": 4.736842105263158,
+      "commentRate": 1.5789473684210527,
       "dailyStats": [
         {
           "date": "2026-11-07",
@@ -2530,6 +2537,15 @@
           "title": "겨울 잠옷 이것보고 구매하세요! #잠옷추천",
           "publishedAt": "2026-11-06T14:01:38Z",
           "viewCount": 188,
+          "likeCount": 9,
+          "commentCount": 3,
+          "durationSeconds": 35
+        },
+        {
+          "date": "2026-12-05",
+          "title": "겨울 잠옷 이것보고 구매하세요! #잠옷추천",
+          "publishedAt": "2026-11-06T14:01:38Z",
+          "viewCount": 190,
           "likeCount": 9,
           "commentCount": 3,
           "durationSeconds": 35
