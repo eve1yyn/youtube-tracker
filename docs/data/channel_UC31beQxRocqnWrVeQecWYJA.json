@@ -876,6 +876,13 @@
       "subscriberCount": 59900,
       "totalViewCount": 29204484,
       "videoCount": 790
+    },
+    {
+      "date": "2026-12-06",
+      "title": "상큼한 뿌미맘_MinimalTV",
+      "subscriberCount": 59900,
+      "totalViewCount": 29206547,
+      "videoCount": 790
     }
   ],
   "videos": [
@@ -2295,8 +2302,8 @@
       "publishedAt": "2026-11-14T03:43:26Z",
       "durationSeconds": 51,
       "isShort": true,
-      "likeRate": 2.836658354114713,
-      "commentRate": 0.18703241895261846,
+      "likeRate": 2.8217054263565893,
+      "commentRate": 0.18604651162790697,
       "dailyStats": [
         {
           "date": "2026-11-14",
@@ -2483,6 +2490,15 @@
           "title": "❤️크리스마스 트리는 여전히 소망을 주네요",
           "publishedAt": "2026-11-14T03:43:26Z",
           "viewCount": 3208,
+          "likeCount": 91,
+          "commentCount": 6,
+          "durationSeconds": 51
+        },
+        {
+          "date": "2026-12-06",
+          "title": "❤️크리스마스 트리는 여전히 소망을 주네요",
+          "publishedAt": "2026-11-14T03:43:26Z",
+          "viewCount": 3225,
           "likeCount": 91,
           "commentCount": 6,
           "durationSeconds": 51
@@ -4752,8 +4768,8 @@
       "publishedAt": "2026-11-17T11:39:26Z",
       "durationSeconds": 52,
       "isShort": true,
-      "likeRate": 1.934432905721849,
-      "commentRate": 0.040724903278354714,
+      "likeRate": 1.9091639871382637,
+      "commentRate": 0.04019292604501608,
       "dailyStats": [
         {
           "date": "2026-11-18",
@@ -4904,6 +4920,15 @@
           "title": "💙가계부 쓰는데 왜 돈이 없어요?",
           "publishedAt": "2026-11-17T11:39:26Z",
           "viewCount": 4911,
+          "likeCount": 95,
+          "commentCount": 2,
+          "durationSeconds": 52
+        },
+        {
+          "date": "2026-12-06",
+          "title": "💙가계부 쓰는데 왜 돈이 없어요?",
+          "publishedAt": "2026-11-17T11:39:26Z",
+          "viewCount": 4976,
           "likeCount": 95,
           "commentCount": 2,
           "durationSeconds": 52

@@ -876,9 +876,37 @@
       "subscriberCount": 17500,
       "totalViewCount": 2695693,
       "videoCount": 75
+    },
+    {
+      "date": "2026-12-06",
+      "title": "고초희 Daily Chohees",
+      "subscriberCount": 17500,
+      "totalViewCount": 2696414,
+      "videoCount": 76
     }
   ],
   "videos": [
+    {
+      "videoId": "PWj4SpvrIaY",
+      "title": "EP 62. 이걸 찍는 날이 올 줄이야.. | 마케팅 고인물의 퇴사 브이로그 | vlog",
+      "publishedAt": "2026-12-06T00:00:39Z",
+      "durationSeconds": 1680,
+      "isShort": false,
+      "likeRate": 2.727272727272727,
+      "commentRate": 0.6473829201101928,
+      "dailyStats": [
+        {
+          "date": "2026-12-06",
+          "title": "EP 62. 이걸 찍는 날이 올 줄이야.. | 마케팅 고인물의 퇴사 브이로그 | vlog",
+          "publishedAt": "2026-12-06T00:00:39Z",
+          "viewCount": 7260,
+          "likeCount": 198,
+          "commentCount": 47,
+          "durationSeconds": 1680
+        }
+      ],
+      "thumbnailFeatures": null
+    },
     {
       "videoId": "ohrt5Sb2Y4U",
       "title": "EP 61. 나를 위한 생일선물 | 요즘 쓰는 꿀템들 | 말하는 대로 이루어진다 | 여름기록 브이로그 vlog",
