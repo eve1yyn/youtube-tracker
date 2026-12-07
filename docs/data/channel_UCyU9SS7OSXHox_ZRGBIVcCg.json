@@ -883,17 +883,24 @@
       "subscriberCount": 17500,
       "totalViewCount": 2696414,
       "videoCount": 76
+    },
+    {
+      "date": "2026-12-07",
+      "title": "고초희 Daily Chohees",
+      "subscriberCount": 17500,
+      "totalViewCount": 2710938,
+      "videoCount": 76
     }
   ],
   "videos": [
     {
       "videoId": "PWj4SpvrIaY",
-      "title": "EP 62. 이걸 찍는 날이 올 줄이야.. | 마케팅 고인물의 퇴사 브이로그 | vlog",
+      "title": "EP 62. 마케팅 고인물의 퇴사 브이로그 | 늙크크가 이직하는 법 |  vlog",
       "publishedAt": "2026-12-06T00:00:39Z",
       "durationSeconds": 1680,
       "isShort": false,
-      "likeRate": 2.727272727272727,
-      "commentRate": 0.6473829201101928,
+      "likeRate": 1.6489436454771162,
+      "commentRate": 0.313861432519792,
       "dailyStats": [
         {
           "date": "2026-12-06",
@@ -902,6 +909,15 @@
           "viewCount": 7260,
           "likeCount": 198,
           "commentCount": 47,
+          "durationSeconds": 1680
+        },
+        {
+          "date": "2026-12-07",
+          "title": "EP 62. 마케팅 고인물의 퇴사 브이로그 | 늙크크가 이직하는 법 |  vlog",
+          "publishedAt": "2026-12-06T00:00:39Z",
+          "viewCount": 21347,
+          "likeCount": 352,
+          "commentCount": 67,
           "durationSeconds": 1680
         }
       ],
