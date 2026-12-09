@@ -897,6 +897,13 @@
       "subscriberCount": 8790,
       "totalViewCount": 1459846,
       "videoCount": 29
+    },
+    {
+      "date": "2026-12-09",
+      "title": "김곰돌자취일기",
+      "subscriberCount": 8790,
+      "totalViewCount": 1461140,
+      "videoCount": 29
     }
   ],
   "videos": [
@@ -2589,8 +2596,8 @@
       "publishedAt": "2026-12-08T07:45:43Z",
       "durationSeconds": 40,
       "isShort": true,
-      "likeRate": 1.406799531066823,
-      "commentRate": 0,
+      "likeRate": 1.0325655281969817,
+      "commentRate": 0.07942811755361398,
       "dailyStats": [
         {
           "date": "2026-12-08",
@@ -2599,6 +2606,15 @@
           "viewCount": 853,
           "likeCount": 12,
           "commentCount": 0,
+          "durationSeconds": 40
+        },
+        {
+          "date": "2026-12-09",
+          "title": "사쿠란보 2003년 vs 2026년… 여러분의 선택은?",
+          "publishedAt": "2026-12-08T07:45:43Z",
+          "viewCount": 1259,
+          "likeCount": 13,
+          "commentCount": 1,
           "durationSeconds": 40
         }
       ],
