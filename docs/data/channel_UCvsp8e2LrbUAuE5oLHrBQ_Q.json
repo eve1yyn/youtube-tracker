@@ -911,6 +911,13 @@
       "subscriberCount": 727000,
       "totalViewCount": 127855162,
       "videoCount": 364
+    },
+    {
+      "date": "2026-12-11",
+      "title": "효뎡 Dyeong",
+      "subscriberCount": 727000,
+      "totalViewCount": 127867777,
+      "videoCount": 365
     }
   ],
   "videos": [
@@ -920,8 +927,8 @@
       "publishedAt": "2026-12-04T05:17:04Z",
       "durationSeconds": 37,
       "isShort": true,
-      "likeRate": 2.2491715433970247,
-      "commentRate": 0.021152083480222805,
+      "likeRate": 2.2367779248832833,
+      "commentRate": 0.020904466587694237,
       "dailyStats": [
         {
           "date": "2026-12-05",
@@ -974,6 +981,15 @@
           "publishedAt": "2026-12-04T05:17:04Z",
           "viewCount": 14183,
           "likeCount": 319,
+          "commentCount": 3,
+          "durationSeconds": 37
+        },
+        {
+          "date": "2026-12-11",
+          "title": "집에서 이자카야 한상🍶 깻잎 육회와 단새우 | Perilla Beef Tartare & Sweet Shrimp",
+          "publishedAt": "2026-12-04T05:17:04Z",
+          "viewCount": 14351,
+          "likeCount": 321,
           "commentCount": 3,
           "durationSeconds": 37
         }
@@ -2387,8 +2403,8 @@
       "publishedAt": "2026-12-01T09:00:10Z",
       "durationSeconds": 778,
       "isShort": false,
-      "likeRate": 1.4531959907050949,
-      "commentRate": 0.03606978115353934,
+      "likeRate": 1.4439204959138818,
+      "commentRate": 0.03538353712889814,
       "dailyStats": [
         {
           "date": "2026-12-02",
@@ -2468,6 +2484,15 @@
           "publishedAt": "2026-12-01T09:00:10Z",
           "viewCount": 144165,
           "likeCount": 2095,
+          "commentCount": 52,
+          "durationSeconds": 778
+        },
+        {
+          "date": "2026-12-11",
+          "title": "마지막 자취방 브이로그📦 이사 직전까지 부지런히 냉털하고 셀프 도배하는 일상 | 보늬밤 바스크치즈케이크, 스모어쿠키, 마녀스프, 로제열라면",
+          "publishedAt": "2026-12-01T09:00:10Z",
+          "viewCount": 146961,
+          "likeCount": 2122,
           "commentCount": 52,
           "durationSeconds": 778
         }
@@ -3035,8 +3060,8 @@
       "publishedAt": "2026-12-05T01:07:27Z",
       "durationSeconds": 57,
       "isShort": true,
-      "likeRate": 2.986666666666667,
-      "commentRate": 0.021333333333333333,
+      "likeRate": 2.9461102956594676,
+      "commentRate": 0.020968756552736424,
       "dailyStats": [
         {
           "date": "2026-12-05",
@@ -3091,6 +3116,36 @@
           "likeCount": 280,
           "commentCount": 2,
           "durationSeconds": 57
+        },
+        {
+          "date": "2026-12-11",
+          "title": "주말 홈베이킹🥖 포카치아 굽고 감바스까지 만들어 먹는 날 | Focaccia & Gambas",
+          "publishedAt": "2026-12-05T01:07:27Z",
+          "viewCount": 9538,
+          "likeCount": 281,
+          "commentCount": 2,
+          "durationSeconds": 57
+        }
+      ],
+      "thumbnailFeatures": null
+    },
+    {
+      "videoId": "NZ1t0CeNELc",
+      "title": "드디어 이사했어요🏠 이사하자마자 구축 아파트 셀프로 뜯어고치는 직장인 일상 | 이삿날 짜장면, 카레돈가스, 묵은지 김치찜",
+      "publishedAt": "2026-12-11T11:11:21Z",
+      "durationSeconds": 874,
+      "isShort": false,
+      "likeRate": 6.072614330084609,
+      "commentRate": 0.4605333618935418,
+      "dailyStats": [
+        {
+          "date": "2026-12-11",
+          "title": "드디어 이사했어요🏠 이사하자마자 구축 아파트 셀프로 뜯어고치는 직장인 일상 | 이삿날 짜장면, 카레돈가스, 묵은지 김치찜",
+          "publishedAt": "2026-12-11T11:11:21Z",
+          "viewCount": 9337,
+          "likeCount": 567,
+          "commentCount": 43,
+          "durationSeconds": 874
         }
       ],
       "thumbnailFeatures": null
@@ -3101,8 +3156,8 @@
       "publishedAt": "2026-11-17T09:00:32Z",
       "durationSeconds": 1114,
       "isShort": false,
-      "likeRate": 1.2062510236184483,
-      "commentRate": 0.12492906086102024,
+      "likeRate": 1.204257191406724,
+      "commentRate": 0.12440830197839545,
       "dailyStats": [
         {
           "date": "2026-11-18",
@@ -3301,6 +3356,15 @@
           "likeCount": 3167,
           "commentCount": 328,
           "durationSeconds": 1114
+        },
+        {
+          "date": "2026-12-11",
+          "title": "결혼 소식💍 이사 앞두고 부지런히 냉털하고 상견례 선물 만드는 일상 | 곶감샌드·육회깻잎무침·밥버거 도시락·바질포카치아·감바스·된장술밥",
+          "publishedAt": "2026-11-17T09:00:32Z",
+          "viewCount": 263648,
+          "likeCount": 3175,
+          "commentCount": 328,
+          "durationSeconds": 1114
         }
       ],
       "thumbnailFeatures": null
@@ -3311,8 +3375,8 @@
       "publishedAt": "2026-11-26T11:56:31Z",
       "durationSeconds": 42,
       "isShort": true,
-      "likeRate": 2.222807942365138,
-      "commentRate": 0.017571604287471447,
+      "likeRate": 2.234685829462799,
+      "commentRate": 0.01752694768206117,
       "dailyStats": [
         {
           "date": "2026-11-27",
@@ -3428,6 +3492,15 @@
           "publishedAt": "2026-11-26T11:56:31Z",
           "viewCount": 11382,
           "likeCount": 253,
+          "commentCount": 2,
+          "durationSeconds": 42
+        },
+        {
+          "date": "2026-12-11",
+          "title": "출근 전 밥버거 대량생산🍙 한 번에 만들어 냉동해두는 도시락 | Rice Burger Meal Prep",
+          "publishedAt": "2026-11-26T11:56:31Z",
+          "viewCount": 11411,
+          "likeCount": 255,
           "commentCount": 2,
           "durationSeconds": 42
         }
@@ -4841,8 +4914,8 @@
       "publishedAt": "2026-11-27T03:56:13Z",
       "durationSeconds": 31,
       "isShort": true,
-      "likeRate": 1.9077233380956384,
-      "commentRate": 0.016808135137406505,
+      "likeRate": 1.9114688128772637,
+      "commentRate": 0.01676727028839705,
       "dailyStats": [
         {
           "date": "2026-11-27",
@@ -4958,6 +5031,15 @@
           "publishedAt": "2026-11-27T03:56:13Z",
           "viewCount": 11899,
           "likeCount": 227,
+          "commentCount": 2,
+          "durationSeconds": 31
+        },
+        {
+          "date": "2026-12-11",
+          "title": "우삼겹으로 초간단 갈비탕🥩 뜨끈하게 한 그릇 | Beef Galbitang",
+          "publishedAt": "2026-11-27T03:56:13Z",
+          "viewCount": 11928,
+          "likeCount": 228,
           "commentCount": 2,
           "durationSeconds": 31
         }
@@ -6875,8 +6957,8 @@
       "publishedAt": "2026-12-09T12:15:10Z",
       "durationSeconds": 33,
       "isShort": true,
-      "likeRate": 2.0220082530949104,
-      "commentRate": 0.041265474552957364,
+      "likeRate": 2.0223152022315203,
+      "commentRate": 0.03486750348675035,
       "dailyStats": [
         {
           "date": "2026-12-10",
@@ -6884,6 +6966,15 @@
           "publishedAt": "2026-12-09T12:15:10Z",
           "viewCount": 7270,
           "likeCount": 147,
+          "commentCount": 3,
+          "durationSeconds": 33
+        },
+        {
+          "date": "2026-12-11",
+          "title": "퇴근 후 새우구이와 마라탕🦐 얼큰하고 푸짐하게 먹는 저녁 | Grilled Shrimp & Mala Tang",
+          "publishedAt": "2026-12-09T12:15:10Z",
+          "viewCount": 8604,
+          "likeCount": 174,
           "commentCount": 3,
           "durationSeconds": 33
         }

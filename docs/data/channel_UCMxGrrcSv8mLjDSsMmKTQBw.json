@@ -911,6 +911,13 @@
       "subscriberCount": 8080,
       "totalViewCount": 2710193,
       "videoCount": 284
+    },
+    {
+      "date": "2026-12-11",
+      "title": "소소한 나의 미니멀라이프",
+      "subscriberCount": 8080,
+      "totalViewCount": 2710745,
+      "videoCount": 284
     }
   ],
   "videos": [
@@ -920,7 +927,7 @@
       "publishedAt": "2026-11-30T06:44:56Z",
       "durationSeconds": 41,
       "isShort": true,
-      "likeRate": 0.5810575246949448,
+      "likeRate": 0.5808887598024978,
       "commentRate": 0,
       "dailyStats": [
         {
@@ -1009,6 +1016,15 @@
           "title": "빈병 재사용 하기.",
           "publishedAt": "2026-11-30T06:44:56Z",
           "viewCount": 3442,
+          "likeCount": 20,
+          "commentCount": 0,
+          "durationSeconds": 41
+        },
+        {
+          "date": "2026-12-11",
+          "title": "빈병 재사용 하기.",
+          "publishedAt": "2026-11-30T06:44:56Z",
+          "viewCount": 3443,
           "likeCount": 20,
           "commentCount": 0,
           "durationSeconds": 41
@@ -1304,7 +1320,7 @@
       "publishedAt": "2026-12-08T10:34:48Z",
       "durationSeconds": 33,
       "isShort": true,
-      "likeRate": 1.1117287381878822,
+      "likeRate": 1.102588686481304,
       "commentRate": 0,
       "dailyStats": [
         {
@@ -1324,6 +1340,15 @@
           "likeCount": 20,
           "commentCount": 0,
           "durationSeconds": 33
+        },
+        {
+          "date": "2026-12-11",
+          "title": "남대문 스카프리오",
+          "publishedAt": "2026-12-08T10:34:48Z",
+          "viewCount": 2086,
+          "likeCount": 23,
+          "commentCount": 0,
+          "durationSeconds": 33
         }
       ],
       "thumbnailFeatures": null
@@ -1334,7 +1359,7 @@
       "publishedAt": "2026-11-27T06:35:15Z",
       "durationSeconds": 580,
       "isShort": false,
-      "likeRate": 1.2468827930174564,
+      "likeRate": 1.245753114382786,
       "commentRate": 0,
       "dailyStats": [
         {
@@ -1453,6 +1478,15 @@
           "likeCount": 55,
           "commentCount": 0,
           "durationSeconds": 580
+        },
+        {
+          "date": "2026-12-11",
+          "title": "매일이 깔끔한 집을 유지하려면",
+          "publishedAt": "2026-11-27T06:35:15Z",
+          "viewCount": 4415,
+          "likeCount": 55,
+          "commentCount": 0,
+          "durationSeconds": 580
         }
       ],
       "thumbnailFeatures": null
@@ -1463,8 +1497,8 @@
       "publishedAt": "2026-12-03T12:04:33Z",
       "durationSeconds": 34,
       "isShort": true,
-      "likeRate": 0.8194855451855224,
-      "commentRate": 0.45526974732529024,
+      "likeRate": 0.8152173913043478,
+      "commentRate": 0.4528985507246377,
       "dailyStats": [
         {
           "date": "2026-12-04",
@@ -1525,6 +1559,15 @@
           "title": "40대 영포티 금지 품목!",
           "publishedAt": "2026-12-03T12:04:33Z",
           "viewCount": 4393,
+          "likeCount": 36,
+          "commentCount": 20,
+          "durationSeconds": 34
+        },
+        {
+          "date": "2026-12-11",
+          "title": "40대 영포티 금지 품목!",
+          "publishedAt": "2026-12-03T12:04:33Z",
+          "viewCount": 4416,
           "likeCount": 36,
           "commentCount": 20,
           "durationSeconds": 34
@@ -3803,7 +3846,7 @@
       "publishedAt": "2026-12-01T04:48:24Z",
       "durationSeconds": 49,
       "isShort": true,
-      "likeRate": 1.1235955056179776,
+      "likeRate": 1.122334455667789,
       "commentRate": 0,
       "dailyStats": [
         {
@@ -3883,6 +3926,15 @@
           "title": "믿고 먹는 국산 간장(봄동비빔뱝)",
           "publishedAt": "2026-12-01T04:48:24Z",
           "viewCount": 890,
+          "likeCount": 10,
+          "commentCount": 0,
+          "durationSeconds": 49
+        },
+        {
+          "date": "2026-12-11",
+          "title": "믿고 먹는 국산 간장(봄동비빔뱝)",
+          "publishedAt": "2026-12-01T04:48:24Z",
+          "viewCount": 891,
           "likeCount": 10,
           "commentCount": 0,
           "durationSeconds": 49
@@ -4355,7 +4407,7 @@
       "publishedAt": "2026-11-13T07:00:07Z",
       "durationSeconds": 602,
       "isShort": false,
-      "likeRate": 3.7212449255751014,
+      "likeRate": 3.681392235609103,
       "commentRate": 0,
       "dailyStats": [
         {
@@ -4588,6 +4640,15 @@
           "title": "[나래이션]다 갖추고 살 필요 없는 삶!",
           "publishedAt": "2026-11-13T07:00:07Z",
           "viewCount": 1478,
+          "likeCount": 55,
+          "commentCount": 0,
+          "durationSeconds": 602
+        },
+        {
+          "date": "2026-12-11",
+          "title": "[나래이션]다 갖추고 살 필요 없는 삶!",
+          "publishedAt": "2026-11-13T07:00:07Z",
+          "viewCount": 1494,
           "likeCount": 55,
           "commentCount": 0,
           "durationSeconds": 602

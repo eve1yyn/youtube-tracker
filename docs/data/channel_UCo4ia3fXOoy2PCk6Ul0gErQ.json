@@ -911,6 +911,13 @@
       "subscriberCount": 17100,
       "totalViewCount": 5636730,
       "videoCount": 230
+    },
+    {
+      "date": "2026-12-11",
+      "title": "오리지널 레미 ORIGINAL REMY",
+      "subscriberCount": 17100,
+      "totalViewCount": 5659258,
+      "videoCount": 230
     }
   ],
   "videos": [
@@ -1535,8 +1542,8 @@
       "publishedAt": "2026-11-25T01:57:40Z",
       "durationSeconds": 1280,
       "isShort": false,
-      "likeRate": 0.6484934108437362,
-      "commentRate": 0.14243694559603493,
+      "likeRate": 0.6483225664790653,
+      "commentRate": 0.1421455894419341,
       "dailyStats": [
         {
           "date": "2026-11-25",
@@ -1670,6 +1677,15 @@
           "publishedAt": "2026-11-25T01:57:40Z",
           "viewCount": 86354,
           "likeCount": 560,
+          "commentCount": 123,
+          "durationSeconds": 1280
+        },
+        {
+          "date": "2026-12-11",
+          "title": "김장40kg 그까이꺼 대충(?).. 배추절이고 황석어 대가리 따고..🫠 김장독립5년차 나홀로 김장브이로그",
+          "publishedAt": "2026-11-25T01:57:40Z",
+          "viewCount": 86531,
+          "likeCount": 561,
           "commentCount": 123,
           "durationSeconds": 1280
         }
@@ -1955,8 +1971,8 @@
       "publishedAt": "2026-11-19T07:04:14Z",
       "durationSeconds": 1986,
       "isShort": false,
-      "likeRate": 0.44126989577788844,
-      "commentRate": 0.06267062722137326,
+      "likeRate": 0.4400693856973177,
+      "commentRate": 0.06237876729301785,
       "dailyStats": [
         {
           "date": "2026-11-20",
@@ -2137,6 +2153,15 @@
           "likeCount": 514,
           "commentCount": 73,
           "durationSeconds": 1986
+        },
+        {
+          "date": "2026-12-11",
+          "title": "남대문쇼핑,,안가려고 했는데..결국 가고 말았습니다ㅋ 현금10만원 들고, 개미지옥 속 실용적 쇼핑을 위하여😎",
+          "publishedAt": "2026-11-19T07:04:14Z",
+          "viewCount": 117027,
+          "likeCount": 515,
+          "commentCount": 73,
+          "durationSeconds": 1986
         }
       ],
       "thumbnailFeatures": null
@@ -2147,8 +2172,8 @@
       "publishedAt": "2026-11-13T07:39:49Z",
       "durationSeconds": 1011,
       "isShort": false,
-      "likeRate": 0.7360965981655637,
-      "commentRate": 0.11842563566701499,
+      "likeRate": 0.7367250486516541,
+      "commentRate": 0.11815401723658606,
       "dailyStats": [
         {
           "date": "2026-11-14",
@@ -2381,6 +2406,15 @@
           "publishedAt": "2026-11-13T07:39:49Z",
           "viewCount": 43065,
           "likeCount": 317,
+          "commentCount": 51,
+          "durationSeconds": 1011
+        },
+        {
+          "date": "2026-12-11",
+          "title": "다이소에 하나남은 품절템 사?안사?ㅋㅋ 2만원의 사치 오랜만에 다이소 쇼핑",
+          "publishedAt": "2026-11-13T07:39:49Z",
+          "viewCount": 43164,
+          "likeCount": 318,
           "commentCount": 51,
           "durationSeconds": 1011
         }
@@ -3124,12 +3158,12 @@
     },
     {
       "videoId": "VHnmhZdvfTg",
-      "title": "살림하며 한달~1년이상 써보고. 잘산템, 잘쓴템, 잘..버린템? 매일쓰는 애정템부터 하나 있으면 좋은 살림템들",
+      "title": "살림하며 한달~1년이상 써본 잘산템, 잘쓴템, 잘..버린템? 매일쓰는 애정템, 없으면 아쉬운꿀템?!",
       "publishedAt": "2026-12-10T04:23:21Z",
       "durationSeconds": 922,
       "isShort": false,
-      "likeRate": 1.5879017013232515,
-      "commentRate": 0.3705103969754253,
+      "likeRate": 1.3466308915101504,
+      "commentRate": 0.2936262846149952,
       "dailyStats": [
         {
           "date": "2026-12-10",
@@ -3138,6 +3172,15 @@
           "viewCount": 13225,
           "likeCount": 210,
           "commentCount": 49,
+          "durationSeconds": 922
+        },
+        {
+          "date": "2026-12-11",
+          "title": "살림하며 한달~1년이상 써본 잘산템, 잘쓴템, 잘..버린템? 매일쓰는 애정템, 없으면 아쉬운꿀템?!",
+          "publishedAt": "2026-12-10T04:23:21Z",
+          "viewCount": 19753,
+          "likeCount": 266,
+          "commentCount": 58,
           "durationSeconds": 922
         }
       ],
@@ -3422,8 +3465,8 @@
       "publishedAt": "2026-12-03T00:30:30Z",
       "durationSeconds": 693,
       "isShort": false,
-      "likeRate": 1.2958341332309464,
-      "commentRate": 0.18877583669290332,
+      "likeRate": 1.2925969447708578,
+      "commentRate": 0.18737891828373615,
       "dailyStats": [
         {
           "date": "2026-12-04",
@@ -3485,6 +3528,15 @@
           "publishedAt": "2026-12-03T00:30:30Z",
           "viewCount": 31254,
           "likeCount": 405,
+          "commentCount": 59,
+          "durationSeconds": 693
+        },
+        {
+          "date": "2026-12-11",
+          "title": "비상💥시부모님 오시기 하루전.  군기빠진(?)10년차 며느리 시댁맞이 집청소 ",
+          "publishedAt": "2026-12-03T00:30:30Z",
+          "viewCount": 31487,
+          "likeCount": 407,
           "commentCount": 59,
           "durationSeconds": 693
         }
@@ -3779,8 +3831,8 @@
       "publishedAt": "2026-11-19T00:45:09Z",
       "durationSeconds": 43,
       "isShort": true,
-      "likeRate": 3.244005641748942,
-      "commentRate": 0.6346967559943583,
+      "likeRate": 3.2371569317382125,
+      "commentRate": 0.633356790992259,
       "dailyStats": [
         {
           "date": "2026-11-19",
@@ -3967,6 +4019,15 @@
           "title": "애없었음 영원히 몰랐을 그들만의 세계ㅋㅋ 초딩최신유행어;;",
           "publishedAt": "2026-11-19T00:45:09Z",
           "viewCount": 1418,
+          "likeCount": 46,
+          "commentCount": 9,
+          "durationSeconds": 43
+        },
+        {
+          "date": "2026-12-11",
+          "title": "애없었음 영원히 몰랐을 그들만의 세계ㅋㅋ 초딩최신유행어;;",
+          "publishedAt": "2026-11-19T00:45:09Z",
+          "viewCount": 1421,
           "likeCount": 46,
           "commentCount": 9,
           "durationSeconds": 43
