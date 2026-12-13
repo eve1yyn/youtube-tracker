@@ -925,6 +925,13 @@
       "subscriberCount": 1010000,
       "totalViewCount": 16929057,
       "videoCount": 216
+    },
+    {
+      "date": "2026-12-13",
+      "title": "세빈 SEBIN",
+      "subscriberCount": 1010000,
+      "totalViewCount": 16949961,
+      "videoCount": 217
     }
   ],
   "videos": [
@@ -1732,8 +1739,8 @@
       "publishedAt": "2026-12-09T09:31:26Z",
       "durationSeconds": 15,
       "isShort": true,
-      "likeRate": 6.326349000889896,
-      "commentRate": 0.12943936574710785,
+      "likeRate": 6.091101694915254,
+      "commentRate": 0.12106537530266344,
       "dailyStats": [
         {
           "date": "2026-12-09",
@@ -1768,6 +1775,15 @@
           "publishedAt": "2026-12-09T09:31:26Z",
           "viewCount": 12361,
           "likeCount": 782,
+          "commentCount": 16,
+          "durationSeconds": 15
+        },
+        {
+          "date": "2026-12-13",
+          "title": "지젤 메이크업🖤 Giselle makeup",
+          "publishedAt": "2026-12-09T09:31:26Z",
+          "viewCount": 13216,
+          "likeCount": 805,
           "commentCount": 16,
           "durationSeconds": 15
         }
@@ -2908,8 +2924,8 @@
       "publishedAt": "2026-12-06T09:00:00Z",
       "durationSeconds": 1639,
       "isShort": false,
-      "likeRate": 1.6431822478151492,
-      "commentRate": 0.12651049164594513,
+      "likeRate": 1.5849077298527514,
+      "commentRate": 0.12339247031725575,
       "dailyStats": [
         {
           "date": "2026-12-07",
@@ -2963,6 +2979,15 @@
           "viewCount": 68769,
           "likeCount": 1130,
           "commentCount": 87,
+          "durationSeconds": 1639
+        },
+        {
+          "date": "2026-12-13",
+          "title": "일본 소도시를 찾아서!🇯🇵하루 5끼 먹는 마쓰야마 3박4일 여행 브이로그🍊",
+          "publishedAt": "2026-12-06T09:00:00Z",
+          "viewCount": 72938,
+          "likeCount": 1156,
+          "commentCount": 90,
           "durationSeconds": 1639
         }
       ],
@@ -3607,8 +3632,8 @@
       "publishedAt": "2026-12-02T13:07:47Z",
       "durationSeconds": 123,
       "isShort": true,
-      "likeRate": 4.9404272801972064,
-      "commentRate": 0.1437962202136401,
+      "likeRate": 4.925858216534634,
+      "commentRate": 0.14218972171440178,
       "dailyStats": [
         {
           "date": "2026-12-03",
@@ -3697,6 +3722,15 @@
           "publishedAt": "2026-12-02T13:07:47Z",
           "viewCount": 9736,
           "likeCount": 481,
+          "commentCount": 14,
+          "durationSeconds": 123
+        },
+        {
+          "date": "2026-12-13",
+          "title": "GRWM 딸기우유 메컵했어~🍓🐰",
+          "publishedAt": "2026-12-02T13:07:47Z",
+          "viewCount": 9846,
+          "likeCount": 485,
           "commentCount": 14,
           "durationSeconds": 123
         }
@@ -5974,8 +6008,8 @@
       "publishedAt": "2026-11-15T10:45:57Z",
       "durationSeconds": 1148,
       "isShort": false,
-      "likeRate": 1.4696793735525628,
-      "commentRate": 0.061123448992481816,
+      "likeRate": 1.466291490381047,
+      "commentRate": 0.060729974290977554,
       "dailyStats": [
         {
           "date": "2026-11-16",
@@ -6210,6 +6244,15 @@
           "likeCount": 2164,
           "commentCount": 90,
           "durationSeconds": 1148
+        },
+        {
+          "date": "2026-12-13",
+          "title": "새 집 미리 공개 🏠 이사집 보러 갔다가 운동하고 혼밥해먹는 자취생의 일상",
+          "publishedAt": "2026-11-15T10:45:57Z",
+          "viewCount": 148197,
+          "likeCount": 2173,
+          "commentCount": 90,
+          "durationSeconds": 1148
         }
       ],
       "thumbnailFeatures": null
@@ -6220,8 +6263,8 @@
       "publishedAt": "2026-11-29T10:00:17Z",
       "durationSeconds": 1058,
       "isShort": false,
-      "likeRate": 1.87373396353815,
-      "commentRate": 0.07475643869972026,
+      "likeRate": 1.8555232385587939,
+      "commentRate": 0.0712292989849825,
       "dailyStats": [
         {
           "date": "2026-11-30",
@@ -6330,6 +6373,15 @@
           "likeCount": 1554,
           "commentCount": 62,
           "durationSeconds": 1058
+        },
+        {
+          "date": "2026-12-13",
+          "title": "집에서도 정신없는 집순이의 24시간🏠 여행 짐싸기부터 옷 정리, 고양이들과의 하루🐱",
+          "publishedAt": "2026-11-29T10:00:17Z",
+          "viewCount": 84235,
+          "likeCount": 1563,
+          "commentCount": 60,
+          "durationSeconds": 1058
         }
       ],
       "thumbnailFeatures": null
@@ -6340,8 +6392,8 @@
       "publishedAt": "2026-11-22T10:00:12Z",
       "durationSeconds": 970,
       "isShort": false,
-      "likeRate": 2.2184652953883726,
-      "commentRate": 0.10331548793087256,
+      "likeRate": 2.2091172891509876,
+      "commentRate": 0.1029673312739867,
       "dailyStats": [
         {
           "date": "2026-11-23",
@@ -6511,6 +6563,15 @@
           "publishedAt": "2026-11-22T10:00:12Z",
           "viewCount": 53235,
           "likeCount": 1181,
+          "commentCount": 55,
+          "durationSeconds": 970
+        },
+        {
+          "date": "2026-12-13",
+          "title": "이사, 플리마켓 그리고 1일 육아까지,,🍼 정신없었던 3일 브이로그",
+          "publishedAt": "2026-11-22T10:00:12Z",
+          "viewCount": 53415,
+          "likeCount": 1180,
           "commentCount": 55,
           "durationSeconds": 970
         }
@@ -8035,8 +8096,8 @@
       "publishedAt": "2026-12-07T09:44:25Z",
       "durationSeconds": 33,
       "isShort": true,
-      "likeRate": 8.192577272204987,
-      "commentRate": 0.14937377915661265,
+      "likeRate": 8.111462093862816,
+      "commentRate": 0.1466606498194946,
       "dailyStats": [
         {
           "date": "2026-12-08",
@@ -8080,6 +8141,15 @@
           "publishedAt": "2026-12-07T09:44:25Z",
           "viewCount": 8703,
           "likeCount": 713,
+          "commentCount": 13,
+          "durationSeconds": 33
+        },
+        {
+          "date": "2026-12-13",
+          "title": "개존예 탕후루 립 만들기 my fav lip combo🥵🥵",
+          "publishedAt": "2026-12-07T09:44:25Z",
+          "viewCount": 8864,
+          "likeCount": 719,
           "commentCount": 13,
           "durationSeconds": 33
         }
@@ -8307,6 +8377,27 @@
         "overlayTone": "plain_info",
         "hasFace": true
       }
+    },
+    {
+      "videoId": "tZbP7d4-hPg",
+      "title": "164/48 6일동안 먹은것🍴🥯 자취생 간단요리, 현실 식단",
+      "publishedAt": "2026-12-13T09:24:12Z",
+      "durationSeconds": 1619,
+      "isShort": false,
+      "likeRate": 4.554788127683405,
+      "commentRate": 0.5040134403584096,
+      "dailyStats": [
+        {
+          "date": "2026-12-13",
+          "title": "164/48 6일동안 먹은것🍴🥯 자취생 간단요리, 현실 식단",
+          "publishedAt": "2026-12-13T09:24:12Z",
+          "viewCount": 5357,
+          "likeCount": 244,
+          "commentCount": 27,
+          "durationSeconds": 1619
+        }
+      ],
+      "thumbnailFeatures": null
     },
     {
       "videoId": "tmaRiKPhThc",
@@ -8596,8 +8687,8 @@
       "publishedAt": "2026-12-01T05:51:20Z",
       "durationSeconds": 13,
       "isShort": true,
-      "likeRate": 4.374420759962929,
-      "commentRate": 0.07414272474513438,
+      "likeRate": 4.375317302810726,
+      "commentRate": 0.0738450177689574,
       "dailyStats": [
         {
           "date": "2026-12-02",
@@ -8695,6 +8786,15 @@
           "publishedAt": "2026-12-01T05:51:20Z",
           "viewCount": 21580,
           "likeCount": 944,
+          "commentCount": 16,
+          "durationSeconds": 13
+        },
+        {
+          "date": "2026-12-13",
+          "title": "여자의 변신과정 ㅎㄷㄷ",
+          "publishedAt": "2026-12-01T05:51:20Z",
+          "viewCount": 21667,
+          "likeCount": 948,
           "commentCount": 16,
           "durationSeconds": 13
         }
