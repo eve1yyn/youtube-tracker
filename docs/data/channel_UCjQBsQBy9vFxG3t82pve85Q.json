@@ -939,6 +939,13 @@
       "subscriberCount": 36000,
       "totalViewCount": 4176599,
       "videoCount": 121
+    },
+    {
+      "date": "2026-12-16",
+      "title": "준희 JUNEHEE",
+      "subscriberCount": 36000,
+      "totalViewCount": 4183272,
+      "videoCount": 121
     }
   ],
   "videos": [
@@ -1242,8 +1249,8 @@
       "publishedAt": "2026-11-28T11:00:26Z",
       "durationSeconds": 65,
       "isShort": true,
-      "likeRate": 1.4352707119511154,
-      "commentRate": 0.12789540997584198,
+      "likeRate": 1.429166088525045,
+      "commentRate": 0.12487859025946996,
       "dailyStats": [
         {
           "date": "2026-11-29",
@@ -1377,6 +1384,15 @@
           "publishedAt": "2026-11-28T11:00:26Z",
           "viewCount": 7037,
           "likeCount": 101,
+          "commentCount": 9,
+          "durationSeconds": 65
+        },
+        {
+          "date": "2026-12-16",
+          "title": "올 겨울 첫 방어🥩🍺💕 #ㅊㅊ #추천 #먹방 #방어",
+          "publishedAt": "2026-11-28T11:00:26Z",
+          "viewCount": 7207,
+          "likeCount": 103,
           "commentCount": 9,
           "durationSeconds": 65
         }
@@ -2118,8 +2134,8 @@
       "publishedAt": "2026-11-20T15:53:05Z",
       "durationSeconds": 115,
       "isShort": true,
-      "likeRate": 0.8290564547966837,
-      "commentRate": 0.03947887879984208,
+      "likeRate": 0.8190327613104524,
+      "commentRate": 0.0390015600624025,
       "dailyStats": [
         {
           "date": "2026-11-21",
@@ -2324,6 +2340,15 @@
           "title": "강아지 엄마들 집중 2탄 🐶🤎🪽",
           "publishedAt": "2026-11-20T15:53:05Z",
           "viewCount": 5066,
+          "likeCount": 42,
+          "commentCount": 2,
+          "durationSeconds": 115
+        },
+        {
+          "date": "2026-12-16",
+          "title": "강아지 엄마들 집중 2탄 🐶🤎🪽",
+          "publishedAt": "2026-11-20T15:53:05Z",
+          "viewCount": 5128,
           "likeCount": 42,
           "commentCount": 2,
           "durationSeconds": 115
@@ -4302,7 +4327,7 @@
       "publishedAt": "2026-11-20T14:27:34Z",
       "durationSeconds": 125,
       "isShort": true,
-      "likeRate": 1.0299166257969592,
+      "likeRate": 1.016456921587609,
       "commentRate": 0,
       "dailyStats": [
         {
@@ -4508,6 +4533,15 @@
           "title": "강아지 엄마들 집~~~~중 #쇼핑깡 #펫페어",
           "publishedAt": "2026-11-20T14:27:34Z",
           "viewCount": 4078,
+          "likeCount": 42,
+          "commentCount": 0,
+          "durationSeconds": 125
+        },
+        {
+          "date": "2026-12-16",
+          "title": "강아지 엄마들 집~~~~중 #쇼핑깡 #펫페어",
+          "publishedAt": "2026-11-20T14:27:34Z",
+          "viewCount": 4132,
           "likeCount": 42,
           "commentCount": 0,
           "durationSeconds": 125
@@ -5067,8 +5101,8 @@
       "publishedAt": "2026-12-09T10:36:57Z",
       "durationSeconds": 53,
       "isShort": true,
-      "likeRate": 1.2424075096631695,
-      "commentRate": 0.05521811154058532,
+      "likeRate": 1.2560128273650455,
+      "commentRate": 0.053447354355959376,
       "dailyStats": [
         {
           "date": "2026-12-10",
@@ -5112,6 +5146,15 @@
           "publishedAt": "2026-12-09T10:36:57Z",
           "viewCount": 3622,
           "likeCount": 45,
+          "commentCount": 2,
+          "durationSeconds": 53
+        },
+        {
+          "date": "2026-12-16",
+          "title": "광희랑 준희랑. 🧡✌️✨ #성형후기 #성형",
+          "publishedAt": "2026-12-09T10:36:57Z",
+          "viewCount": 3742,
+          "likeCount": 47,
           "commentCount": 2,
           "durationSeconds": 53
         }
@@ -7089,7 +7132,7 @@
       "publishedAt": "2026-11-28T09:13:00Z",
       "durationSeconds": 68,
       "isShort": true,
-      "likeRate": 1.1741359351744667,
+      "likeRate": 1.1525974025974026,
       "commentRate": 0,
       "dailyStats": [
         {
@@ -7226,6 +7269,15 @@
           "likeCount": 71,
           "commentCount": 0,
           "durationSeconds": 68
+        },
+        {
+          "date": "2026-12-16",
+          "title": "반신욕 꿀피부 루틴🍯💜 #skincare #routine #ㅊㅊ",
+          "publishedAt": "2026-11-28T09:13:00Z",
+          "viewCount": 6160,
+          "likeCount": 71,
+          "commentCount": 0,
+          "durationSeconds": 68
         }
       ],
       "thumbnailFeatures": null
@@ -7236,8 +7288,8 @@
       "publishedAt": "2026-11-18T07:52:29Z",
       "durationSeconds": 11,
       "isShort": true,
-      "likeRate": 1.553062985332183,
-      "commentRate": 0.11504170261719873,
+      "likeRate": 1.5593989225971079,
+      "commentRate": 0.11341083073433512,
       "dailyStats": [
         {
           "date": "2026-11-19",
@@ -7461,6 +7513,15 @@
           "publishedAt": "2026-11-18T07:52:29Z",
           "viewCount": 3477,
           "likeCount": 54,
+          "commentCount": 4,
+          "durationSeconds": 11
+        },
+        {
+          "date": "2026-12-16",
+          "title": "Get Ready With Me: Bambi Edition 🦌🍂🤎",
+          "publishedAt": "2026-11-18T07:52:29Z",
+          "viewCount": 3527,
+          "likeCount": 55,
           "commentCount": 4,
           "durationSeconds": 11
         }
