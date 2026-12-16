@@ -944,8 +944,8 @@
       "date": "2026-12-16",
       "title": "소소한 나의 미니멀라이프",
       "subscriberCount": 8080,
-      "totalViewCount": 2713616,
-      "videoCount": 285
+      "totalViewCount": 2713889,
+      "videoCount": 286
     }
   ],
   "videos": [
@@ -955,7 +955,7 @@
       "publishedAt": "2026-11-30T06:44:56Z",
       "durationSeconds": 41,
       "isShort": true,
-      "likeRate": 0.5787037037037037,
+      "likeRate": 0.5782017924255565,
       "commentRate": 0,
       "dailyStats": [
         {
@@ -1088,7 +1088,7 @@
           "date": "2026-12-16",
           "title": "빈병 재사용 하기.",
           "publishedAt": "2026-11-30T06:44:56Z",
-          "viewCount": 3456,
+          "viewCount": 3459,
           "likeCount": 20,
           "commentCount": 0,
           "durationSeconds": 41
@@ -1379,12 +1379,33 @@
       "thumbnailFeatures": null
     },
     {
+      "videoId": "4vFMYnzG05E",
+      "title": "3가지 소비를 줄이는 방법",
+      "publishedAt": "2026-12-16T08:23:20Z",
+      "durationSeconds": 552,
+      "isShort": false,
+      "likeRate": 7.986111111111111,
+      "commentRate": 0,
+      "dailyStats": [
+        {
+          "date": "2026-12-16",
+          "title": "3가지 소비를 줄이는 방법",
+          "publishedAt": "2026-12-16T08:23:20Z",
+          "viewCount": 288,
+          "likeCount": 23,
+          "commentCount": 0,
+          "durationSeconds": 552
+        }
+      ],
+      "thumbnailFeatures": null
+    },
+    {
       "videoId": "8VFu7t5wMmg",
       "title": "남대문 스카프리오",
       "publishedAt": "2026-12-08T10:34:48Z",
       "durationSeconds": 33,
       "isShort": true,
-      "likeRate": 1.1259382819015846,
+      "likeRate": 1.1254689453939142,
       "commentRate": 0,
       "dailyStats": [
         {
@@ -1445,7 +1466,7 @@
           "date": "2026-12-16",
           "title": "남대문 스카프리오",
           "publishedAt": "2026-12-08T10:34:48Z",
-          "viewCount": 2398,
+          "viewCount": 2399,
           "likeCount": 27,
           "commentCount": 0,
           "durationSeconds": 33
@@ -1459,7 +1480,7 @@
       "publishedAt": "2026-11-27T06:35:15Z",
       "durationSeconds": 580,
       "isShort": false,
-      "likeRate": 1.232078853046595,
+      "likeRate": 1.2298747763864044,
       "commentRate": 0,
       "dailyStats": [
         {
@@ -1619,7 +1640,7 @@
           "date": "2026-12-16",
           "title": "매일이 깔끔한 집을 유지하려면",
           "publishedAt": "2026-11-27T06:35:15Z",
-          "viewCount": 4464,
+          "viewCount": 4472,
           "likeCount": 55,
           "commentCount": 0,
           "durationSeconds": 580
@@ -1633,8 +1654,8 @@
       "publishedAt": "2026-12-03T12:04:33Z",
       "durationSeconds": 34,
       "isShort": true,
-      "likeRate": 0.8060904612628751,
-      "commentRate": 0.4702194357366771,
+      "likeRate": 0.8057296329453895,
+      "commentRate": 0.4700089525514772,
       "dailyStats": [
         {
           "date": "2026-12-04",
@@ -1739,7 +1760,7 @@
           "date": "2026-12-16",
           "title": "40대 영포티 금지 품목!",
           "publishedAt": "2026-12-03T12:04:33Z",
-          "viewCount": 4466,
+          "viewCount": 4468,
           "likeCount": 36,
           "commentCount": 21,
           "durationSeconds": 34
@@ -2044,8 +2065,8 @@
       "publishedAt": "2026-12-14T04:27:21Z",
       "durationSeconds": 42,
       "isShort": true,
-      "likeRate": 0.8382229673093042,
-      "commentRate": 0.16764459346186086,
+      "likeRate": 0.832639467110741,
+      "commentRate": 0.16652789342214822,
       "dailyStats": [
         {
           "date": "2026-12-14",
@@ -2060,7 +2081,7 @@
           "date": "2026-12-16",
           "title": "엄마들이 선택한 돈가스",
           "publishedAt": "2026-12-14T04:27:21Z",
-          "viewCount": 1193,
+          "viewCount": 1201,
           "likeCount": 10,
           "commentCount": 2,
           "durationSeconds": 42
