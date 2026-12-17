@@ -946,6 +946,13 @@
       "subscriberCount": 8780,
       "totalViewCount": 1463103,
       "videoCount": 30
+    },
+    {
+      "date": "2026-12-17",
+      "title": "김곰돌자취일기",
+      "subscriberCount": 8780,
+      "totalViewCount": 1463123,
+      "videoCount": 30
     }
   ],
   "videos": [
@@ -2638,8 +2645,8 @@
       "publishedAt": "2026-12-08T07:45:43Z",
       "durationSeconds": 40,
       "isShort": true,
-      "likeRate": 1.2014134275618376,
-      "commentRate": 0.1413427561837456,
+      "likeRate": 1.2022630834512023,
+      "commentRate": 0.14144271570014144,
       "dailyStats": [
         {
           "date": "2026-12-08",
@@ -2712,6 +2719,15 @@
           "likeCount": 17,
           "commentCount": 2,
           "durationSeconds": 40
+        },
+        {
+          "date": "2026-12-17",
+          "title": "사쿠란보 2003년 vs 2026년… 여러분의 선택은?",
+          "publishedAt": "2026-12-08T07:45:43Z",
+          "viewCount": 1414,
+          "likeCount": 17,
+          "commentCount": 2,
+          "durationSeconds": 40
         }
       ],
       "thumbnailFeatures": null
@@ -2722,8 +2738,8 @@
       "publishedAt": "2026-12-09T12:04:57Z",
       "durationSeconds": 11,
       "isShort": true,
-      "likeRate": 1.0585305105853051,
-      "commentRate": 0.12453300124533001,
+      "likeRate": 1.0591900311526479,
+      "commentRate": 0.12461059190031153,
       "dailyStats": [
         {
           "date": "2026-12-10",
@@ -2775,6 +2791,15 @@
           "title": "나랑 있는데 휴대폰만 볼 때",
           "publishedAt": "2026-12-09T12:04:57Z",
           "viewCount": 1606,
+          "likeCount": 17,
+          "commentCount": 2,
+          "durationSeconds": 11
+        },
+        {
+          "date": "2026-12-17",
+          "title": "나랑 있는데 휴대폰만 볼 때",
+          "publishedAt": "2026-12-09T12:04:57Z",
+          "viewCount": 1605,
           "likeCount": 17,
           "commentCount": 2,
           "durationSeconds": 11

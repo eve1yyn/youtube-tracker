@@ -946,6 +946,13 @@
       "subscriberCount": 59900,
       "totalViewCount": 29228030,
       "videoCount": 791
+    },
+    {
+      "date": "2026-12-17",
+      "title": "상큼한 뿌미맘_MinimalTV",
+      "subscriberCount": 59900,
+      "totalViewCount": 29230451,
+      "videoCount": 791
     }
   ],
   "videos": [
@@ -4894,8 +4901,8 @@
       "publishedAt": "2026-11-17T11:39:26Z",
       "durationSeconds": 52,
       "isShort": true,
-      "likeRate": 1.808972503617945,
-      "commentRate": 0.0361794500723589,
+      "likeRate": 1.7892288423689389,
+      "commentRate": 0.03578457684737878,
       "dailyStats": [
         {
           "date": "2026-11-18",
@@ -5136,6 +5143,15 @@
           "title": "💙가계부 쓰는데 왜 돈이 없어요?",
           "publishedAt": "2026-11-17T11:39:26Z",
           "viewCount": 5528,
+          "likeCount": 100,
+          "commentCount": 2,
+          "durationSeconds": 52
+        },
+        {
+          "date": "2026-12-17",
+          "title": "💙가계부 쓰는데 왜 돈이 없어요?",
+          "publishedAt": "2026-11-17T11:39:26Z",
+          "viewCount": 5589,
           "likeCount": 100,
           "commentCount": 2,
           "durationSeconds": 52
@@ -5431,8 +5447,8 @@
       "publishedAt": "2026-12-15T11:02:43Z",
       "durationSeconds": 52,
       "isShort": true,
-      "likeRate": 2.9084687767322497,
-      "commentRate": 0.3421727972626176,
+      "likeRate": 2.8260869565217392,
+      "commentRate": 0.2898550724637681,
       "dailyStats": [
         {
           "date": "2026-12-16",
@@ -5440,6 +5456,15 @@
           "publishedAt": "2026-12-15T11:02:43Z",
           "viewCount": 1169,
           "likeCount": 34,
+          "commentCount": 4,
+          "durationSeconds": 52
+        },
+        {
+          "date": "2026-12-17",
+          "title": "💛설렘과 두근거림이 다가올 때",
+          "publishedAt": "2026-12-15T11:02:43Z",
+          "viewCount": 1380,
+          "likeCount": 39,
           "commentCount": 4,
           "durationSeconds": 52
         }
