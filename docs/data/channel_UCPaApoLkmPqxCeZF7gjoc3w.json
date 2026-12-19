@@ -960,6 +960,13 @@
       "subscriberCount": 2380000,
       "totalViewCount": 445005936,
       "videoCount": 335
+    },
+    {
+      "date": "2026-12-19",
+      "title": "planD플랜디",
+      "subscriberCount": 2380000,
+      "totalViewCount": 445098035,
+      "videoCount": 335
     }
   ],
   "videos": [
@@ -969,8 +976,8 @@
       "publishedAt": "2026-11-23T09:00:40Z",
       "durationSeconds": 76,
       "isShort": true,
-      "likeRate": 2.558403215123654,
-      "commentRate": 0.044903961652016745,
+      "likeRate": 2.5523881864081144,
+      "commentRate": 0.0446807559983915,
       "dailyStats": [
         {
           "date": "2026-11-24",
@@ -1176,6 +1183,15 @@
           "publishedAt": "2026-11-23T09:00:40Z",
           "viewCount": 89079,
           "likeCount": 2279,
+          "commentCount": 40,
+          "durationSeconds": 76
+        },
+        {
+          "date": "2026-12-19",
+          "title": "주말에도 일하는 자취생의 월동준비",
+          "publishedAt": "2026-11-23T09:00:40Z",
+          "viewCount": 89524,
+          "likeCount": 2285,
           "commentCount": 40,
           "durationSeconds": 76
         }
@@ -2580,8 +2596,8 @@
       "publishedAt": "2026-12-07T04:55:00Z",
       "durationSeconds": 55,
       "isShort": true,
-      "likeRate": 4.287881566443826,
-      "commentRate": 0.07668839504526283,
+      "likeRate": 4.263450466547549,
+      "commentRate": 0.076103500761035,
       "dailyStats": [
         {
           "date": "2026-12-07",
@@ -2679,6 +2695,15 @@
           "publishedAt": "2026-12-07T04:55:00Z",
           "viewCount": 59983,
           "likeCount": 2572,
+          "commentCount": 46,
+          "durationSeconds": 55
+        },
+        {
+          "date": "2026-12-19",
+          "title": "호빵 브런치 2종 만들기 🍔",
+          "publishedAt": "2026-12-07T04:55:00Z",
+          "viewCount": 60444,
+          "likeCount": 2577,
           "commentCount": 46,
           "durationSeconds": 55
         }
@@ -3921,8 +3946,8 @@
       "publishedAt": "2026-11-27T10:53:33Z",
       "durationSeconds": 2159,
       "isShort": false,
-      "likeRate": 1.197276415703739,
-      "commentRate": 0.02751686627778764,
+      "likeRate": 1.1883791817702403,
+      "commentRate": 0.027296965999898757,
       "dailyStats": [
         {
           "date": "2026-11-28",
@@ -4093,6 +4118,15 @@
           "viewCount": 1537239,
           "likeCount": 18405,
           "commentCount": 423,
+          "durationSeconds": 2159
+        },
+        {
+          "date": "2026-12-19",
+          "title": "집에서 백팩 만들고🎒 모란시장가는 자취일상. 호빵버거, 엽떡꿀떡",
+          "publishedAt": "2026-11-27T10:53:33Z",
+          "viewCount": 1560613,
+          "likeCount": 18546,
+          "commentCount": 426,
           "durationSeconds": 2159
         }
       ],
@@ -4722,8 +4756,8 @@
       "publishedAt": "2026-12-13T08:00:22Z",
       "durationSeconds": 1848,
       "isShort": false,
-      "likeRate": 1.4910082957519069,
-      "commentRate": 0.03138112374791847,
+      "likeRate": 1.4539757370934685,
+      "commentRate": 0.02963047110555737,
       "dailyStats": [
         {
           "date": "2026-12-13",
@@ -4768,6 +4802,15 @@
           "viewCount": 987855,
           "likeCount": 14729,
           "commentCount": 310,
+          "durationSeconds": 1848
+        },
+        {
+          "date": "2026-12-19",
+          "title": "코스트코 갔다 20인분 밀프렙 만들기.아슬아슬 머랭롤케익 만드는 자취일상",
+          "publishedAt": "2026-12-13T08:00:22Z",
+          "viewCount": 1056345,
+          "likeCount": 15359,
+          "commentCount": 313,
           "durationSeconds": 1848
         }
       ],
@@ -5052,8 +5095,8 @@
       "publishedAt": "2026-11-29T11:00:33Z",
       "durationSeconds": 2479,
       "isShort": false,
-      "likeRate": 1.6894849298032464,
-      "commentRate": 0.043659359971422965,
+      "likeRate": 1.6858686311963962,
+      "commentRate": 0.04356702260997116,
       "dailyStats": [
         {
           "date": "2026-11-30",
@@ -5206,6 +5249,15 @@
           "viewCount": 907022,
           "likeCount": 15324,
           "commentCount": 396,
+          "durationSeconds": 2479
+        },
+        {
+          "date": "2026-12-19",
+          "title": "나혼자 북촌 한옥숙소 여행🍁 도시락싸서 북악산 트레킹, 단풍 구경하는 자취일상",
+          "publishedAt": "2026-11-29T11:00:33Z",
+          "viewCount": 913535,
+          "likeCount": 15401,
+          "commentCount": 398,
           "durationSeconds": 2479
         }
       ],
