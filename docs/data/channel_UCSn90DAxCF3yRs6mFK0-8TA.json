@@ -974,6 +974,13 @@
       "subscriberCount": 1220000,
       "totalViewCount": 151345862,
       "videoCount": 431
+    },
+    {
+      "date": "2026-12-21",
+      "title": "ondo온도",
+      "subscriberCount": 1220000,
+      "totalViewCount": 151380777,
+      "videoCount": 431
     }
   ],
   "videos": [
@@ -1511,8 +1518,8 @@
       "publishedAt": "2026-11-22T06:00:02Z",
       "durationSeconds": 1932,
       "isShort": false,
-      "likeRate": 1.2436727807108257,
-      "commentRate": 0.09660915473793066,
+      "likeRate": 1.2436596414137304,
+      "commentRate": 0.09629207692516342,
       "dailyStats": [
         {
           "date": "2026-11-23",
@@ -1745,6 +1752,15 @@
           "publishedAt": "2026-11-22T06:00:02Z",
           "viewCount": 146984,
           "likeCount": 1828,
+          "commentCount": 142,
+          "durationSeconds": 1932
+        },
+        {
+          "date": "2026-12-21",
+          "title": "디저트 신메뉴N번째 도전..🍰나의 또간집,그릇쇼핑하고 혼밥하는 일상",
+          "publishedAt": "2026-11-22T06:00:02Z",
+          "viewCount": 147468,
+          "likeCount": 1834,
           "commentCount": 142,
           "durationSeconds": 1932
         }
@@ -2030,8 +2046,8 @@
       "publishedAt": "2026-12-08T08:51:46Z",
       "durationSeconds": 52,
       "isShort": true,
-      "likeRate": 2.0804438280166435,
-      "commentRate": 0.02311604253351826,
+      "likeRate": 2.0408163265306123,
+      "commentRate": 0.022675736961451247,
       "dailyStats": [
         {
           "date": "2026-12-08",
@@ -2137,6 +2153,15 @@
           "title": "2026년 12월 8일",
           "publishedAt": "2026-12-08T08:51:46Z",
           "viewCount": 4326,
+          "likeCount": 90,
+          "commentCount": 1,
+          "durationSeconds": 52
+        },
+        {
+          "date": "2026-12-21",
+          "title": "2026년 12월 8일",
+          "publishedAt": "2026-12-08T08:51:46Z",
+          "viewCount": 4410,
           "likeCount": 90,
           "commentCount": 1,
           "durationSeconds": 52
@@ -2432,8 +2457,8 @@
       "publishedAt": "2026-12-13T05:30:14Z",
       "durationSeconds": 1459,
       "isShort": false,
-      "likeRate": 1.4069191808391917,
-      "commentRate": 0.08298438558170146,
+      "likeRate": 1.384717436568333,
+      "commentRate": 0.08107460706454644,
       "dailyStats": [
         {
           "date": "2026-12-13",
@@ -2497,6 +2522,15 @@
           "likeCount": 1475,
           "commentCount": 87,
           "durationSeconds": 1459
+        },
+        {
+          "date": "2026-12-21",
+          "title": "작은 카페 운영하면서 아침 열심히 챙겨 먹기 🥦혼다의 말대꾸가 시작되었다...😮",
+          "publishedAt": "2026-12-13T05:30:14Z",
+          "viewCount": 108542,
+          "likeCount": 1503,
+          "commentCount": 88,
+          "durationSeconds": 1459
         }
       ],
       "thumbnailFeatures": null
@@ -2507,7 +2541,7 @@
       "publishedAt": "2026-12-08T08:48:50Z",
       "durationSeconds": 28,
       "isShort": true,
-      "likeRate": 2.6418786692759295,
+      "likeRate": 2.6341150016061676,
       "commentRate": 0,
       "dailyStats": [
         {
@@ -2615,6 +2649,15 @@
           "publishedAt": "2026-12-08T08:48:50Z",
           "viewCount": 3066,
           "likeCount": 81,
+          "commentCount": 0,
+          "durationSeconds": 28
+        },
+        {
+          "date": "2026-12-21",
+          "title": "2026년 12월 8일",
+          "publishedAt": "2026-12-08T08:48:50Z",
+          "viewCount": 3113,
+          "likeCount": 82,
           "commentCount": 0,
           "durationSeconds": 28
         }
@@ -2909,8 +2952,8 @@
       "publishedAt": "2026-12-08T08:47:52Z",
       "durationSeconds": 16,
       "isShort": true,
-      "likeRate": 2.7479091995221028,
-      "commentRate": 0.09557945041816009,
+      "likeRate": 2.708431464908149,
+      "commentRate": 0.09420631182289213,
       "dailyStats": [
         {
           "date": "2026-12-08",
@@ -3016,6 +3059,15 @@
           "title": "2026년 12월 8일",
           "publishedAt": "2026-12-08T08:47:52Z",
           "viewCount": 4185,
+          "likeCount": 115,
+          "commentCount": 4,
+          "durationSeconds": 16
+        },
+        {
+          "date": "2026-12-21",
+          "title": "2026년 12월 8일",
+          "publishedAt": "2026-12-08T08:47:52Z",
+          "viewCount": 4246,
           "likeCount": 115,
           "commentCount": 4,
           "durationSeconds": 16
@@ -3479,8 +3531,8 @@
       "publishedAt": "2026-12-08T08:51:56Z",
       "durationSeconds": 52,
       "isShort": true,
-      "likeRate": 1.461038961038961,
-      "commentRate": 0.03551136363636364,
+      "likeRate": 1.4434843414414864,
+      "commentRate": 0.03496328854702563,
       "dailyStats": [
         {
           "date": "2026-12-08",
@@ -3589,6 +3641,15 @@
           "likeCount": 288,
           "commentCount": 7,
           "durationSeconds": 52
+        },
+        {
+          "date": "2026-12-21",
+          "title": "2026년 12월 8일",
+          "publishedAt": "2026-12-08T08:51:56Z",
+          "viewCount": 20021,
+          "likeCount": 289,
+          "commentCount": 7,
+          "durationSeconds": 52
         }
       ],
       "thumbnailFeatures": null
@@ -3599,8 +3660,8 @@
       "publishedAt": "2026-12-14T03:02:26Z",
       "durationSeconds": 33,
       "isShort": true,
-      "likeRate": 2.0995869664983937,
-      "commentRate": 0.03441945846718678,
+      "likeRate": 2.083792723263506,
+      "commentRate": 0.0330760749724366,
       "dailyStats": [
         {
           "date": "2026-12-14",
@@ -3655,6 +3716,15 @@
           "likeCount": 183,
           "commentCount": 3,
           "durationSeconds": 33
+        },
+        {
+          "date": "2026-12-21",
+          "title": "2026년 12월 14일",
+          "publishedAt": "2026-12-14T03:02:26Z",
+          "viewCount": 9070,
+          "likeCount": 189,
+          "commentCount": 3,
+          "durationSeconds": 33
         }
       ],
       "thumbnailFeatures": null
@@ -3665,8 +3735,8 @@
       "publishedAt": "2026-12-05T06:10:58Z",
       "durationSeconds": 112,
       "isShort": true,
-      "likeRate": 1.1195504705744106,
-      "commentRate": 0.0224337403454796,
+      "likeRate": 1.1089226729037156,
+      "commentRate": 0.021542438604049977,
       "dailyStats": [
         {
           "date": "2026-12-05",
@@ -3800,6 +3870,15 @@
           "publishedAt": "2026-12-05T06:10:58Z",
           "viewCount": 93609,
           "likeCount": 1048,
+          "commentCount": 21,
+          "durationSeconds": 112
+        },
+        {
+          "date": "2026-12-21",
+          "title": "🍰 연희동 작은 카페 사장의 바쁜 하루",
+          "publishedAt": "2026-12-05T06:10:58Z",
+          "viewCount": 97482,
+          "likeCount": 1081,
           "commentCount": 21,
           "durationSeconds": 112
         }
@@ -4640,8 +4719,8 @@
       "publishedAt": "2026-12-08T03:01:41Z",
       "durationSeconds": 17,
       "isShort": true,
-      "likeRate": 3.78317334839074,
-      "commentRate": 0.1129305477131564,
+      "likeRate": 3.7461559966452334,
+      "commentRate": 0.11182555213866369,
       "dailyStats": [
         {
           "date": "2026-12-08",
@@ -4747,6 +4826,15 @@
           "title": "Asmr..🐱🤎",
           "publishedAt": "2026-12-08T03:01:41Z",
           "viewCount": 3542,
+          "likeCount": 134,
+          "commentCount": 4,
+          "durationSeconds": 17
+        },
+        {
+          "date": "2026-12-21",
+          "title": "Asmr..🐱🤎",
+          "publishedAt": "2026-12-08T03:01:41Z",
+          "viewCount": 3577,
           "likeCount": 134,
           "commentCount": 4,
           "durationSeconds": 17
@@ -5336,8 +5424,8 @@
       "publishedAt": "2026-12-07T06:54:34Z",
       "durationSeconds": 15,
       "isShort": true,
-      "likeRate": 3.1905781584582438,
-      "commentRate": 0.07494646680942184,
+      "likeRate": 3.1697233117778016,
+      "commentRate": 0.07420756917205555,
       "dailyStats": [
         {
           "date": "2026-12-07",
@@ -5453,6 +5541,15 @@
           "publishedAt": "2026-12-07T06:54:34Z",
           "viewCount": 9340,
           "likeCount": 298,
+          "commentCount": 7,
+          "durationSeconds": 15
+        },
+        {
+          "date": "2026-12-21",
+          "title": "2026년 12월 7일",
+          "publishedAt": "2026-12-07T06:54:34Z",
+          "viewCount": 9433,
+          "likeCount": 299,
           "commentCount": 7,
           "durationSeconds": 15
         }
@@ -6857,7 +6954,7 @@
       "publishedAt": "2026-12-08T08:51:11Z",
       "durationSeconds": 39,
       "isShort": true,
-      "likeRate": 1.5158077089649198,
+      "likeRate": 1.4906303236797274,
       "commentRate": 0,
       "dailyStats": [
         {
@@ -6964,6 +7061,15 @@
           "title": "2026년 12월 8일",
           "publishedAt": "2026-12-08T08:51:11Z",
           "viewCount": 4618,
+          "likeCount": 70,
+          "commentCount": 0,
+          "durationSeconds": 39
+        },
+        {
+          "date": "2026-12-21",
+          "title": "2026년 12월 8일",
+          "publishedAt": "2026-12-08T08:51:11Z",
+          "viewCount": 4696,
           "likeCount": 70,
           "commentCount": 0,
           "durationSeconds": 39
@@ -7250,8 +7356,8 @@
       "publishedAt": "2026-12-08T12:25:24Z",
       "durationSeconds": 19,
       "isShort": true,
-      "likeRate": 2.4908636276206964,
-      "commentRate": 0.07693787266782073,
+      "likeRate": 2.47548319527754,
+      "commentRate": 0.07616871370084738,
       "dailyStats": [
         {
           "date": "2026-12-09",
@@ -7349,6 +7455,15 @@
           "publishedAt": "2026-12-08T12:25:24Z",
           "viewCount": 10398,
           "likeCount": 259,
+          "commentCount": 8,
+          "durationSeconds": 19
+        },
+        {
+          "date": "2026-12-21",
+          "title": "💌",
+          "publishedAt": "2026-12-08T12:25:24Z",
+          "viewCount": 10503,
+          "likeCount": 260,
           "commentCount": 8,
           "durationSeconds": 19
         }
