@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-22T05:59:51.850Z",
+  "generatedAt": "2026-12-23T05:23:27.670Z",
   "channels": [
     {
       "channelId": "UC0JEvlaTw-nX7iDLb_L_ymA",
       "title": "아임지현 Jihyun",
       "latest": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "title": "아임지현 Jihyun",
         "subscriberCount": 114000,
-        "totalViewCount": 19002960,
+        "totalViewCount": 19024571,
         "videoCount": 81
       },
-      "delta7d": null,
+      "delta7d": 0,
       "delta30d": 0,
       "growthRate30d": 0,
-      "viewDelta7d": null,
-      "viewDelta30d": 1069055,
+      "viewDelta7d": 187528,
+      "viewDelta30d": 1077827,
       "videosLast30d": 10,
       "uploadsPerWeek": 2.3333333333333335,
-      "avgViewsPerVideo": 159617.9836065574,
-      "reachRate": 140.0157750934714,
+      "avgViewsPerVideo": 159864.75409836066,
+      "reachRate": 140.23224043715848,
       "reachRateMedian": 90.54035087719299,
-      "engagementRate": 0.9178501030126263,
+      "engagementRate": 0.9158282468056999,
       "dailyStats": [
         {
           "date": "2026-08-02",
@@ -1009,6 +1009,13 @@
           "subscriberCount": 114000,
           "totalViewCount": 19002960,
           "videoCount": 81
+        },
+        {
+          "date": "2026-12-23",
+          "title": "아임지현 Jihyun",
+          "subscriberCount": 114000,
+          "totalViewCount": 19024571,
+          "videoCount": 81
         }
       ]
     },
@@ -1016,23 +1023,23 @@
       "channelId": "UC31beQxRocqnWrVeQecWYJA",
       "title": "상큼한 뿌미맘_MinimalTV",
       "latest": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "title": "상큼한 뿌미맘_MinimalTV",
         "subscriberCount": 59900,
-        "totalViewCount": 29239549,
+        "totalViewCount": 29244702,
         "videoCount": 791
       },
-      "delta7d": null,
+      "delta7d": 0,
       "delta30d": -100,
       "growthRate30d": -0.16666666666666669,
-      "viewDelta7d": null,
-      "viewDelta30d": 70972,
+      "viewDelta7d": 16672,
+      "viewDelta30d": 68027,
       "videosLast30d": 1,
       "uploadsPerWeek": 0.23333333333333334,
-      "avgViewsPerVideo": 8334.735849056604,
-      "reachRate": 13.914417110278137,
+      "avgViewsPerVideo": 8336.396226415094,
+      "reachRate": 13.917189025734714,
       "reachRateMedian": 9.447412353923205,
-      "engagementRate": 1.791286539140008,
+      "engagementRate": 1.7909823068522612,
       "dailyStats": [
         {
           "date": "2026-08-02",
@@ -2020,6 +2027,13 @@
           "subscriberCount": 59900,
           "totalViewCount": 29239549,
           "videoCount": 791
+        },
+        {
+          "date": "2026-12-23",
+          "title": "상큼한 뿌미맘_MinimalTV",
+          "subscriberCount": 59900,
+          "totalViewCount": 29244702,
+          "videoCount": 791
         }
       ]
     },
@@ -2027,17 +2041,17 @@
       "channelId": "UC6hIfm4cG58W0DLvvrrd9sQ",
       "title": "설아의날들 (Seola's Moments)",
       "latest": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "title": "설아의날들 (Seola's Moments)",
         "subscriberCount": 45200,
-        "totalViewCount": 1717541,
+        "totalViewCount": 1718543,
         "videoCount": 38
       },
-      "delta7d": null,
+      "delta7d": 100,
       "delta30d": 400,
       "growthRate30d": 0.8928571428571428,
-      "viewDelta7d": null,
-      "viewDelta30d": 43073,
+      "viewDelta7d": 8519,
+      "viewDelta30d": 42425,
       "videosLast30d": 0,
       "uploadsPerWeek": 0,
       "avgViewsPerVideo": 40814.333333333336,
@@ -3031,6 +3045,13 @@
           "subscriberCount": 45200,
           "totalViewCount": 1717541,
           "videoCount": 38
+        },
+        {
+          "date": "2026-12-23",
+          "title": "설아의날들 (Seola's Moments)",
+          "subscriberCount": 45200,
+          "totalViewCount": 1718543,
+          "videoCount": 38
         }
       ]
     },
@@ -3038,17 +3059,17 @@
       "channelId": "UCC4lLxNewZaghdrxcvZe1SA",
       "title": "자취반장",
       "latest": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "title": "자취반장",
         "subscriberCount": 6980,
-        "totalViewCount": 948165,
+        "totalViewCount": 948213,
         "videoCount": 9
       },
-      "delta7d": null,
+      "delta7d": 10,
       "delta30d": 30,
       "growthRate30d": 0.4316546762589928,
-      "viewDelta7d": null,
-      "viewDelta30d": -101513,
+      "viewDelta7d": 345,
+      "viewDelta30d": -101571,
       "videosLast30d": 0,
       "uploadsPerWeek": 0,
       "avgViewsPerVideo": 1892,
@@ -4042,6 +4063,13 @@
           "subscriberCount": 6980,
           "totalViewCount": 948165,
           "videoCount": 9
+        },
+        {
+          "date": "2026-12-23",
+          "title": "자취반장",
+          "subscriberCount": 6980,
+          "totalViewCount": 948213,
+          "videoCount": 9
         }
       ]
     },
@@ -4049,17 +4077,17 @@
       "channelId": "UCDBst6RZE7Z6m4ROlSjr8Iw",
       "title": "에린남 Erinnam",
       "latest": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "title": "에린남 Erinnam",
         "subscriberCount": 47000,
-        "totalViewCount": 6803829,
+        "totalViewCount": 6805020,
         "videoCount": 134
       },
-      "delta7d": null,
+      "delta7d": 0,
       "delta30d": 100,
       "growthRate30d": 0.21321961620469082,
-      "viewDelta7d": null,
-      "viewDelta30d": 50686,
+      "viewDelta7d": 11641,
+      "viewDelta30d": 49375,
       "videosLast30d": 0,
       "uploadsPerWeek": 0,
       "avgViewsPerVideo": 8096.666666666667,
@@ -5053,6 +5081,13 @@
           "subscriberCount": 47000,
           "totalViewCount": 6803829,
           "videoCount": 134
+        },
+        {
+          "date": "2026-12-23",
+          "title": "에린남 Erinnam",
+          "subscriberCount": 47000,
+          "totalViewCount": 6805020,
+          "videoCount": 134
         }
       ]
     },
@@ -5060,17 +5095,17 @@
       "channelId": "UCHCzM5Q07KU-QsaqWjKUxew",
       "title": "자취하는 해달이",
       "latest": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "title": "자취하는 해달이",
         "subscriberCount": 10400,
-        "totalViewCount": 1598169,
+        "totalViewCount": 1598802,
         "videoCount": 66
       },
-      "delta7d": null,
+      "delta7d": 0,
       "delta30d": 0,
       "growthRate30d": 0,
-      "viewDelta7d": null,
-      "viewDelta30d": 10171,
+      "viewDelta7d": 2490,
+      "viewDelta30d": 10307,
       "videosLast30d": 0,
       "uploadsPerWeek": 0,
       "avgViewsPerVideo": 611,
@@ -6064,6 +6099,13 @@
           "subscriberCount": 10400,
           "totalViewCount": 1598169,
           "videoCount": 66
+        },
+        {
+          "date": "2026-12-23",
+          "title": "자취하는 해달이",
+          "subscriberCount": 10400,
+          "totalViewCount": 1598802,
+          "videoCount": 66
         }
       ]
     },
@@ -6071,23 +6113,23 @@
       "channelId": "UCJcsfpxHdQ5PKIF5mOSRbUQ",
       "title": "데일리지현[Daily JiHyun]",
       "latest": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "title": "데일리지현[Daily JiHyun]",
         "subscriberCount": 70000,
-        "totalViewCount": 55976937,
-        "videoCount": 436
+        "totalViewCount": 55994555,
+        "videoCount": 437
       },
-      "delta7d": null,
+      "delta7d": 400,
       "delta30d": 1200,
       "growthRate30d": 1.744186046511628,
-      "viewDelta7d": null,
-      "viewDelta30d": 894251,
-      "videosLast30d": 11,
-      "uploadsPerWeek": 2.566666666666667,
-      "avgViewsPerVideo": 56398.22222222222,
-      "reachRate": 80.56888888888888,
-      "reachRateMedian": 39.81,
-      "engagementRate": 2.4985831053251726,
+      "viewDelta7d": 304057,
+      "viewDelta30d": 870244,
+      "videosLast30d": 10,
+      "uploadsPerWeek": 2.3333333333333335,
+      "avgViewsPerVideo": 56466.8253968254,
+      "reachRate": 80.66689342403629,
+      "reachRateMedian": 39.95142857142857,
+      "engagementRate": 2.4926169304133943,
       "dailyStats": [
         {
           "date": "2026-08-02",
@@ -7075,6 +7117,13 @@
           "subscriberCount": 70000,
           "totalViewCount": 55976937,
           "videoCount": 436
+        },
+        {
+          "date": "2026-12-23",
+          "title": "데일리지현[Daily JiHyun]",
+          "subscriberCount": 70000,
+          "totalViewCount": 55994555,
+          "videoCount": 437
         }
       ]
     },
@@ -7082,23 +7131,23 @@
       "channelId": "UCMxGrrcSv8mLjDSsMmKTQBw",
       "title": "소소한 나의 미니멀라이프",
       "latest": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "title": "소소한 나의 미니멀라이프",
         "subscriberCount": 8080,
-        "totalViewCount": 2723103,
+        "totalViewCount": 2723232,
         "videoCount": 286
       },
-      "delta7d": null,
+      "delta7d": 0,
       "delta30d": -20,
       "growthRate30d": -0.24691358024691357,
-      "viewDelta7d": null,
-      "viewDelta30d": 33312,
+      "viewDelta7d": 9343,
+      "viewDelta30d": 33005,
       "videosLast30d": 7,
       "uploadsPerWeek": 1.6333333333333333,
-      "avgViewsPerVideo": 5714.761904761905,
-      "reachRate": 70.72725129655822,
-      "reachRateMedian": 55.977722772277225,
-      "engagementRate": 2.026615977489449,
+      "avgViewsPerVideo": 5716.523809523809,
+      "reachRate": 70.749057048562,
+      "reachRateMedian": 56.051980198019805,
+      "engagementRate": 2.027608913038825,
       "dailyStats": [
         {
           "date": "2026-08-02",
@@ -8086,6 +8135,13 @@
           "subscriberCount": 8080,
           "totalViewCount": 2723103,
           "videoCount": 286
+        },
+        {
+          "date": "2026-12-23",
+          "title": "소소한 나의 미니멀라이프",
+          "subscriberCount": 8080,
+          "totalViewCount": 2723232,
+          "videoCount": 286
         }
       ]
     },
@@ -8093,23 +8149,23 @@
       "channelId": "UCPaApoLkmPqxCeZF7gjoc3w",
       "title": "planD플랜디",
       "latest": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "title": "planD플랜디",
         "subscriberCount": 2380000,
-        "totalViewCount": 445775429,
+        "totalViewCount": 445938679,
         "videoCount": 335
       },
-      "delta7d": null,
+      "delta7d": 0,
       "delta30d": 0,
       "growthRate30d": 0,
-      "viewDelta7d": null,
-      "viewDelta30d": 7570578,
+      "viewDelta7d": 1409862,
+      "viewDelta30d": 7459748,
       "videosLast30d": 5,
       "uploadsPerWeek": 1.1666666666666667,
-      "avgViewsPerVideo": 752505,
-      "reachRate": 31.61785714285714,
+      "avgViewsPerVideo": 755648.1363636364,
+      "reachRate": 31.749921695951105,
       "reachRateMedian": 34.4925,
-      "engagementRate": 2.308796405777745,
+      "engagementRate": 2.3067616368300206,
       "dailyStats": [
         {
           "date": "2026-08-02",
@@ -9097,6 +9153,13 @@
           "subscriberCount": 2380000,
           "totalViewCount": 445775429,
           "videoCount": 335
+        },
+        {
+          "date": "2026-12-23",
+          "title": "planD플랜디",
+          "subscriberCount": 2380000,
+          "totalViewCount": 445938679,
+          "videoCount": 335
         }
       ]
     },
@@ -9104,23 +9167,23 @@
       "channelId": "UCSn90DAxCF3yRs6mFK0-8TA",
       "title": "ondo온도",
       "latest": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "title": "ondo온도",
         "subscriberCount": 1220000,
-        "totalViewCount": 151394985,
+        "totalViewCount": 151405687,
         "videoCount": 431
       },
-      "delta7d": null,
+      "delta7d": 0,
       "delta30d": 0,
       "growthRate30d": 0,
-      "viewDelta7d": null,
-      "viewDelta30d": 1003397,
-      "videosLast30d": 12,
-      "uploadsPerWeek": 2.8000000000000003,
-      "avgViewsPerVideo": 54064.27027027027,
-      "reachRate": 4.431497563136907,
+      "viewDelta7d": 124130,
+      "viewDelta30d": 940346,
+      "videosLast30d": 11,
+      "uploadsPerWeek": 2.566666666666667,
+      "avgViewsPerVideo": 54147.13513513513,
+      "reachRate": 4.438289765175011,
       "reachRateMedian": 1.2520491803278688,
-      "engagementRate": 2.0963237441753897,
+      "engagementRate": 2.0943250827223574,
       "dailyStats": [
         {
           "date": "2026-08-02",
@@ -10108,6 +10171,13 @@
           "subscriberCount": 1220000,
           "totalViewCount": 151394985,
           "videoCount": 431
+        },
+        {
+          "date": "2026-12-23",
+          "title": "ondo온도",
+          "subscriberCount": 1220000,
+          "totalViewCount": 151405687,
+          "videoCount": 431
         }
       ]
     },
@@ -10115,23 +10185,23 @@
       "channelId": "UCTnH8Piru1x6uYBkVK0_JNQ",
       "title": "알밤로그",
       "latest": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "title": "알밤로그",
-        "subscriberCount": 9590,
-        "totalViewCount": 7600439,
-        "videoCount": 227
+        "subscriberCount": 9640,
+        "totalViewCount": 7668867,
+        "videoCount": 228
       },
-      "delta7d": null,
-      "delta30d": 1040,
-      "growthRate30d": 12.163742690058479,
-      "viewDelta7d": null,
-      "viewDelta30d": 610904,
-      "videosLast30d": 20,
-      "uploadsPerWeek": 4.666666666666667,
-      "avgViewsPerVideo": 8017.511904761905,
-      "reachRate": 83.60283529470182,
-      "reachRateMedian": 33.99895724713243,
-      "engagementRate": 1.6844295933015052,
+      "delta7d": 480,
+      "delta30d": 1080,
+      "growthRate30d": 12.616822429906541,
+      "viewDelta7d": 105420,
+      "viewDelta30d": 666910,
+      "videosLast30d": 21,
+      "uploadsPerWeek": 4.9,
+      "avgViewsPerVideo": 9201.811764705883,
+      "reachRate": 95.45447888699047,
+      "reachRateMedian": 34.69917012448133,
+      "engagementRate": 1.6732908447910468,
       "dailyStats": [
         {
           "date": "2026-08-02",
@@ -11119,6 +11189,13 @@
           "subscriberCount": 9590,
           "totalViewCount": 7600439,
           "videoCount": 227
+        },
+        {
+          "date": "2026-12-23",
+          "title": "알밤로그",
+          "subscriberCount": 9640,
+          "totalViewCount": 7668867,
+          "videoCount": 228
         }
       ]
     },
@@ -11126,23 +11203,23 @@
       "channelId": "UCabsEts6Lw1lrvCtA39dvYQ",
       "title": "소수콩",
       "latest": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "title": "소수콩",
         "subscriberCount": 89100,
-        "totalViewCount": 15888428,
-        "videoCount": 237
+        "totalViewCount": 16193962,
+        "videoCount": 238
       },
-      "delta7d": null,
+      "delta7d": 100,
       "delta30d": 100,
       "growthRate30d": 0.11235955056179776,
-      "viewDelta7d": null,
-      "viewDelta30d": 270532,
+      "viewDelta7d": 398173,
+      "viewDelta30d": 562358,
       "videosLast30d": 18,
       "uploadsPerWeek": 4.2,
-      "avgViewsPerVideo": 7509.325396825397,
-      "reachRate": 8.427974631678335,
-      "reachRateMedian": 6.108866442199775,
-      "engagementRate": 1.9644289011417273,
+      "avgViewsPerVideo": 7519.626984126984,
+      "reachRate": 8.439536458054976,
+      "reachRateMedian": 6.171717171717172,
+      "engagementRate": 1.9635758525555498,
       "dailyStats": [
         {
           "date": "2026-08-02",
@@ -12130,6 +12207,13 @@
           "subscriberCount": 89100,
           "totalViewCount": 15888428,
           "videoCount": 237
+        },
+        {
+          "date": "2026-12-23",
+          "title": "소수콩",
+          "subscriberCount": 89100,
+          "totalViewCount": 16193962,
+          "videoCount": 238
         }
       ]
     },
@@ -12137,23 +12221,23 @@
       "channelId": "UCf1XpmvM9dzX-S-y7azW9tg",
       "title": "김곰돌자취일기",
       "latest": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "title": "김곰돌자취일기",
         "subscriberCount": 8770,
-        "totalViewCount": 1463214,
+        "totalViewCount": 1463263,
         "videoCount": 30
       },
-      "delta7d": null,
+      "delta7d": -10,
       "delta30d": -50,
       "growthRate30d": -0.5668934240362812,
-      "viewDelta7d": null,
-      "viewDelta30d": -172546,
+      "viewDelta7d": 160,
+      "viewDelta30d": -172528,
       "videosLast30d": 2,
       "uploadsPerWeek": 0.4666666666666667,
-      "avgViewsPerVideo": 9520,
-      "reachRate": 108.55188141391106,
-      "reachRateMedian": 14.007981755986318,
-      "engagementRate": 3.020439190230706,
+      "avgViewsPerVideo": 9520.875,
+      "reachRate": 108.56185860889396,
+      "reachRateMedian": 14.03648802736602,
+      "engagementRate": 3.019642301877784,
       "dailyStats": [
         {
           "date": "2026-08-02",
@@ -13141,6 +13225,13 @@
           "subscriberCount": 8770,
           "totalViewCount": 1463214,
           "videoCount": 30
+        },
+        {
+          "date": "2026-12-23",
+          "title": "김곰돌자취일기",
+          "subscriberCount": 8770,
+          "totalViewCount": 1463263,
+          "videoCount": 30
         }
       ]
     },
@@ -13148,23 +13239,23 @@
       "channelId": "UCf3b81YFYvGMtx3KBrnpsLg",
       "title": "에바EVA",
       "latest": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "title": "에바EVA",
         "subscriberCount": 793000,
-        "totalViewCount": 243373437,
-        "videoCount": 787
+        "totalViewCount": 243587631,
+        "videoCount": 788
       },
-      "delta7d": null,
-      "delta30d": 6000,
-      "growthRate30d": 0.7623888182973316,
-      "viewDelta7d": null,
-      "viewDelta30d": 8493700,
-      "videosLast30d": 17,
-      "uploadsPerWeek": 3.966666666666667,
-      "avgViewsPerVideo": 277322.29032258067,
-      "reachRate": 34.97128503437335,
-      "reachRateMedian": 29.584363177805802,
-      "engagementRate": 1.4158272950084139,
+      "delta7d": 1000,
+      "delta30d": 5000,
+      "growthRate30d": 0.6345177664974619,
+      "viewDelta7d": 1791556,
+      "viewDelta30d": 8201514,
+      "videosLast30d": 18,
+      "uploadsPerWeek": 4.2,
+      "avgViewsPerVideo": 276678.55555555556,
+      "reachRate": 34.89010788846855,
+      "reachRateMedian": 29.403656998738963,
+      "engagementRate": 1.4174203467927398,
       "dailyStats": [
         {
           "date": "2026-08-02",
@@ -14152,6 +14243,13 @@
           "subscriberCount": 793000,
           "totalViewCount": 243373437,
           "videoCount": 787
+        },
+        {
+          "date": "2026-12-23",
+          "title": "에바EVA",
+          "subscriberCount": 793000,
+          "totalViewCount": 243587631,
+          "videoCount": 788
         }
       ]
     },
@@ -14159,22 +14257,22 @@
       "channelId": "UCioqBNry60RpQs38YcNDGpQ",
       "title": "절약의 달인 곽지현 (舊 자취린이)",
       "latest": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "title": "절약의 달인 곽지현 (舊 자취린이)",
-        "subscriberCount": 62900,
-        "totalViewCount": 2657562,
+        "subscriberCount": 62800,
+        "totalViewCount": 2659229,
         "videoCount": 93
       },
-      "delta7d": null,
-      "delta30d": 200,
-      "growthRate30d": 0.3189792663476874,
-      "viewDelta7d": null,
-      "viewDelta30d": 80039,
+      "delta7d": -100,
+      "delta30d": 0,
+      "growthRate30d": 0,
+      "viewDelta7d": 12470,
+      "viewDelta30d": 80071,
       "videosLast30d": 0,
       "uploadsPerWeek": 0,
       "avgViewsPerVideo": 18637,
-      "reachRate": 29.629570747217805,
-      "reachRateMedian": 29.629570747217805,
+      "reachRate": 29.676751592356688,
+      "reachRateMedian": 29.676751592356688,
       "engagementRate": 2.945753071846327,
       "dailyStats": [
         {
@@ -15163,6 +15261,13 @@
           "subscriberCount": 62900,
           "totalViewCount": 2657562,
           "videoCount": 93
+        },
+        {
+          "date": "2026-12-23",
+          "title": "절약의 달인 곽지현 (舊 자취린이)",
+          "subscriberCount": 62800,
+          "totalViewCount": 2659229,
+          "videoCount": 93
         }
       ]
     },
@@ -15170,23 +15275,23 @@
       "channelId": "UCjQBsQBy9vFxG3t82pve85Q",
       "title": "준희 JUNEHEE",
       "latest": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "title": "준희 JUNEHEE",
         "subscriberCount": 36100,
-        "totalViewCount": 4089311,
+        "totalViewCount": 4092792,
         "videoCount": 120
       },
-      "delta7d": null,
+      "delta7d": 100,
       "delta30d": 400,
       "growthRate30d": 1.1204481792717087,
-      "viewDelta7d": null,
-      "viewDelta30d": 29071,
+      "viewDelta7d": -92399,
+      "viewDelta30d": 22339,
       "videosLast30d": 3,
       "uploadsPerWeek": 0.7000000000000001,
-      "avgViewsPerVideo": 13169.964285714286,
-      "reachRate": 36.48189552829442,
+      "avgViewsPerVideo": 13176.92857142857,
+      "reachRate": 36.50118717847249,
       "reachRateMedian": 16.493074792243767,
-      "engagementRate": 1.2544012985126038,
+      "engagementRate": 1.2538801630388572,
       "dailyStats": [
         {
           "date": "2026-08-02",
@@ -16174,6 +16279,13 @@
           "subscriberCount": 36100,
           "totalViewCount": 4089311,
           "videoCount": 120
+        },
+        {
+          "date": "2026-12-23",
+          "title": "준희 JUNEHEE",
+          "subscriberCount": 36100,
+          "totalViewCount": 4092792,
+          "videoCount": 120
         }
       ]
     },
@@ -16181,17 +16293,17 @@
       "channelId": "UCnD6dVL_ZQGmB651igqBJ2g",
       "title": "형은순 청담헤어 & 라이프",
       "latest": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "title": "형은순 청담헤어 & 라이프",
         "subscriberCount": 25700,
-        "totalViewCount": 4062864,
+        "totalViewCount": 4063742,
         "videoCount": 123
       },
-      "delta7d": null,
+      "delta7d": 0,
       "delta30d": 0,
       "growthRate30d": 0,
-      "viewDelta7d": null,
-      "viewDelta30d": 22085,
+      "viewDelta7d": 6219,
+      "viewDelta30d": 22024,
       "videosLast30d": 0,
       "uploadsPerWeek": 0,
       "avgViewsPerVideo": 611,
@@ -17185,6 +17297,13 @@
           "subscriberCount": 25700,
           "totalViewCount": 4062864,
           "videoCount": 123
+        },
+        {
+          "date": "2026-12-23",
+          "title": "형은순 청담헤어 & 라이프",
+          "subscriberCount": 25700,
+          "totalViewCount": 4063742,
+          "videoCount": 123
         }
       ]
     },
@@ -17192,23 +17311,23 @@
       "channelId": "UCo4ia3fXOoy2PCk6Ul0gErQ",
       "title": "오리지널 레미 ORIGINAL REMY",
       "latest": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "title": "오리지널 레미 ORIGINAL REMY",
         "subscriberCount": 17200,
-        "totalViewCount": 5761399,
-        "videoCount": 232
+        "totalViewCount": 5780881,
+        "videoCount": 233
       },
-      "delta7d": null,
+      "delta7d": 0,
       "delta30d": 300,
       "growthRate30d": 1.7751479289940828,
-      "viewDelta7d": null,
-      "viewDelta30d": 384850,
-      "videosLast30d": 5,
-      "uploadsPerWeek": 1.1666666666666667,
-      "avgViewsPerVideo": 34778.28,
-      "reachRate": 202.19930232558139,
+      "viewDelta7d": 61045,
+      "viewDelta30d": 390516,
+      "videosLast30d": 6,
+      "uploadsPerWeek": 1.4000000000000001,
+      "avgViewsPerVideo": 34811.12,
+      "reachRate": 202.39023255813956,
       "reachRateMedian": 159.75581395348837,
-      "engagementRate": 2.012784881871021,
+      "engagementRate": 2.012116385822162,
       "dailyStats": [
         {
           "date": "2026-08-02",
@@ -18196,6 +18315,13 @@
           "subscriberCount": 17200,
           "totalViewCount": 5761399,
           "videoCount": 232
+        },
+        {
+          "date": "2026-12-23",
+          "title": "오리지널 레미 ORIGINAL REMY",
+          "subscriberCount": 17200,
+          "totalViewCount": 5780881,
+          "videoCount": 233
         }
       ]
     },
@@ -18203,23 +18329,23 @@
       "channelId": "UCpOtHjfr_hcAhPTky6OWcHA",
       "title": "세빈 SEBIN",
       "latest": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "title": "세빈 SEBIN",
         "subscriberCount": 1020000,
-        "totalViewCount": 18788809,
-        "videoCount": 219
+        "totalViewCount": 18914793,
+        "videoCount": 220
       },
-      "delta7d": null,
+      "delta7d": 10000,
       "delta30d": 10000,
       "growthRate30d": 0.9900990099009901,
-      "viewDelta7d": null,
-      "viewDelta30d": 2380716,
+      "viewDelta7d": 1760533,
+      "viewDelta30d": 2486096,
       "videosLast30d": 10,
       "uploadsPerWeek": 2.3333333333333335,
-      "avgViewsPerVideo": 93599.175,
-      "reachRate": 9.176389705882352,
+      "avgViewsPerVideo": 95649.3,
+      "reachRate": 9.377382352941178,
       "reachRateMedian": 3.744705882352941,
-      "engagementRate": 3.244409977517069,
+      "engagementRate": 3.237676828978082,
       "dailyStats": [
         {
           "date": "2026-08-02",
@@ -19207,6 +19333,13 @@
           "subscriberCount": 1020000,
           "totalViewCount": 18788809,
           "videoCount": 219
+        },
+        {
+          "date": "2026-12-23",
+          "title": "세빈 SEBIN",
+          "subscriberCount": 1020000,
+          "totalViewCount": 18914793,
+          "videoCount": 220
         }
       ]
     },
@@ -19214,17 +19347,17 @@
       "channelId": "UCpXj65Icu4FzbgMTpe6yYYw",
       "title": "호주패밀리 Hojufamily",
       "latest": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "title": "호주패밀리 Hojufamily",
         "subscriberCount": 5410,
-        "totalViewCount": 573671,
+        "totalViewCount": 574844,
         "videoCount": 23
       },
-      "delta7d": null,
+      "delta7d": 10,
       "delta30d": -10,
       "growthRate30d": -0.18450184501845018,
-      "viewDelta7d": null,
-      "viewDelta30d": 6595,
+      "viewDelta7d": 4278,
+      "viewDelta30d": 7460,
       "videosLast30d": 0,
       "uploadsPerWeek": 0,
       "avgViewsPerVideo": null,
@@ -20218,6 +20351,13 @@
           "subscriberCount": 5410,
           "totalViewCount": 573671,
           "videoCount": 23
+        },
+        {
+          "date": "2026-12-23",
+          "title": "호주패밀리 Hojufamily",
+          "subscriberCount": 5410,
+          "totalViewCount": 574844,
+          "videoCount": 23
         }
       ]
     },
@@ -20225,23 +20365,23 @@
       "channelId": "UCqhdXqj-fa3W8yYwXGg6-zA",
       "title": "Daily소현",
       "latest": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "title": "Daily소현",
         "subscriberCount": 158000,
-        "totalViewCount": 283783433,
-        "videoCount": 1317
+        "totalViewCount": 284105821,
+        "videoCount": 1318
       },
-      "delta7d": null,
+      "delta7d": 0,
       "delta30d": 1000,
       "growthRate30d": 0.6369426751592357,
-      "viewDelta7d": null,
-      "viewDelta30d": 12245876,
+      "viewDelta7d": 2726770,
+      "viewDelta30d": 11875642,
       "videosLast30d": 32,
       "uploadsPerWeek": 7.466666666666667,
-      "avgViewsPerVideo": 218965.17142857143,
-      "reachRate": 138.58555153707053,
+      "avgViewsPerVideo": 218437.65094339623,
+      "reachRate": 138.25167781227609,
       "reachRateMedian": 128.78449367088606,
-      "engagementRate": 2.193378804286658,
+      "engagementRate": 2.19534912545542,
       "dailyStats": [
         {
           "date": "2026-08-02",
@@ -21229,6 +21369,13 @@
           "subscriberCount": 158000,
           "totalViewCount": 283783433,
           "videoCount": 1317
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Daily소현",
+          "subscriberCount": 158000,
+          "totalViewCount": 284105821,
+          "videoCount": 1318
         }
       ]
     },
@@ -21236,23 +21383,23 @@
       "channelId": "UCvsp8e2LrbUAuE5oLHrBQ_Q",
       "title": "효뎡 Dyeong",
       "latest": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "title": "효뎡 Dyeong",
         "subscriberCount": 727000,
-        "totalViewCount": 128212341,
+        "totalViewCount": 128225726,
         "videoCount": 366
       },
-      "delta7d": null,
+      "delta7d": 0,
       "delta30d": 0,
       "growthRate30d": 0,
-      "viewDelta7d": null,
-      "viewDelta30d": 716095,
+      "viewDelta7d": 118316,
+      "viewDelta30d": 704068,
       "videosLast30d": 8,
       "uploadsPerWeek": 1.8666666666666667,
-      "avgViewsPerVideo": 70708.75,
-      "reachRate": 9.726100412654745,
+      "avgViewsPerVideo": 70945.16666666667,
+      "reachRate": 9.758619899128842,
       "reachRateMedian": 3.3598349381017885,
-      "engagementRate": 1.881618394255752,
+      "engagementRate": 1.8796432324646577,
       "dailyStats": [
         {
           "date": "2026-08-02",
@@ -22240,6 +22387,13 @@
           "subscriberCount": 727000,
           "totalViewCount": 128212341,
           "videoCount": 366
+        },
+        {
+          "date": "2026-12-23",
+          "title": "효뎡 Dyeong",
+          "subscriberCount": 727000,
+          "totalViewCount": 128225726,
+          "videoCount": 366
         }
       ]
     },
@@ -22247,23 +22401,23 @@
       "channelId": "UCxOUr6CvZkcOZ8H2IRAYK-Q",
       "title": "némo 김네모",
       "latest": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "title": "némo 김네모",
         "subscriberCount": 126000,
-        "totalViewCount": 9291518,
+        "totalViewCount": 9313610,
         "videoCount": 109
       },
-      "delta7d": null,
+      "delta7d": 0,
       "delta30d": 0,
       "growthRate30d": 0,
-      "viewDelta7d": null,
-      "viewDelta30d": 193976,
-      "videosLast30d": 6,
-      "uploadsPerWeek": 1.4000000000000001,
-      "avgViewsPerVideo": 53657.28571428572,
-      "reachRate": 42.58514739229025,
+      "viewDelta7d": 15742,
+      "viewDelta30d": 206777,
+      "videosLast30d": 5,
+      "uploadsPerWeek": 1.1666666666666667,
+      "avgViewsPerVideo": 54150.54285714286,
+      "reachRate": 42.976621315192745,
       "reachRateMedian": 32.83412698412698,
-      "engagementRate": 1.7576349038568904,
+      "engagementRate": 1.7574636703042235,
       "dailyStats": [
         {
           "date": "2026-08-02",
@@ -23251,6 +23405,13 @@
           "subscriberCount": 126000,
           "totalViewCount": 9291518,
           "videoCount": 109
+        },
+        {
+          "date": "2026-12-23",
+          "title": "némo 김네모",
+          "subscriberCount": 126000,
+          "totalViewCount": 9313610,
+          "videoCount": 109
         }
       ]
     },
@@ -23258,23 +23419,23 @@
       "channelId": "UCyG7zAV_2JlPnxhwDxZN6sA",
       "title": "지현꿍",
       "latest": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "title": "지현꿍",
         "subscriberCount": 2990000,
-        "totalViewCount": 360824887,
+        "totalViewCount": 360866400,
         "videoCount": 233
       },
-      "delta7d": null,
+      "delta7d": 0,
       "delta30d": 0,
       "growthRate30d": 0,
-      "viewDelta7d": null,
-      "viewDelta30d": 990061,
+      "viewDelta7d": 77458,
+      "viewDelta30d": 992710,
       "videosLast30d": 2,
       "uploadsPerWeek": 0.4666666666666667,
-      "avgViewsPerVideo": 236424.0625,
-      "reachRate": 7.907159280936455,
-      "reachRateMedian": 8.146739130434783,
-      "engagementRate": 2.025581564329662,
+      "avgViewsPerVideo": 237627.5,
+      "reachRate": 7.947408026755854,
+      "reachRateMedian": 8.202742474916388,
+      "engagementRate": 2.023773450531076,
       "dailyStats": [
         {
           "date": "2026-08-02",
@@ -24262,6 +24423,13 @@
           "subscriberCount": 2990000,
           "totalViewCount": 360824887,
           "videoCount": 233
+        },
+        {
+          "date": "2026-12-23",
+          "title": "지현꿍",
+          "subscriberCount": 2990000,
+          "totalViewCount": 360866400,
+          "videoCount": 233
         }
       ]
     },
@@ -24269,23 +24437,23 @@
       "channelId": "UCyU9SS7OSXHox_ZRGBIVcCg",
       "title": "고초희 Daily Chohees",
       "latest": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "title": "고초희 Daily Chohees",
         "subscriberCount": 17700,
-        "totalViewCount": 2774059,
+        "totalViewCount": 2775196,
         "videoCount": 76
       },
-      "delta7d": null,
+      "delta7d": 0,
       "delta30d": 200,
       "growthRate30d": 1.1428571428571428,
-      "viewDelta7d": null,
-      "viewDelta30d": -107109,
+      "viewDelta7d": 10391,
+      "viewDelta30d": -107178,
       "videosLast30d": 1,
       "uploadsPerWeek": 0.23333333333333334,
-      "avgViewsPerVideo": 39123,
-      "reachRate": 221.03389830508476,
+      "avgViewsPerVideo": 39222.5,
+      "reachRate": 221.59604519774012,
       "reachRateMedian": 229.0819209039548,
-      "engagementRate": 1.1759626441141755,
+      "engagementRate": 1.1752052860641675,
       "dailyStats": [
         {
           "date": "2026-08-02",
@@ -25273,6 +25441,13 @@
           "subscriberCount": 17700,
           "totalViewCount": 2774059,
           "videoCount": 76
+        },
+        {
+          "date": "2026-12-23",
+          "title": "고초희 Daily Chohees",
+          "subscriberCount": 17700,
+          "totalViewCount": 2775196,
+          "videoCount": 76
         }
       ]
     }
@@ -25283,7 +25458,7 @@
       "channelId": "UCpOtHjfr_hcAhPTky6OWcHA",
       "channelTitle": "세빈 SEBIN",
       "title": "동생한테 애교부리면 생기는일 Trying this trend on my brother lol",
-      "viewDelta": 196786,
+      "viewDelta": 76166,
       "isShort": true
     },
     {
@@ -25292,38 +25467,6 @@
       "channelTitle": "Daily소현",
       "title": "가을아침🍁🍂•Daily소현 #16년생 #학생브이로그 #minivlog #fyp",
       "viewDelta": 30136,
-      "isShort": true
-    },
-    {
-      "videoId": "Yhl2eqZzJU0",
-      "channelId": "UCf3b81YFYvGMtx3KBrnpsLg",
-      "channelTitle": "에바EVA",
-      "title": "내돈내산 치아미백 후기",
-      "viewDelta": 27734,
-      "isShort": true
-    },
-    {
-      "videoId": "VW_xqO8X53k",
-      "channelId": "UCf3b81YFYvGMtx3KBrnpsLg",
-      "channelTitle": "에바EVA",
-      "title": "혼자 사는 여성이 비오는 날 먹은 것들",
-      "viewDelta": 24439,
-      "isShort": true
-    },
-    {
-      "videoId": "xhsfd_IPVeM",
-      "channelId": "UCqhdXqj-fa3W8yYwXGg6-zA",
-      "channelTitle": "Daily소현",
-      "title": "일욜 잠깐 외출 vlog•Daily소현 #학생브이로그 #브이로그 #minivlog #fyp",
-      "viewDelta": 22734,
-      "isShort": true
-    },
-    {
-      "videoId": "Wdeq0fgIlkE",
-      "channelId": "UCf3b81YFYvGMtx3KBrnpsLg",
-      "channelTitle": "에바EVA",
-      "title": "혼자 사는 싱글 여성의 연말",
-      "viewDelta": 20617,
       "isShort": true
     },
     {
@@ -25339,7 +25482,23 @@
       "channelId": "UCxOUr6CvZkcOZ8H2IRAYK-Q",
       "channelTitle": "némo 김네모",
       "title": "최애 라면 레시피 알랴드릴게여",
-      "viewDelta": 17002,
+      "viewDelta": 15772,
+      "isShort": true
+    },
+    {
+      "videoId": "VW_xqO8X53k",
+      "channelId": "UCf3b81YFYvGMtx3KBrnpsLg",
+      "channelTitle": "에바EVA",
+      "title": "혼자 사는 여성이 비오는 날 먹은 것들",
+      "viewDelta": 15176,
+      "isShort": true
+    },
+    {
+      "videoId": "_H3Z8YDYaTs",
+      "channelId": "UCqhdXqj-fa3W8yYwXGg6-zA",
+      "channelTitle": "Daily소현",
+      "title": "친구랑 헤어지기 아쉬워서 must have love✨•학생브이로그 #브이로그 #vlog #fyp",
+      "viewDelta": 13889,
       "isShort": true
     },
     {
@@ -25351,11 +25510,27 @@
       "isShort": true
     },
     {
-      "videoId": "6Uj4PQlvdHk",
+      "videoId": "Wdeq0fgIlkE",
+      "channelId": "UCf3b81YFYvGMtx3KBrnpsLg",
+      "channelTitle": "에바EVA",
+      "title": "혼자 사는 싱글 여성의 연말",
+      "viewDelta": 9939,
+      "isShort": true
+    },
+    {
+      "videoId": "BcywYu1dx08",
+      "channelId": "UC0JEvlaTw-nX7iDLb_L_ymA",
+      "channelTitle": "아임지현 Jihyun",
+      "title": "연애프로에서 제대로 뜨는 방법..?😈 #short",
+      "viewDelta": 9342,
+      "isShort": true
+    },
+    {
+      "videoId": "xhsfd_IPVeM",
       "channelId": "UCqhdXqj-fa3W8yYwXGg6-zA",
       "channelTitle": "Daily소현",
-      "title": "친구랑 징글벨락🎄🔔•Daily소현 #학생브이로그 #브이로그 #minivlog #fyp",
-      "viewDelta": 10230,
+      "title": "일욜 잠깐 외출 vlog•Daily소현 #학생브이로그 #브이로그 #minivlog #fyp",
+      "viewDelta": 8936,
       "isShort": true
     }
   ],
@@ -25365,7 +25540,7 @@
       "channelId": "UCPaApoLkmPqxCeZF7gjoc3w",
       "channelTitle": "planD플랜디",
       "title": "코스트코 갔다 20인분 밀프렙 만들기.아슬아슬 머랭롤케익 만드는 자취일상",
-      "viewDelta": 45991,
+      "viewDelta": 41021,
       "isShort": false
     },
     {
@@ -25377,35 +25552,19 @@
       "isShort": false
     },
     {
-      "videoId": "e2TCgtTj_os",
-      "channelId": "UCyG7zAV_2JlPnxhwDxZN6sA",
-      "channelTitle": "지현꿍",
-      "title": "☃️ 겨울 집밥 | 혼자서도 잘 먹고 잘 돌아다니는 자취생 일상 🚘 차에서 혼밥하는 초보운전의 장거리 출장, 성심당 털기, 행복했던 생일 주간",
-      "viewDelta": 23216,
-      "isShort": false
-    },
-    {
       "videoId": "_f77iA_zznI",
       "channelId": "UCPaApoLkmPqxCeZF7gjoc3w",
       "channelTitle": "planD플랜디",
       "title": "집에서 백팩 만들고🎒 모란시장가는 자취일상. 호빵버거, 엽떡꿀떡",
-      "viewDelta": 22039,
+      "viewDelta": 21978,
       "isShort": false
     },
     {
-      "videoId": "0bSiI7A-ahc",
-      "channelId": "UC0JEvlaTw-nX7iDLb_L_ymA",
-      "channelTitle": "아임지현 Jihyun",
-      "title": "12월의 Summer Christmas 🎄 | 4박5일 호주 Vlog",
-      "viewDelta": 15158,
-      "isShort": false
-    },
-    {
-      "videoId": "PiREC6iy_f4",
-      "channelId": "UCpOtHjfr_hcAhPTky6OWcHA",
-      "channelTitle": "세빈 SEBIN",
-      "title": "집에서는 집사, 밖에서는 인플루언서.. 정신없는 요즘 일상🫠",
-      "viewDelta": 12983,
+      "videoId": "e2TCgtTj_os",
+      "channelId": "UCyG7zAV_2JlPnxhwDxZN6sA",
+      "channelTitle": "지현꿍",
+      "title": "☃️ 겨울 집밥 | 혼자서도 잘 먹고 잘 돌아다니는 자취생 일상 🚘 차에서 혼밥하는 초보운전의 장거리 출장, 성심당 털기, 행복했던 생일 주간",
+      "viewDelta": 17464,
       "isShort": false
     },
     {
@@ -25417,11 +25576,19 @@
       "isShort": false
     },
     {
-      "videoId": "EvNYWwNpiGQ",
-      "channelId": "UCf3b81YFYvGMtx3KBrnpsLg",
-      "channelTitle": "에바EVA",
-      "title": "이거 없으면 나보고 어떡하라고 어떻하라고 엉뜨켜라고",
-      "viewDelta": 8060,
+      "videoId": "0bSiI7A-ahc",
+      "channelId": "UC0JEvlaTw-nX7iDLb_L_ymA",
+      "channelTitle": "아임지현 Jihyun",
+      "title": "12월의 Summer Christmas 🎄 | 4박5일 호주 Vlog",
+      "viewDelta": 9476,
+      "isShort": false
+    },
+    {
+      "videoId": "PiREC6iy_f4",
+      "channelId": "UCpOtHjfr_hcAhPTky6OWcHA",
+      "channelTitle": "세빈 SEBIN",
+      "title": "집에서는 집사, 밖에서는 인플루언서.. 정신없는 요즘 일상🫠",
+      "viewDelta": 6660,
       "isShort": false
     },
     {
@@ -25433,11 +25600,19 @@
       "isShort": false
     },
     {
-      "videoId": "1eQ9aCgYL7U",
-      "channelId": "UCPaApoLkmPqxCeZF7gjoc3w",
-      "channelTitle": "planD플랜디",
-      "title": "남대문 쇼핑🛍️ 알찬 코스소개, 귀여운 송편만들고 제철새우🦐 먹는 자취일상",
-      "viewDelta": 6009,
+      "videoId": "EvNYWwNpiGQ",
+      "channelId": "UCf3b81YFYvGMtx3KBrnpsLg",
+      "channelTitle": "에바EVA",
+      "title": "이거 없으면 나보고 어떡하라고 어떻하라고 엉뜨켜라고",
+      "viewDelta": 6257,
+      "isShort": false
+    },
+    {
+      "videoId": "NZ1t0CeNELc",
+      "channelId": "UCvsp8e2LrbUAuE5oLHrBQ_Q",
+      "channelTitle": "효뎡 Dyeong",
+      "title": "드디어 이사했어요🏠 이사하자마자 구축 아파트 셀프로 뜯어고치는 직장인 일상 | 이삿날 짜장면, 카레돈가스, 묵은지 김치찜",
+      "viewDelta": 6074,
       "isShort": false
     }
   ],
@@ -25445,7 +25620,7 @@
     "all": {
       "sampleSize": 184,
       "stableSampleSize": 184,
-      "generatedAt": "2026-12-22T05:59:51.845Z",
+      "generatedAt": "2026-12-23T05:23:27.668Z",
       "dimensions": {
         "faceCount": {
           "label": "얼굴 수",
@@ -25844,7 +26019,7 @@
     "nano": {
       "sampleSize": 22,
       "stableSampleSize": 22,
-      "generatedAt": "2026-12-22T05:59:51.845Z",
+      "generatedAt": "2026-12-23T05:23:27.668Z",
       "dimensions": {
         "faceCount": {
           "label": "얼굴 수",
@@ -26169,7 +26344,7 @@
     "micro": {
       "sampleSize": 49,
       "stableSampleSize": 49,
-      "generatedAt": "2026-12-22T05:59:51.849Z",
+      "generatedAt": "2026-12-23T05:23:27.669Z",
       "dimensions": {
         "faceCount": {
           "label": "얼굴 수",
@@ -26551,7 +26726,7 @@
     "macro": {
       "sampleSize": 95,
       "stableSampleSize": 95,
-      "generatedAt": "2026-12-22T05:59:51.850Z",
+      "generatedAt": "2026-12-23T05:23:27.670Z",
       "dimensions": {
         "faceCount": {
           "label": "얼굴 수",
@@ -26926,7 +27101,7 @@
     "mega": {
       "sampleSize": 18,
       "stableSampleSize": 18,
-      "generatedAt": "2026-12-22T05:59:51.850Z",
+      "generatedAt": "2026-12-23T05:23:27.670Z",
       "dimensions": {
         "faceCount": {
           "label": "얼굴 수",
@@ -27326,10 +27501,10 @@
     {
       "channelId": "UCTnH8Piru1x6uYBkVK0_JNQ",
       "title": "알밤로그",
-      "subscriberCount": 9590,
+      "subscriberCount": 9640,
       "analyzedVideoCount": 18,
       "clickbaitRate": 33.33333333333333,
-      "growthRate30d": 12.163742690058479
+      "growthRate30d": 12.616822429906541
     },
     {
       "channelId": "UCabsEts6Lw1lrvCtA39dvYQ",
@@ -27345,15 +27520,15 @@
       "subscriberCount": 793000,
       "analyzedVideoCount": 8,
       "clickbaitRate": 87.5,
-      "growthRate30d": 0.7623888182973316
+      "growthRate30d": 0.6345177664974619
     },
     {
       "channelId": "UCioqBNry60RpQs38YcNDGpQ",
       "title": "절약의 달인 곽지현 (舊 자취린이)",
-      "subscriberCount": 62900,
+      "subscriberCount": 62800,
       "analyzedVideoCount": 1,
       "clickbaitRate": 100,
-      "growthRate30d": 0.3189792663476874
+      "growthRate30d": 0
     },
     {
       "channelId": "UCjQBsQBy9vFxG3t82pve85Q",

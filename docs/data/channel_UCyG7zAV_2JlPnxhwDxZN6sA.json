@@ -988,6 +988,13 @@
       "subscriberCount": 2990000,
       "totalViewCount": 360824887,
       "videoCount": 233
+    },
+    {
+      "date": "2026-12-23",
+      "title": "지현꿍",
+      "subscriberCount": 2990000,
+      "totalViewCount": 360866400,
+      "videoCount": 233
     }
   ],
   "videos": [
@@ -1393,8 +1400,8 @@
       "publishedAt": "2026-11-25T15:19:44Z",
       "durationSeconds": 1207,
       "isShort": false,
-      "likeRate": 1.0552131323952594,
-      "commentRate": 0.06629611303006865,
+      "likeRate": 1.055476495138781,
+      "commentRate": 0.06601212614056277,
       "dailyStats": [
         {
           "date": "2026-11-26",
@@ -1618,6 +1625,15 @@
           "publishedAt": "2026-11-25T15:19:44Z",
           "viewCount": 416314,
           "likeCount": 4393,
+          "commentCount": 276,
+          "durationSeconds": 1207
+        },
+        {
+          "date": "2026-12-23",
+          "title": "MBA 진학 준비부터 결과 발표 🎓 | 정전(?)된 집에서 요리하고 🚘 차에서 혼밥하는 자취생 일상 | 겨울 집밥으로 참치 무조림, 고등어 덮밥, 슬랩 샌드위치",
+          "publishedAt": "2026-11-25T15:19:44Z",
+          "viewCount": 418105,
+          "likeCount": 4413,
           "commentCount": 276,
           "durationSeconds": 1207
         }
@@ -3313,8 +3329,8 @@
       "publishedAt": "2026-12-17T15:15:34Z",
       "durationSeconds": 1354,
       "isShort": false,
-      "likeRate": 1.3685907950486769,
-      "commentRate": 0.08363097025786986,
+      "likeRate": 1.3442158954384735,
+      "commentRate": 0.07909667323667863,
       "dailyStats": [
         {
           "date": "2026-12-18",
@@ -3359,6 +3375,15 @@
           "viewCount": 216427,
           "likeCount": 2962,
           "commentCount": 181,
+          "durationSeconds": 1354
+        },
+        {
+          "date": "2026-12-23",
+          "title": "☃️ 겨울 집밥 | 혼자서도 잘 먹고 잘 돌아다니는 자취생 일상 🚘 차에서 혼밥하는 초보운전의 장거리 출장, 성심당 털기, 행복했던 생일 주간",
+          "publishedAt": "2026-12-17T15:15:34Z",
+          "viewCount": 233891,
+          "likeCount": 3144,
+          "commentCount": 185,
           "durationSeconds": 1354
         }
       ],
