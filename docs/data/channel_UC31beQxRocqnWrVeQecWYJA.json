@@ -1002,6 +1002,13 @@
       "subscriberCount": 59900,
       "totalViewCount": 29246082,
       "videoCount": 791
+    },
+    {
+      "date": "2026-12-25",
+      "title": "상큼한 뿌미맘_MinimalTV",
+      "subscriberCount": 59900,
+      "totalViewCount": 29252906,
+      "videoCount": 791
     }
   ],
   "videos": [
@@ -5496,8 +5503,8 @@
       "publishedAt": "2026-12-15T11:02:43Z",
       "durationSeconds": 52,
       "isShort": true,
-      "likeRate": 2.47383444338725,
-      "commentRate": 0.19029495718363465,
+      "likeRate": 2.431192660550459,
+      "commentRate": 0.1834862385321101,
       "dailyStats": [
         {
           "date": "2026-12-16",
@@ -5577,6 +5584,15 @@
           "publishedAt": "2026-12-15T11:02:43Z",
           "viewCount": 2102,
           "likeCount": 52,
+          "commentCount": 4,
+          "durationSeconds": 52
+        },
+        {
+          "date": "2026-12-25",
+          "title": "💛설렘과 두근거림이 다가올 때",
+          "publishedAt": "2026-12-15T11:02:43Z",
+          "viewCount": 2180,
+          "likeCount": 53,
           "commentCount": 4,
           "durationSeconds": 52
         }

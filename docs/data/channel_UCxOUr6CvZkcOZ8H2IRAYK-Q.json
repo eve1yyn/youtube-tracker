@@ -1002,6 +1002,13 @@
       "subscriberCount": 126000,
       "totalViewCount": 9322633,
       "videoCount": 109
+    },
+    {
+      "date": "2026-12-25",
+      "title": "némo 김네모",
+      "subscriberCount": 126000,
+      "totalViewCount": 9349113,
+      "videoCount": 110
     }
   ],
   "videos": [
@@ -2176,7 +2183,7 @@
       "durationSeconds": 96,
       "isShort": true,
       "likeRate": null,
-      "commentRate": 0.09765625,
+      "commentRate": 0.09665838166252416,
       "dailyStats": [
         {
           "date": "2026-12-08",
@@ -2318,6 +2325,15 @@
           "title": "초코 머랭롤 만들었어여",
           "publishedAt": "2026-12-07T07:30:04Z",
           "viewCount": 14336,
+          "likeCount": null,
+          "commentCount": 14,
+          "durationSeconds": 96
+        },
+        {
+          "date": "2026-12-25",
+          "title": "초코 머랭롤 만들었어여",
+          "publishedAt": "2026-12-07T07:30:04Z",
+          "viewCount": 14484,
           "likeCount": null,
           "commentCount": 14,
           "durationSeconds": 96
@@ -2895,8 +2911,8 @@
       "publishedAt": "2026-12-10T07:01:30Z",
       "durationSeconds": 60,
       "isShort": true,
-      "likeRate": 2.450980392156863,
-      "commentRate": 0.12539899680802552,
+      "likeRate": 2.4596637707322575,
+      "commentRate": 0.1241114746699763,
       "dailyStats": [
         {
           "date": "2026-12-10",
@@ -3021,6 +3037,15 @@
           "publishedAt": "2026-12-10T07:01:30Z",
           "viewCount": 8772,
           "likeCount": 215,
+          "commentCount": 11,
+          "durationSeconds": 60
+        },
+        {
+          "date": "2026-12-25",
+          "title": "자취생 방구석 분식집 오픈했어여",
+          "publishedAt": "2026-12-10T07:01:30Z",
+          "viewCount": 8863,
+          "likeCount": 218,
           "commentCount": 11,
           "durationSeconds": 60
         }
@@ -3621,8 +3646,8 @@
       "publishedAt": "2026-11-30T12:02:24Z",
       "durationSeconds": 1354,
       "isShort": false,
-      "likeRate": 1.6504965186622533,
-      "commentRate": 0.10729368793516722,
+      "likeRate": 1.649559699707226,
+      "commentRate": 0.10708467663845252,
       "dailyStats": [
         {
           "date": "2026-12-02",
@@ -3819,6 +3844,15 @@
           "publishedAt": "2026-11-30T12:02:24Z",
           "viewCount": 87610,
           "likeCount": 1446,
+          "commentCount": 94,
+          "durationSeconds": 1354
+        },
+        {
+          "date": "2026-12-25",
+          "title": "연말은 핑계고, 집순이 집밥 브이로그 | 크림 진짬뽕, 매운 등갈비찜, 마라샹궈, 딸기 요거트 롤케이크",
+          "publishedAt": "2026-11-30T12:02:24Z",
+          "viewCount": 87781,
+          "likeCount": 1448,
           "commentCount": 94,
           "durationSeconds": 1354
         }
@@ -6118,6 +6152,27 @@
       "thumbnailFeatures": null
     },
     {
+      "videoId": "luBT3q-AwNA",
+      "title": "연말 잼컨 꼭 해보세여",
+      "publishedAt": "2026-12-24T12:27:08Z",
+      "durationSeconds": 48,
+      "isShort": true,
+      "likeRate": 3.0213110331804693,
+      "commentRate": 0.1348799568384138,
+      "dailyStats": [
+        {
+          "date": "2026-12-25",
+          "title": "연말 잼컨 꼭 해보세여",
+          "publishedAt": "2026-12-24T12:27:08Z",
+          "viewCount": 3707,
+          "likeCount": 112,
+          "commentCount": 5,
+          "durationSeconds": 48
+        }
+      ],
+      "thumbnailFeatures": null
+    },
+    {
       "videoId": "ni06wM-l6d4",
       "title": "튀김계의 1황: 가지튀김🍆",
       "publishedAt": "2026-07-24T08:11:28Z",
@@ -7044,8 +7099,8 @@
       "publishedAt": "2026-12-15T07:31:02Z",
       "durationSeconds": 60,
       "isShort": true,
-      "likeRate": 2.323957163594533,
-      "commentRate": 0.01780285393443072,
+      "likeRate": 2.273325726323181,
+      "commentRate": 0.016300736040927386,
       "dailyStats": [
         {
           "date": "2026-12-16",
@@ -7125,6 +7180,15 @@
           "publishedAt": "2026-12-15T07:31:02Z",
           "viewCount": 73022,
           "likeCount": 1697,
+          "commentCount": 13,
+          "durationSeconds": 60
+        },
+        {
+          "date": "2026-12-25",
+          "title": "최애 라면 레시피 알랴드릴게여",
+          "publishedAt": "2026-12-15T07:31:02Z",
+          "viewCount": 79751,
+          "likeCount": 1813,
           "commentCount": 13,
           "durationSeconds": 60
         }
@@ -7419,8 +7483,8 @@
       "publishedAt": "2026-12-12T14:48:11Z",
       "durationSeconds": 1205,
       "isShort": false,
-      "likeRate": 1.8042071197411005,
-      "commentRate": 0.2204692556634304,
+      "likeRate": 1.7899547023726377,
+      "commentRate": 0.2175084309460619,
       "dailyStats": [
         {
           "date": "2026-12-13",
@@ -7518,6 +7582,15 @@
           "publishedAt": "2026-12-12T14:48:11Z",
           "viewCount": 49440,
           "likeCount": 892,
+          "commentCount": 109,
+          "durationSeconds": 1205
+        },
+        {
+          "date": "2026-12-25",
+          "title": "NO 배달, 붓기 가득하게 사는 자취생 집밥 브이로그 절망편",
+          "publishedAt": "2026-12-12T14:48:11Z",
+          "viewCount": 50113,
+          "likeCount": 897,
           "commentCount": 109,
           "durationSeconds": 1205
         }
