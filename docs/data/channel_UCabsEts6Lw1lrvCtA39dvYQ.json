@@ -1023,6 +1023,13 @@
       "subscriberCount": 89100,
       "totalViewCount": 16237980,
       "videoCount": 238
+    },
+    {
+      "date": "2026-12-28",
+      "title": "소수콩",
+      "subscriberCount": 89100,
+      "totalViewCount": 16246386,
+      "videoCount": 238
     }
   ],
   "videos": [
@@ -2142,8 +2149,8 @@
       "publishedAt": "2026-11-29T18:30:56Z",
       "durationSeconds": 30,
       "isShort": true,
-      "likeRate": 1.663641863278887,
-      "commentRate": 0.09074410163339383,
+      "likeRate": 1.6611295681063125,
+      "commentRate": 0.0906070673512534,
       "dailyStats": [
         {
           "date": "2026-11-30",
@@ -2375,6 +2382,15 @@
           "title": "아~~공부하기시러~~~",
           "publishedAt": "2026-11-29T18:30:56Z",
           "viewCount": 3306,
+          "likeCount": 55,
+          "commentCount": 3,
+          "durationSeconds": 30
+        },
+        {
+          "date": "2026-12-28",
+          "title": "아~~공부하기시러~~~",
+          "publishedAt": "2026-11-29T18:30:56Z",
+          "viewCount": 3311,
           "likeCount": 55,
           "commentCount": 3,
           "durationSeconds": 30
@@ -5136,8 +5152,8 @@
       "publishedAt": "2026-12-18T09:30:05Z",
       "durationSeconds": 943,
       "isShort": false,
-      "likeRate": 0.6162558294470353,
-      "commentRate": 0.2331778814123917,
+      "likeRate": 0.6057629338572363,
+      "commentRate": 0.22920759659463003,
       "dailyStats": [
         {
           "date": "2026-12-19",
@@ -5219,6 +5235,15 @@
           "likeCount": 37,
           "commentCount": 14,
           "durationSeconds": 943
+        },
+        {
+          "date": "2026-12-28",
+          "title": "(시험기간 브이로그 맞습니다) 소주 좋아하던 24학번이 화석이 되어... 따흑 [#36 대딩로그]",
+          "publishedAt": "2026-12-18T09:30:05Z",
+          "viewCount": 6108,
+          "likeCount": 37,
+          "commentCount": 14,
+          "durationSeconds": 943
         }
       ],
       "thumbnailFeatures": null
@@ -5229,8 +5254,8 @@
       "publishedAt": "2026-12-05T20:49:51Z",
       "durationSeconds": 51,
       "isShort": true,
-      "likeRate": 1.0560519902518277,
-      "commentRate": 0.027078256160303276,
+      "likeRate": 1.0537692515536343,
+      "commentRate": 0.027019724398811132,
       "dailyStats": [
         {
           "date": "2026-12-06",
@@ -5417,6 +5442,15 @@
           "title": "베이킹하다 죽을 뻔한 여성",
           "publishedAt": "2026-12-05T20:49:51Z",
           "viewCount": 3693,
+          "likeCount": 39,
+          "commentCount": 1,
+          "durationSeconds": 51
+        },
+        {
+          "date": "2026-12-28",
+          "title": "베이킹하다 죽을 뻔한 여성",
+          "publishedAt": "2026-12-05T20:49:51Z",
+          "viewCount": 3701,
           "likeCount": 39,
           "commentCount": 1,
           "durationSeconds": 51
@@ -6864,8 +6898,8 @@
       "publishedAt": "2026-12-09T23:14:45Z",
       "durationSeconds": 52,
       "isShort": true,
-      "likeRate": 1.5786877158362114,
-      "commentRate": 0.024666995559940803,
+      "likeRate": 1.5628815628815629,
+      "commentRate": 0.02442002442002442,
       "dailyStats": [
         {
           "date": "2026-12-10",
@@ -7016,6 +7050,15 @@
           "title": "소주가 맛있어지는 대학교 1학년이란 뭘까",
           "publishedAt": "2026-12-09T23:14:45Z",
           "viewCount": 4054,
+          "likeCount": 64,
+          "commentCount": 1,
+          "durationSeconds": 52
+        },
+        {
+          "date": "2026-12-28",
+          "title": "소주가 맛있어지는 대학교 1학년이란 뭘까",
+          "publishedAt": "2026-12-09T23:14:45Z",
+          "viewCount": 4095,
           "likeCount": 64,
           "commentCount": 1,
           "durationSeconds": 52
@@ -15969,8 +16012,8 @@
       "publishedAt": "2026-12-06T20:58:40Z",
       "durationSeconds": 37,
       "isShort": true,
-      "likeRate": 1.4593301435406698,
-      "commentRate": 0.04784688995215311,
+      "likeRate": 1.455499880696731,
+      "commentRate": 0.047721307563827246,
       "dailyStats": [
         {
           "date": "2026-12-07",
@@ -16148,6 +16191,15 @@
           "title": "씹프피의 우울한 하루",
           "publishedAt": "2026-12-06T20:58:40Z",
           "viewCount": 4180,
+          "likeCount": 61,
+          "commentCount": 2,
+          "durationSeconds": 37
+        },
+        {
+          "date": "2026-12-28",
+          "title": "씹프피의 우울한 하루",
+          "publishedAt": "2026-12-06T20:58:40Z",
+          "viewCount": 4191,
           "likeCount": 61,
           "commentCount": 2,
           "durationSeconds": 37
@@ -18135,8 +18187,8 @@
       "publishedAt": "2026-12-02T22:17:42Z",
       "durationSeconds": 56,
       "isShort": true,
-      "likeRate": 1.4693877551020407,
-      "commentRate": 0.05442176870748299,
+      "likeRate": 1.4673913043478262,
+      "commentRate": 0.05434782608695652,
       "dailyStats": [
         {
           "date": "2026-12-04",
@@ -18344,6 +18396,15 @@
           "likeCount": 54,
           "commentCount": 2,
           "durationSeconds": 56
+        },
+        {
+          "date": "2026-12-28",
+          "title": "빵은 대체 어떻게 굽는걸까.",
+          "publishedAt": "2026-12-02T22:17:42Z",
+          "viewCount": 3680,
+          "likeCount": 54,
+          "commentCount": 2,
+          "durationSeconds": 56
         }
       ],
       "thumbnailFeatures": null
@@ -18354,8 +18415,8 @@
       "publishedAt": "2026-12-08T21:00:33Z",
       "durationSeconds": 52,
       "isShort": true,
-      "likeRate": 1.80772391125719,
-      "commentRate": 0.054779512462339086,
+      "likeRate": 1.7993456924754636,
+      "commentRate": 0.05452562704471102,
       "dailyStats": [
         {
           "date": "2026-12-09",
@@ -18515,6 +18576,15 @@
           "title": "손바닥만한 빵에 9천원이라니🩷",
           "publishedAt": "2026-12-08T21:00:33Z",
           "viewCount": 3651,
+          "likeCount": 66,
+          "commentCount": 2,
+          "durationSeconds": 52
+        },
+        {
+          "date": "2026-12-28",
+          "title": "손바닥만한 빵에 9천원이라니🩷",
+          "publishedAt": "2026-12-08T21:00:33Z",
+          "viewCount": 3668,
           "likeCount": 66,
           "commentCount": 2,
           "durationSeconds": 52
@@ -20232,8 +20302,8 @@
       "publishedAt": "2026-12-22T10:05:48Z",
       "durationSeconds": 1038,
       "isShort": false,
-      "likeRate": 0.9787928221859705,
-      "commentRate": 0.2582925502990756,
+      "likeRate": 0.9588643061724295,
+      "commentRate": 0.2615084471379353,
       "dailyStats": [
         {
           "date": "2026-12-23",
@@ -20278,6 +20348,15 @@
           "viewCount": 22068,
           "likeCount": 216,
           "commentCount": 57,
+          "durationSeconds": 1038
+        },
+        {
+          "date": "2026-12-28",
+          "title": "💥성대 24학번이 말아주는🥵 새내기를 위한 대학생활/성균관대 무물보",
+          "publishedAt": "2026-12-22T10:05:48Z",
+          "viewCount": 24091,
+          "likeCount": 231,
+          "commentCount": 63,
           "durationSeconds": 1038
         }
       ],
@@ -20571,8 +20650,8 @@
       "publishedAt": "2026-12-12T22:15:58Z",
       "durationSeconds": 59,
       "isShort": true,
-      "likeRate": 1.8295543393275997,
-      "commentRate": 0.07818608287724785,
+      "likeRate": 1.8303086706995504,
+      "commentRate": 0.07755545214828603,
       "dailyStats": [
         {
           "date": "2026-12-13",
@@ -20697,6 +20776,15 @@
           "publishedAt": "2026-12-12T22:15:58Z",
           "viewCount": 6395,
           "likeCount": 117,
+          "commentCount": 5,
+          "durationSeconds": 59
+        },
+        {
+          "date": "2026-12-28",
+          "title": "성균관대 교환학생 종강 다와간다",
+          "publishedAt": "2026-12-12T22:15:58Z",
+          "viewCount": 6447,
+          "likeCount": 118,
           "commentCount": 5,
           "durationSeconds": 59
         }
@@ -21837,8 +21925,8 @@
       "publishedAt": "2026-11-28T22:05:41Z",
       "durationSeconds": 42,
       "isShort": true,
-      "likeRate": 3.0067895247332688,
-      "commentRate": 0.4849660523763337,
+      "likeRate": 3.0009680542110355,
+      "commentRate": 0.48402710551790895,
       "dailyStats": [
         {
           "date": "2026-11-29",
@@ -22079,6 +22167,15 @@
           "title": "크리스마스 한정 맥주!!!🩷🩷🩷🩷",
           "publishedAt": "2026-11-28T22:05:41Z",
           "viewCount": 1031,
+          "likeCount": 31,
+          "commentCount": 5,
+          "durationSeconds": 42
+        },
+        {
+          "date": "2026-12-28",
+          "title": "크리스마스 한정 맥주!!!🩷🩷🩷🩷",
+          "publishedAt": "2026-11-28T22:05:41Z",
+          "viewCount": 1033,
           "likeCount": 31,
           "commentCount": 5,
           "durationSeconds": 42
@@ -22908,8 +23005,8 @@
       "publishedAt": "2026-11-30T10:00:11Z",
       "durationSeconds": 1151,
       "isShort": false,
-      "likeRate": 0.6820517611884519,
-      "commentRate": 0.14014762216201065,
+      "likeRate": 0.6790066040368338,
+      "commentRate": 0.13952190493907543,
       "dailyStats": [
         {
           "date": "2026-12-02",
@@ -23132,6 +23229,15 @@
           "title": "[#35 대딩로그] 제가 대학교 3학년 기말고사를 친다네요.... 진짜 ㅁㅊ겟다;;;",
           "publishedAt": "2026-11-30T10:00:11Z",
           "viewCount": 10703,
+          "likeCount": 73,
+          "commentCount": 15,
+          "durationSeconds": 1151
+        },
+        {
+          "date": "2026-12-28",
+          "title": "[#35 대딩로그] 제가 대학교 3학년 기말고사를 친다네요.... 진짜 ㅁㅊ겟다;;;",
+          "publishedAt": "2026-11-30T10:00:11Z",
+          "viewCount": 10751,
           "likeCount": 73,
           "commentCount": 15,
           "durationSeconds": 1151
@@ -24642,8 +24748,8 @@
       "publishedAt": "2026-12-01T19:53:04Z",
       "durationSeconds": 38,
       "isShort": true,
-      "likeRate": 1.8518518518518516,
-      "commentRate": 0.0481000481000481,
+      "likeRate": 1.8491834774255522,
+      "commentRate": 0.04803073967339097,
       "dailyStats": [
         {
           "date": "2026-12-03",
@@ -24857,6 +24963,15 @@
           "title": "다들 수고햇다~~🩷🩷🩷",
           "publishedAt": "2026-12-01T19:53:04Z",
           "viewCount": 4158,
+          "likeCount": 77,
+          "commentCount": 2,
+          "durationSeconds": 38
+        },
+        {
+          "date": "2026-12-28",
+          "title": "다들 수고햇다~~🩷🩷🩷",
+          "publishedAt": "2026-12-01T19:53:04Z",
+          "viewCount": 4164,
           "likeCount": 77,
           "commentCount": 2,
           "durationSeconds": 38
@@ -31635,8 +31750,8 @@
       "publishedAt": "2026-12-17T21:05:18Z",
       "durationSeconds": 72,
       "isShort": true,
-      "likeRate": 1.8012866333095068,
-      "commentRate": 0.14295925661186562,
+      "likeRate": 1.7819559421916658,
+      "commentRate": 0.14031149151115474,
       "dailyStats": [
         {
           "date": "2026-12-18",
@@ -31725,6 +31840,15 @@
           "publishedAt": "2026-12-17T21:05:18Z",
           "viewCount": 6995,
           "likeCount": 126,
+          "commentCount": 10,
+          "durationSeconds": 72
+        },
+        {
+          "date": "2026-12-28",
+          "title": "성균관대 교환학생 종강 일상",
+          "publishedAt": "2026-12-17T21:05:18Z",
+          "viewCount": 7127,
+          "likeCount": 127,
           "commentCount": 10,
           "durationSeconds": 72
         }
