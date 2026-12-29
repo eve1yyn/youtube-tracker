@@ -1030,6 +1030,13 @@
       "subscriberCount": 8070,
       "totalViewCount": 2724633,
       "videoCount": 286
+    },
+    {
+      "date": "2026-12-29",
+      "title": "소소한 나의 미니멀라이프",
+      "subscriberCount": 8070,
+      "totalViewCount": 2724930,
+      "videoCount": 286
     }
   ],
   "videos": [
@@ -1039,7 +1046,7 @@
       "publishedAt": "2026-11-30T06:44:56Z",
       "durationSeconds": 41,
       "isShort": true,
-      "likeRate": 0.5767012687427913,
+      "likeRate": 0.5765350245027385,
       "commentRate": 0,
       "dailyStats": [
         {
@@ -1281,6 +1288,15 @@
           "title": "빈병 재사용 하기.",
           "publishedAt": "2026-11-30T06:44:56Z",
           "viewCount": 3468,
+          "likeCount": 20,
+          "commentCount": 0,
+          "durationSeconds": 41
+        },
+        {
+          "date": "2026-12-29",
+          "title": "빈병 재사용 하기.",
+          "publishedAt": "2026-11-30T06:44:56Z",
+          "viewCount": 3469,
           "likeCount": 20,
           "commentCount": 0,
           "durationSeconds": 41
@@ -1576,8 +1592,8 @@
       "publishedAt": "2026-12-16T08:23:20Z",
       "durationSeconds": 552,
       "isShort": false,
-      "likeRate": 0.9858203916272787,
-      "commentRate": 0.08102633355840648,
+      "likeRate": 0.9967672413793104,
+      "commentRate": 0.08081896551724138,
       "dailyStats": [
         {
           "date": "2026-12-16",
@@ -1693,6 +1709,15 @@
           "publishedAt": "2026-12-16T08:23:20Z",
           "viewCount": 7405,
           "likeCount": 73,
+          "commentCount": 6,
+          "durationSeconds": 552
+        },
+        {
+          "date": "2026-12-29",
+          "title": "(나래이션)3가지 소비를 줄이는 방법",
+          "publishedAt": "2026-12-16T08:23:20Z",
+          "viewCount": 7424,
+          "likeCount": 74,
           "commentCount": 6,
           "durationSeconds": 552
         }
@@ -1872,6 +1897,15 @@
         },
         {
           "date": "2026-12-28",
+          "title": "남대문 스카프리오",
+          "publishedAt": "2026-12-08T10:34:48Z",
+          "viewCount": 2448,
+          "likeCount": 27,
+          "commentCount": 0,
+          "durationSeconds": 33
+        },
+        {
+          "date": "2026-12-29",
           "title": "남대문 스카프리오",
           "publishedAt": "2026-12-08T10:34:48Z",
           "viewCount": 2448,
@@ -2161,8 +2195,8 @@
       "publishedAt": "2026-12-03T12:04:33Z",
       "durationSeconds": 34,
       "isShort": true,
-      "likeRate": 0.8149779735682819,
-      "commentRate": 0.46255506607929514,
+      "likeRate": 0.8121158911325724,
+      "commentRate": 0.46093064091308167,
       "dailyStats": [
         {
           "date": "2026-12-04",
@@ -2376,6 +2410,15 @@
           "title": "40대 영포티 금지 품목!",
           "publishedAt": "2026-12-03T12:04:33Z",
           "viewCount": 4540,
+          "likeCount": 37,
+          "commentCount": 21,
+          "durationSeconds": 34
+        },
+        {
+          "date": "2026-12-29",
+          "title": "40대 영포티 금지 품목!",
+          "publishedAt": "2026-12-03T12:04:33Z",
+          "viewCount": 4556,
           "likeCount": 37,
           "commentCount": 21,
           "durationSeconds": 34
@@ -2802,6 +2845,15 @@
         },
         {
           "date": "2026-12-28",
+          "title": "엄마들이 선택한 돈가스",
+          "publishedAt": "2026-12-14T04:27:21Z",
+          "viewCount": 1236,
+          "likeCount": 10,
+          "commentCount": 2,
+          "durationSeconds": 42
+        },
+        {
+          "date": "2026-12-29",
           "title": "엄마들이 선택한 돈가스",
           "publishedAt": "2026-12-14T04:27:21Z",
           "viewCount": 1236,
@@ -4792,7 +4844,7 @@
       "publishedAt": "2026-12-01T04:48:24Z",
       "durationSeconds": 49,
       "isShort": true,
-      "likeRate": 1.1061946902654867,
+      "likeRate": 1.1049723756906076,
       "commentRate": 0,
       "dailyStats": [
         {
@@ -5025,6 +5077,15 @@
           "title": "믿고 먹는 국산 간장(봄동비빔뱝)",
           "publishedAt": "2026-12-01T04:48:24Z",
           "viewCount": 904,
+          "likeCount": 10,
+          "commentCount": 0,
+          "durationSeconds": 49
+        },
+        {
+          "date": "2026-12-29",
+          "title": "믿고 먹는 국산 간장(봄동비빔뱝)",
+          "publishedAt": "2026-12-01T04:48:24Z",
+          "viewCount": 905,
           "likeCount": 10,
           "commentCount": 0,
           "durationSeconds": 49

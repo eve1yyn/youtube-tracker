@@ -1030,6 +1030,13 @@
       "subscriberCount": 8760,
       "totalViewCount": 1463367,
       "videoCount": 30
+    },
+    {
+      "date": "2026-12-29",
+      "title": "김곰돌자취일기",
+      "subscriberCount": 8750,
+      "totalViewCount": 1463391,
+      "videoCount": 30
     }
   ],
   "videos": [
@@ -2722,8 +2729,8 @@
       "publishedAt": "2026-12-08T07:45:43Z",
       "durationSeconds": 40,
       "isShort": true,
-      "likeRate": 1.2362637362637363,
-      "commentRate": 0.13736263736263737,
+      "likeRate": 1.2345679012345678,
+      "commentRate": 0.1371742112482853,
       "dailyStats": [
         {
           "date": "2026-12-08",
@@ -2904,6 +2911,15 @@
           "likeCount": 18,
           "commentCount": 2,
           "durationSeconds": 40
+        },
+        {
+          "date": "2026-12-29",
+          "title": "사쿠란보 2003년 vs 2026년… 여러분의 선택은?",
+          "publishedAt": "2026-12-08T07:45:43Z",
+          "viewCount": 1458,
+          "likeCount": 18,
+          "commentCount": 2,
+          "durationSeconds": 40
         }
       ],
       "thumbnailFeatures": null
@@ -3072,6 +3088,15 @@
         },
         {
           "date": "2026-12-28",
+          "title": "나랑 있는데 휴대폰만 볼 때",
+          "publishedAt": "2026-12-09T12:04:57Z",
+          "viewCount": 1629,
+          "likeCount": 18,
+          "commentCount": 2,
+          "durationSeconds": 11
+        },
+        {
+          "date": "2026-12-29",
           "title": "나랑 있는데 휴대폰만 볼 때",
           "publishedAt": "2026-12-09T12:04:57Z",
           "viewCount": 1629,
