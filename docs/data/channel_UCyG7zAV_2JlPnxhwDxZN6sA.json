@@ -1037,6 +1037,13 @@
       "subscriberCount": 2990000,
       "totalViewCount": 361051462,
       "videoCount": 233
+    },
+    {
+      "date": "2026-12-30",
+      "title": "지현꿍",
+      "subscriberCount": 2990000,
+      "totalViewCount": 361081434,
+      "videoCount": 233
     }
   ],
   "videos": [
@@ -3389,8 +3396,8 @@
       "publishedAt": "2026-12-17T15:15:34Z",
       "durationSeconds": 1354,
       "isShort": false,
-      "likeRate": 1.2456604004320917,
-      "commentRate": 0.06963740989598549,
+      "likeRate": 1.240061490652429,
+      "commentRate": 0.06876374035076119,
       "dailyStats": [
         {
           "date": "2026-12-18",
@@ -3498,6 +3505,15 @@
           "viewCount": 294382,
           "likeCount": 3667,
           "commentCount": 205,
+          "durationSeconds": 1354
+        },
+        {
+          "date": "2026-12-30",
+          "title": "☃️ 겨울 집밥 | 혼자서도 잘 먹고 잘 돌아다니는 자취생 일상 🚘 차에서 혼밥하는 초보운전의 장거리 출장, 성심당 털기, 행복했던 생일 주간",
+          "publishedAt": "2026-12-17T15:15:34Z",
+          "viewCount": 302485,
+          "likeCount": 3751,
+          "commentCount": 208,
           "durationSeconds": 1354
         }
       ],
