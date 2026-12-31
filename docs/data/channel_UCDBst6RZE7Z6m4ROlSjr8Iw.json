@@ -1044,6 +1044,13 @@
       "subscriberCount": 46900,
       "totalViewCount": 6813001,
       "videoCount": 134
+    },
+    {
+      "date": "2026-12-31",
+      "title": "에린남 Erinnam",
+      "subscriberCount": 47000,
+      "totalViewCount": 6813567,
+      "videoCount": 135
     }
   ],
   "videos": [
@@ -1325,6 +1332,27 @@
           "likeCount": 156,
           "commentCount": 18,
           "durationSeconds": 375
+        }
+      ],
+      "thumbnailFeatures": null
+    },
+    {
+      "videoId": "CWOqHax4qPs",
+      "title": "2027년을 준비하는 마음가짐 / 무료 달력 공유 / 구독자 이벤트",
+      "publishedAt": "2026-12-30T12:30:21Z",
+      "durationSeconds": 336,
+      "isShort": false,
+      "likeRate": 5.633074935400517,
+      "commentRate": 7.3643410852713185,
+      "dailyStats": [
+        {
+          "date": "2026-12-31",
+          "title": "2027년을 준비하는 마음가짐 / 무료 달력 공유 / 구독자 이벤트",
+          "publishedAt": "2026-12-30T12:30:21Z",
+          "viewCount": 3870,
+          "likeCount": 218,
+          "commentCount": 285,
+          "durationSeconds": 336
         }
       ],
       "thumbnailFeatures": null

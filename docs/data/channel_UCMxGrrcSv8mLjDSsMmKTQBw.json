@@ -1044,6 +1044,13 @@
       "subscriberCount": 8070,
       "totalViewCount": 2725221,
       "videoCount": 287
+    },
+    {
+      "date": "2026-12-31",
+      "title": "소소한 나의 미니멀라이프",
+      "subscriberCount": 8070,
+      "totalViewCount": 2732337,
+      "videoCount": 288
     }
   ],
   "videos": [
@@ -1608,8 +1615,8 @@
       "publishedAt": "2026-12-16T08:23:20Z",
       "durationSeconds": 552,
       "isShort": false,
-      "likeRate": 1.0182207931404073,
-      "commentRate": 0.08038585209003216,
+      "likeRate": 1.011579928124584,
+      "commentRate": 0.07986157327299348,
       "dailyStats": [
         {
           "date": "2026-12-16",
@@ -1745,6 +1752,15 @@
           "likeCount": 76,
           "commentCount": 6,
           "durationSeconds": 552
+        },
+        {
+          "date": "2026-12-31",
+          "title": "(나래이션)3가지 소비를 줄이는 방법",
+          "publishedAt": "2026-12-16T08:23:20Z",
+          "viewCount": 7513,
+          "likeCount": 76,
+          "commentCount": 6,
+          "durationSeconds": 552
         }
       ],
       "thumbnailFeatures": null
@@ -1755,7 +1771,7 @@
       "publishedAt": "2026-12-08T10:34:48Z",
       "durationSeconds": 33,
       "isShort": true,
-      "likeRate": 1.1020408163265307,
+      "likeRate": 1.0997963340122199,
       "commentRate": 0,
       "dailyStats": [
         {
@@ -1943,6 +1959,15 @@
           "title": "남대문 스카프리오",
           "publishedAt": "2026-12-08T10:34:48Z",
           "viewCount": 2450,
+          "likeCount": 27,
+          "commentCount": 0,
+          "durationSeconds": 33
+        },
+        {
+          "date": "2026-12-31",
+          "title": "남대문 스카프리오",
+          "publishedAt": "2026-12-08T10:34:48Z",
+          "viewCount": 2455,
           "likeCount": 27,
           "commentCount": 0,
           "durationSeconds": 33
@@ -2229,8 +2254,8 @@
       "publishedAt": "2026-12-03T12:04:33Z",
       "durationSeconds": 34,
       "isShort": true,
-      "likeRate": 0.8103372755146736,
-      "commentRate": 0.45992115637319314,
+      "likeRate": 0.8085664335664335,
+      "commentRate": 0.4589160839160839,
       "dailyStats": [
         {
           "date": "2026-12-04",
@@ -2462,6 +2487,15 @@
           "title": "40대 영포티 금지 품목!",
           "publishedAt": "2026-12-03T12:04:33Z",
           "viewCount": 4566,
+          "likeCount": 37,
+          "commentCount": 21,
+          "durationSeconds": 34
+        },
+        {
+          "date": "2026-12-31",
+          "title": "40대 영포티 금지 품목!",
+          "publishedAt": "2026-12-03T12:04:33Z",
+          "viewCount": 4576,
           "likeCount": 37,
           "commentCount": 21,
           "durationSeconds": 34
@@ -2766,8 +2800,8 @@
       "publishedAt": "2026-12-14T04:27:21Z",
       "durationSeconds": 42,
       "isShort": true,
-      "likeRate": 0.8084074373484237,
-      "commentRate": 0.16168148746968472,
+      "likeRate": 0.8071025020177561,
+      "commentRate": 0.16142050040355124,
       "dailyStats": [
         {
           "date": "2026-12-14",
@@ -2909,6 +2943,15 @@
           "title": "엄마들이 선택한 돈가스",
           "publishedAt": "2026-12-14T04:27:21Z",
           "viewCount": 1237,
+          "likeCount": 10,
+          "commentCount": 2,
+          "durationSeconds": 42
+        },
+        {
+          "date": "2026-12-31",
+          "title": "엄마들이 선택한 돈가스",
+          "publishedAt": "2026-12-14T04:27:21Z",
+          "viewCount": 1239,
           "likeCount": 10,
           "commentCount": 2,
           "durationSeconds": 42
@@ -5155,13 +5198,34 @@
       "thumbnailFeatures": null
     },
     {
+      "videoId": "l_2sE8wHajI",
+      "title": "100일의 거짓말/사토 히데오♡",
+      "publishedAt": "2026-12-30T10:30:35Z",
+      "durationSeconds": 27,
+      "isShort": true,
+      "likeRate": 1.5463917525773196,
+      "commentRate": 0,
+      "dailyStats": [
+        {
+          "date": "2026-12-31",
+          "title": "100일의 거짓말/사토 히데오♡",
+          "publishedAt": "2026-12-30T10:30:35Z",
+          "viewCount": 776,
+          "likeCount": 12,
+          "commentCount": 0,
+          "durationSeconds": 27
+        }
+      ],
+      "thumbnailFeatures": null
+    },
+    {
       "videoId": "lpDBAar9t-M",
-      "title": "물건이 없으면 살림이 편해진다.",
+      "title": "(나래이션)물건이 없으면 살림이 편해진다.",
       "publishedAt": "2026-12-29T23:52:40Z",
       "durationSeconds": 585,
       "isShort": false,
-      "likeRate": 1.8268812527185732,
-      "commentRate": 0.3044802087864289,
+      "likeRate": 1.1751801942964588,
+      "commentRate": 0.1880288310874334,
       "dailyStats": [
         {
           "date": "2026-12-30",
@@ -5170,6 +5234,15 @@
           "viewCount": 2299,
           "likeCount": 42,
           "commentCount": 7,
+          "durationSeconds": 585
+        },
+        {
+          "date": "2026-12-31",
+          "title": "(나래이션)물건이 없으면 살림이 편해진다.",
+          "publishedAt": "2026-12-29T23:52:40Z",
+          "viewCount": 6382,
+          "likeCount": 75,
+          "commentCount": 12,
           "durationSeconds": 585
         }
       ],
