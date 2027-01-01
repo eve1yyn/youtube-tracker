@@ -1051,6 +1051,13 @@
       "subscriberCount": 59900,
       "totalViewCount": 29268467,
       "videoCount": 792
+    },
+    {
+      "date": "2027-01-01",
+      "title": "상큼한 뿌미맘_MinimalTV",
+      "subscriberCount": 59900,
+      "totalViewCount": 29270157,
+      "videoCount": 792
     }
   ],
   "videos": [
@@ -3025,7 +3032,7 @@
       "publishedAt": "2026-12-27T13:18:11Z",
       "durationSeconds": 22,
       "isShort": true,
-      "likeRate": 1.040988939492518,
+      "likeRate": 0.9987515605493134,
       "commentRate": 0,
       "dailyStats": [
         {
@@ -3060,6 +3067,15 @@
           "title": "💗그대와 함께",
           "publishedAt": "2026-12-27T13:18:11Z",
           "viewCount": 1537,
+          "likeCount": 16,
+          "commentCount": 0,
+          "durationSeconds": 22
+        },
+        {
+          "date": "2027-01-01",
+          "title": "💗그대와 함께",
+          "publishedAt": "2026-12-27T13:18:11Z",
+          "viewCount": 1602,
           "likeCount": 16,
           "commentCount": 0,
           "durationSeconds": 22
@@ -5593,8 +5609,8 @@
       "publishedAt": "2026-12-15T11:02:43Z",
       "durationSeconds": 52,
       "isShort": true,
-      "likeRate": 2.3064250411861615,
-      "commentRate": 0.16474464579901155,
+      "likeRate": 2.2894521668029433,
+      "commentRate": 0.1635322976287817,
       "dailyStats": [
         {
           "date": "2026-12-16",
@@ -5736,6 +5752,15 @@
           "title": "💛설렘과 두근거림이 다가올 때",
           "publishedAt": "2026-12-15T11:02:43Z",
           "viewCount": 2428,
+          "likeCount": 56,
+          "commentCount": 4,
+          "durationSeconds": 52
+        },
+        {
+          "date": "2027-01-01",
+          "title": "💛설렘과 두근거림이 다가올 때",
+          "publishedAt": "2026-12-15T11:02:43Z",
+          "viewCount": 2446,
           "likeCount": 56,
           "commentCount": 4,
           "durationSeconds": 52

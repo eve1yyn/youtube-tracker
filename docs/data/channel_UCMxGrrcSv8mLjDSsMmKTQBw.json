@@ -1051,6 +1051,13 @@
       "subscriberCount": 8070,
       "totalViewCount": 2732337,
       "videoCount": 288
+    },
+    {
+      "date": "2027-01-01",
+      "title": "소소한 나의 미니멀라이프",
+      "subscriberCount": 8070,
+      "totalViewCount": 2733520,
+      "videoCount": 288
     }
   ],
   "videos": [
@@ -1615,8 +1622,8 @@
       "publishedAt": "2026-12-16T08:23:20Z",
       "durationSeconds": 552,
       "isShort": false,
-      "likeRate": 1.011579928124584,
-      "commentRate": 0.07986157327299348,
+      "likeRate": 1.0098325803879882,
+      "commentRate": 0.07972362476747276,
       "dailyStats": [
         {
           "date": "2026-12-16",
@@ -1761,6 +1768,15 @@
           "likeCount": 76,
           "commentCount": 6,
           "durationSeconds": 552
+        },
+        {
+          "date": "2027-01-01",
+          "title": "(나래이션)3가지 소비를 줄이는 방법",
+          "publishedAt": "2026-12-16T08:23:20Z",
+          "viewCount": 7526,
+          "likeCount": 76,
+          "commentCount": 6,
+          "durationSeconds": 552
         }
       ],
       "thumbnailFeatures": null
@@ -1771,7 +1787,7 @@
       "publishedAt": "2026-12-08T10:34:48Z",
       "durationSeconds": 33,
       "isShort": true,
-      "likeRate": 1.0997963340122199,
+      "likeRate": 1.098901098901099,
       "commentRate": 0,
       "dailyStats": [
         {
@@ -1968,6 +1984,15 @@
           "title": "남대문 스카프리오",
           "publishedAt": "2026-12-08T10:34:48Z",
           "viewCount": 2455,
+          "likeCount": 27,
+          "commentCount": 0,
+          "durationSeconds": 33
+        },
+        {
+          "date": "2027-01-01",
+          "title": "남대문 스카프리오",
+          "publishedAt": "2026-12-08T10:34:48Z",
+          "viewCount": 2457,
           "likeCount": 27,
           "commentCount": 0,
           "durationSeconds": 33
@@ -2254,8 +2279,8 @@
       "publishedAt": "2026-12-03T12:04:33Z",
       "durationSeconds": 34,
       "isShort": true,
-      "likeRate": 0.8085664335664335,
-      "commentRate": 0.4589160839160839,
+      "likeRate": 0.8073314422867118,
+      "commentRate": 0.458215142919485,
       "dailyStats": [
         {
           "date": "2026-12-04",
@@ -2496,6 +2521,15 @@
           "title": "40대 영포티 금지 품목!",
           "publishedAt": "2026-12-03T12:04:33Z",
           "viewCount": 4576,
+          "likeCount": 37,
+          "commentCount": 21,
+          "durationSeconds": 34
+        },
+        {
+          "date": "2027-01-01",
+          "title": "40대 영포티 금지 품목!",
+          "publishedAt": "2026-12-03T12:04:33Z",
+          "viewCount": 4583,
           "likeCount": 37,
           "commentCount": 21,
           "durationSeconds": 34
@@ -2800,8 +2834,8 @@
       "publishedAt": "2026-12-14T04:27:21Z",
       "durationSeconds": 42,
       "isShort": true,
-      "likeRate": 0.8071025020177561,
-      "commentRate": 0.16142050040355124,
+      "likeRate": 0.8064516129032258,
+      "commentRate": 0.16129032258064516,
       "dailyStats": [
         {
           "date": "2026-12-14",
@@ -2952,6 +2986,15 @@
           "title": "엄마들이 선택한 돈가스",
           "publishedAt": "2026-12-14T04:27:21Z",
           "viewCount": 1239,
+          "likeCount": 10,
+          "commentCount": 2,
+          "durationSeconds": 42
+        },
+        {
+          "date": "2027-01-01",
+          "title": "엄마들이 선택한 돈가스",
+          "publishedAt": "2026-12-14T04:27:21Z",
+          "viewCount": 1240,
           "likeCount": 10,
           "commentCount": 2,
           "durationSeconds": 42
@@ -5203,7 +5246,7 @@
       "publishedAt": "2026-12-30T10:30:35Z",
       "durationSeconds": 27,
       "isShort": true,
-      "likeRate": 1.5463917525773196,
+      "likeRate": 1.366742596810934,
       "commentRate": 0,
       "dailyStats": [
         {
@@ -5211,6 +5254,15 @@
           "title": "100일의 거짓말/사토 히데오♡",
           "publishedAt": "2026-12-30T10:30:35Z",
           "viewCount": 776,
+          "likeCount": 12,
+          "commentCount": 0,
+          "durationSeconds": 27
+        },
+        {
+          "date": "2027-01-01",
+          "title": "100일의 거짓말/사토 히데오♡",
+          "publishedAt": "2026-12-30T10:30:35Z",
+          "viewCount": 878,
           "likeCount": 12,
           "commentCount": 0,
           "durationSeconds": 27
@@ -5224,8 +5276,8 @@
       "publishedAt": "2026-12-29T23:52:40Z",
       "durationSeconds": 585,
       "isShort": false,
-      "likeRate": 1.1751801942964588,
-      "commentRate": 0.1880288310874334,
+      "likeRate": 1.1215975926685817,
+      "commentRate": 0.16413623307345096,
       "dailyStats": [
         {
           "date": "2026-12-30",
@@ -5242,6 +5294,15 @@
           "publishedAt": "2026-12-29T23:52:40Z",
           "viewCount": 6382,
           "likeCount": 75,
+          "commentCount": 12,
+          "durationSeconds": 585
+        },
+        {
+          "date": "2027-01-01",
+          "title": "(나래이션)물건이 없으면 살림이 편해진다.",
+          "publishedAt": "2026-12-29T23:52:40Z",
+          "viewCount": 7311,
+          "likeCount": 82,
           "commentCount": 12,
           "durationSeconds": 585
         }

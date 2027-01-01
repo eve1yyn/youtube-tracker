@@ -1051,6 +1051,13 @@
       "subscriberCount": 2990000,
       "totalViewCount": 361082445,
       "videoCount": 233
+    },
+    {
+      "date": "2027-01-01",
+      "title": "지현꿍",
+      "subscriberCount": 2990000,
+      "totalViewCount": 361113318,
+      "videoCount": 233
     }
   ],
   "videos": [
@@ -1720,8 +1727,8 @@
       "publishedAt": "2026-12-30T14:10:44Z",
       "durationSeconds": 106,
       "isShort": true,
-      "likeRate": 4.4272065083719605,
-      "commentRate": 0.2837952889982026,
+      "likeRate": 4.073779193205945,
+      "commentRate": 0.21231422505307856,
       "dailyStats": [
         {
           "date": "2026-12-31",
@@ -1730,6 +1737,15 @@
           "viewCount": 10571,
           "likeCount": 468,
           "commentCount": 30,
+          "durationSeconds": 106
+        },
+        {
+          "date": "2027-01-01",
+          "title": "☃️ 겨울이면 생각나는 몽글몽글 크림스튜 끓이고 집 꾸미는 일상 💭",
+          "publishedAt": "2026-12-30T14:10:44Z",
+          "viewCount": 15072,
+          "likeCount": 614,
+          "commentCount": 32,
           "durationSeconds": 106
         }
       ],
@@ -3424,8 +3440,8 @@
       "publishedAt": "2026-12-17T15:15:34Z",
       "durationSeconds": 1354,
       "isShort": false,
-      "likeRate": 1.2382332344769054,
-      "commentRate": 0.06873695046744353,
+      "likeRate": 1.2316616790245825,
+      "commentRate": 0.06798442076638139,
       "dailyStats": [
         {
           "date": "2026-12-18",
@@ -3551,6 +3567,15 @@
           "viewCount": 309877,
           "likeCount": 3837,
           "commentCount": 213,
+          "durationSeconds": 1354
+        },
+        {
+          "date": "2027-01-01",
+          "title": "☃️ 겨울 집밥 | 혼자서도 잘 먹고 잘 돌아다니는 자취생 일상 🚘 차에서 혼밥하는 초보운전의 장거리 출장, 성심당 털기, 행복했던 생일 주간",
+          "publishedAt": "2026-12-17T15:15:34Z",
+          "viewCount": 314778,
+          "likeCount": 3877,
+          "commentCount": 214,
           "durationSeconds": 1354
         }
       ],
