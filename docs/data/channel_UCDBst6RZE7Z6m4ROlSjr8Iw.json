@@ -1058,6 +1058,13 @@
       "subscriberCount": 47000,
       "totalViewCount": 6820730,
       "videoCount": 135
+    },
+    {
+      "date": "2027-01-02",
+      "title": "에린남 Erinnam",
+      "subscriberCount": 47000,
+      "totalViewCount": 6822967,
+      "videoCount": 135
     }
   ],
   "videos": [
@@ -1349,8 +1356,8 @@
       "publishedAt": "2026-12-30T12:30:21Z",
       "durationSeconds": 336,
       "isShort": false,
-      "likeRate": 6.182795698924731,
-      "commentRate": 9.946236559139784,
+      "likeRate": 6.0256410256410255,
+      "commentRate": 10.32051282051282,
       "dailyStats": [
         {
           "date": "2026-12-31",
@@ -1368,6 +1375,15 @@
           "viewCount": 5580,
           "likeCount": 345,
           "commentCount": 555,
+          "durationSeconds": 336
+        },
+        {
+          "date": "2027-01-02",
+          "title": "2027년을 준비하는 자세 / 달력 공유",
+          "publishedAt": "2026-12-30T12:30:21Z",
+          "viewCount": 6240,
+          "likeCount": 376,
+          "commentCount": 644,
           "durationSeconds": 336
         }
       ],

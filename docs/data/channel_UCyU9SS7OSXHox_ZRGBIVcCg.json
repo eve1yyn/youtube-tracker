@@ -1058,6 +1058,13 @@
       "subscriberCount": 17700,
       "totalViewCount": 2783123,
       "videoCount": 76
+    },
+    {
+      "date": "2027-01-02",
+      "title": "고초희 Daily Chohees",
+      "subscriberCount": 17700,
+      "totalViewCount": 2783972,
+      "videoCount": 76
     }
   ],
   "videos": [
@@ -1067,8 +1074,8 @@
       "publishedAt": "2026-12-06T00:00:39Z",
       "durationSeconds": 1680,
       "isShort": false,
-      "likeRate": 0.8246272126980191,
-      "commentRate": 0.285209411910593,
+      "likeRate": 0.8229372529644268,
+      "commentRate": 0.2825469367588933,
       "dailyStats": [
         {
           "date": "2026-12-06",
@@ -1302,6 +1309,15 @@
           "viewCount": 64514,
           "likeCount": 532,
           "commentCount": 184,
+          "durationSeconds": 1680
+        },
+        {
+          "date": "2027-01-02",
+          "title": "EP 62. 마케팅 고인물의 퇴사 브이로그 (내가 이걸 찍게 될 줄이야..) | 광고회사 퇴사 vlog",
+          "publishedAt": "2026-12-06T00:00:39Z",
+          "viewCount": 64768,
+          "likeCount": 533,
+          "commentCount": 183,
           "durationSeconds": 1680
         }
       ],

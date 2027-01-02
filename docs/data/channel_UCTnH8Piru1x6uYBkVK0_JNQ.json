@@ -1058,6 +1058,13 @@
       "subscriberCount": 10600,
       "totalViewCount": 8209415,
       "videoCount": 233
+    },
+    {
+      "date": "2027-01-02",
+      "title": "알밤로그",
+      "subscriberCount": 10700,
+      "totalViewCount": 8243155,
+      "videoCount": 233
     }
   ],
   "videos": [
@@ -1067,8 +1074,8 @@
       "publishedAt": "2026-12-26T11:06:11Z",
       "durationSeconds": 60,
       "isShort": true,
-      "likeRate": 1.160185157885426,
-      "commentRate": 0.03538048766105493,
+      "likeRate": 1.1529625322630968,
+      "commentRate": 0.03403579431034972,
       "dailyStats": [
         {
           "date": "2026-12-27",
@@ -1121,6 +1128,15 @@
           "publishedAt": "2026-12-26T11:06:11Z",
           "viewCount": 67834,
           "likeCount": 787,
+          "commentCount": 24,
+          "durationSeconds": 60
+        },
+        {
+          "date": "2027-01-02",
+          "title": "비싸도 10년 넘게 끊지 못한 백화점 명품 뷰티템 BEST 5 2탄❤️",
+          "publishedAt": "2026-12-26T11:06:11Z",
+          "viewCount": 70514,
+          "likeCount": 813,
           "commentCount": 24,
           "durationSeconds": 60
         }
@@ -2537,8 +2553,8 @@
       "publishedAt": "2026-12-19T11:00:46Z",
       "durationSeconds": 60,
       "isShort": true,
-      "likeRate": 0.9825693996126533,
-      "commentRate": 0.021304067140090383,
+      "likeRate": 0.979888827619428,
+      "commentRate": 0.020916126333403055,
       "dailyStats": [
         {
           "date": "2026-12-20",
@@ -2656,6 +2672,15 @@
           "likeCount": 1522,
           "commentCount": 33,
           "durationSeconds": 60
+        },
+        {
+          "date": "2027-01-02",
+          "title": "비싸도 10년 넘게 끊지 못한 백화점 1층 명품 뷰티템 5가지❤️",
+          "publishedAt": "2026-12-19T11:00:46Z",
+          "viewCount": 157773,
+          "likeCount": 1546,
+          "commentCount": 33,
+          "durationSeconds": 60
         }
       ],
       "thumbnailFeatures": null
@@ -2666,8 +2691,8 @@
       "publishedAt": "2026-12-23T11:01:09Z",
       "durationSeconds": 58,
       "isShort": true,
-      "likeRate": 1.1941291729823653,
-      "commentRate": 0.009242485858996636,
+      "likeRate": 1.1883320973266942,
+      "commentRate": 0.00882861885086697,
       "dailyStats": [
         {
           "date": "2026-12-24",
@@ -2747,6 +2772,15 @@
           "publishedAt": "2026-12-23T11:01:09Z",
           "viewCount": 54098,
           "likeCount": 646,
+          "commentCount": 5,
+          "durationSeconds": 58
+        },
+        {
+          "date": "2027-01-02",
+          "title": "2026년 별 기대 안 하고 샀다가 만족도 최고로 높았던 일상 뷰티템 BEST 3 ❤️",
+          "publishedAt": "2026-12-23T11:01:09Z",
+          "viewCount": 56634,
+          "likeCount": 673,
           "commentCount": 5,
           "durationSeconds": 58
         }
@@ -5291,8 +5325,8 @@
       "publishedAt": "2026-12-26T09:00:17Z",
       "durationSeconds": 519,
       "isShort": false,
-      "likeRate": 0.6761565836298933,
-      "commentRate": 0.498220640569395,
+      "likeRate": 0.6664328305857594,
+      "commentRate": 0.4910557699052964,
       "dailyStats": [
         {
           "date": "2026-12-27",
@@ -5344,6 +5378,15 @@
           "title": "혼자서도 재밌게 잘사는 30대 여자의 메리 솔로 크리스마스 브이로그",
           "publishedAt": "2026-12-26T09:00:17Z",
           "viewCount": 2810,
+          "likeCount": 19,
+          "commentCount": 14,
+          "durationSeconds": 519
+        },
+        {
+          "date": "2027-01-02",
+          "title": "혼자서도 재밌게 잘사는 30대 여자의 메리 솔로 크리스마스 브이로그",
+          "publishedAt": "2026-12-26T09:00:17Z",
+          "viewCount": 2851,
           "likeCount": 19,
           "commentCount": 14,
           "durationSeconds": 519
@@ -5621,8 +5664,8 @@
       "publishedAt": "2026-12-29T11:02:55Z",
       "durationSeconds": 59,
       "isShort": true,
-      "likeRate": 1.337043983302075,
-      "commentRate": 0.006049972775122512,
+      "likeRate": 1.3508852609795354,
+      "commentRate": 0.011496895838123708,
       "dailyStats": [
         {
           "date": "2026-12-30",
@@ -5650,6 +5693,15 @@
           "likeCount": 221,
           "commentCount": 1,
           "durationSeconds": 59
+        },
+        {
+          "date": "2027-01-02",
+          "title": "2026년 1년 동안 진짜 잘 쓴 샤워템 BEST 5❤️",
+          "publishedAt": "2026-12-29T11:02:55Z",
+          "viewCount": 17396,
+          "likeCount": 235,
+          "commentCount": 2,
+          "durationSeconds": 59
         }
       ],
       "thumbnailFeatures": null
@@ -5660,8 +5712,8 @@
       "publishedAt": "2026-12-03T11:00:40Z",
       "durationSeconds": 12,
       "isShort": true,
-      "likeRate": 0.38928326081978476,
-      "commentRate": 0.04579803068468056,
+      "likeRate": 0.38461538461538464,
+      "commentRate": 0.04524886877828054,
       "dailyStats": [
         {
           "date": "2026-12-04",
@@ -5911,6 +5963,15 @@
           "title": "나이보다 어려보이고애가 없고 사랑에 운이 없으면이번이 마지막 생이라는데",
           "publishedAt": "2026-12-03T11:00:40Z",
           "viewCount": 4367,
+          "likeCount": 17,
+          "commentCount": 2,
+          "durationSeconds": 12
+        },
+        {
+          "date": "2027-01-02",
+          "title": "나이보다 어려보이고애가 없고 사랑에 운이 없으면이번이 마지막 생이라는데",
+          "publishedAt": "2026-12-03T11:00:40Z",
+          "viewCount": 4420,
           "likeCount": 17,
           "commentCount": 2,
           "durationSeconds": 12
@@ -7175,8 +7236,8 @@
       "publishedAt": "2026-12-16T11:04:01Z",
       "durationSeconds": 49,
       "isShort": true,
-      "likeRate": 1.9439912996193582,
-      "commentRate": 0.013594344752582924,
+      "likeRate": 1.9176612578785033,
+      "commentRate": 0.013410218586562963,
       "dailyStats": [
         {
           "date": "2026-12-16",
@@ -7330,6 +7391,15 @@
           "likeCount": 143,
           "commentCount": 1,
           "durationSeconds": 49
+        },
+        {
+          "date": "2027-01-02",
+          "title": "2026년 1년 동안 제대로 효과 본 탈모 샴푸 BEST 3 🌱❤️",
+          "publishedAt": "2026-12-16T11:04:01Z",
+          "viewCount": 7457,
+          "likeCount": 143,
+          "commentCount": 1,
+          "durationSeconds": 49
         }
       ],
       "thumbnailFeatures": null
@@ -7340,8 +7410,8 @@
       "publishedAt": "2026-12-17T11:01:33Z",
       "durationSeconds": 57,
       "isShort": true,
-      "likeRate": 0.3978662579941646,
-      "commentRate": 0.06483746426571571,
+      "likeRate": 0.39593087104791636,
+      "commentRate": 0.06358013987630773,
       "dailyStats": [
         {
           "date": "2026-12-18",
@@ -7475,6 +7545,15 @@
           "publishedAt": "2026-12-17T11:01:33Z",
           "viewCount": 33931,
           "likeCount": 135,
+          "commentCount": 22,
+          "durationSeconds": 57
+        },
+        {
+          "date": "2027-01-02",
+          "title": "2026년에 사보고 제대로 망해버린 명품후회템 BEST 3 🎀",
+          "publishedAt": "2026-12-17T11:01:33Z",
+          "viewCount": 34602,
+          "likeCount": 137,
           "commentCount": 22,
           "durationSeconds": 57
         }
@@ -8327,8 +8406,8 @@
       "publishedAt": "2026-12-20T11:03:57Z",
       "durationSeconds": 60,
       "isShort": true,
-      "likeRate": 2.3360075507314773,
-      "commentRate": 0.05899008966493629,
+      "likeRate": 2.335357309668379,
+      "commentRate": 0.05838393274170948,
       "dailyStats": [
         {
           "date": "2026-12-21",
@@ -8437,6 +8516,15 @@
           "likeCount": 198,
           "commentCount": 5,
           "durationSeconds": 60
+        },
+        {
+          "date": "2027-01-02",
+          "title": "연말에 하얏트 기운받으러 그만 가고 집에서 이거 하세요. 진짜 운 좋아짐❤️",
+          "publishedAt": "2026-12-20T11:03:57Z",
+          "viewCount": 8564,
+          "likeCount": 200,
+          "commentCount": 5,
+          "durationSeconds": 60
         }
       ],
       "thumbnailFeatures": null
@@ -8447,8 +8535,8 @@
       "publishedAt": "2026-12-13T11:02:23Z",
       "durationSeconds": 50,
       "isShort": true,
-      "likeRate": 0.908986307674606,
-      "commentRate": 0.01917692632224907,
+      "likeRate": 0.9120396870826177,
+      "commentRate": 0.019080328181644724,
       "dailyStats": [
         {
           "date": "2026-12-13",
@@ -8618,6 +8706,15 @@
           "publishedAt": "2026-12-13T11:02:23Z",
           "viewCount": 26073,
           "likeCount": 237,
+          "commentCount": 5,
+          "durationSeconds": 50
+        },
+        {
+          "date": "2027-01-02",
+          "title": "양치 덕후의 충치, 입냄새 잡는 치약 추천 BEST 3 🪥❤️",
+          "publishedAt": "2026-12-13T11:02:23Z",
+          "viewCount": 26205,
+          "likeCount": 239,
           "commentCount": 5,
           "durationSeconds": 50
         }
@@ -10031,8 +10128,8 @@
       "publishedAt": "2026-12-11T11:00:46Z",
       "durationSeconds": 60,
       "isShort": true,
-      "likeRate": 0.6319385140905209,
-      "commentRate": 0.034158838599487616,
+      "likeRate": 0.6287437869068354,
+      "commentRate": 0.03398615064361273,
       "dailyStats": [
         {
           "date": "2026-12-11",
@@ -10219,6 +10316,15 @@
           "title": "2026년에 사서 가장 만족한 명품 아이템 BEST 3 🛍️❤️",
           "publishedAt": "2026-12-11T11:00:46Z",
           "viewCount": 23420,
+          "likeCount": 148,
+          "commentCount": 8,
+          "durationSeconds": 60
+        },
+        {
+          "date": "2027-01-02",
+          "title": "2026년에 사서 가장 만족한 명품 아이템 BEST 3 🛍️❤️",
+          "publishedAt": "2026-12-11T11:00:46Z",
+          "viewCount": 23539,
           "likeCount": 148,
           "commentCount": 8,
           "durationSeconds": 60
@@ -10850,8 +10956,8 @@
       "publishedAt": "2026-12-14T11:02:59Z",
       "durationSeconds": 53,
       "isShort": true,
-      "likeRate": 1.4509275572598197,
-      "commentRate": 0.09327391439527412,
+      "likeRate": 1.4552162328345972,
+      "commentRate": 0.09223201475712237,
       "dailyStats": [
         {
           "date": "2026-12-14",
@@ -11012,6 +11118,15 @@
           "publishedAt": "2026-12-14T11:02:59Z",
           "viewCount": 9649,
           "likeCount": 140,
+          "commentCount": 9,
+          "durationSeconds": 53
+        },
+        {
+          "date": "2027-01-02",
+          "title": "2026년 1년 동안 제일 잘 쓴 머릿결 좋아지는 헤어 에센스 BEST 3 🎀❤️",
+          "publishedAt": "2026-12-14T11:02:59Z",
+          "viewCount": 9758,
+          "likeCount": 142,
           "commentCount": 9,
           "durationSeconds": 53
         }
@@ -13202,8 +13317,8 @@
       "publishedAt": "2026-12-06T11:01:27Z",
       "durationSeconds": 56,
       "isShort": true,
-      "likeRate": 1.8004771680630305,
-      "commentRate": 0.019419630472174446,
+      "likeRate": 1.8014083738195317,
+      "commentRate": 0.019105846388995033,
       "dailyStats": [
         {
           "date": "2026-12-07",
@@ -13427,6 +13542,15 @@
           "publishedAt": "2026-12-06T11:01:27Z",
           "viewCount": 36046,
           "likeCount": 649,
+          "commentCount": 7,
+          "durationSeconds": 56
+        },
+        {
+          "date": "2027-01-02",
+          "title": "화장품에 수억 쓰고 알게 된 진짜 향 좋은 머스크 아이템 BEST 5 🫧🤍",
+          "publishedAt": "2026-12-06T11:01:27Z",
+          "viewCount": 36638,
+          "likeCount": 660,
           "commentCount": 7,
           "durationSeconds": 56
         }
@@ -14285,8 +14409,8 @@
       "publishedAt": "2026-12-04T09:00:03Z",
       "durationSeconds": 351,
       "isShort": false,
-      "likeRate": 0.6846709775580069,
-      "commentRate": 0.41841004184100417,
+      "likeRate": 0.6825938566552902,
+      "commentRate": 0.41714069017823285,
       "dailyStats": [
         {
           "date": "2026-12-05",
@@ -14527,6 +14651,15 @@
           "title": "체력은 없고 역마살은 있는 30대 억대연봉 여자의 일상 브이로그",
           "publishedAt": "2026-12-04T09:00:03Z",
           "viewCount": 2629,
+          "likeCount": 18,
+          "commentCount": 11,
+          "durationSeconds": 351
+        },
+        {
+          "date": "2027-01-02",
+          "title": "체력은 없고 역마살은 있는 30대 억대연봉 여자의 일상 브이로그",
+          "publishedAt": "2026-12-04T09:00:03Z",
+          "viewCount": 2637,
           "likeCount": 18,
           "commentCount": 11,
           "durationSeconds": 351
@@ -17756,8 +17889,8 @@
       "publishedAt": "2026-12-22T10:00:57Z",
       "durationSeconds": 46,
       "isShort": true,
-      "likeRate": 1.6325536062378168,
-      "commentRate": 0.04873294346978557,
+      "likeRate": 1.6202049082678103,
+      "commentRate": 0.04765308553728854,
       "dailyStats": [
         {
           "date": "2026-12-23",
@@ -17846,6 +17979,15 @@
           "publishedAt": "2026-12-22T10:00:57Z",
           "viewCount": 4104,
           "likeCount": 67,
+          "commentCount": 2,
+          "durationSeconds": 46
+        },
+        {
+          "date": "2027-01-02",
+          "title": "아무도 안 알려준 꿀팁❤️ 찐 올드머니 고급미 철철 넘치는 진짜 쉬운 고데기 스타일링",
+          "publishedAt": "2026-12-22T10:00:57Z",
+          "viewCount": 4197,
+          "likeCount": 68,
           "commentCount": 2,
           "durationSeconds": 46
         }
@@ -18140,8 +18282,8 @@
       "publishedAt": "2026-12-21T11:01:23Z",
       "durationSeconds": 52,
       "isShort": true,
-      "likeRate": 1.8269423810479821,
-      "commentRate": 0.04015257980325236,
+      "likeRate": 1.8386714116251484,
+      "commentRate": 0.039541320680110716,
       "dailyStats": [
         {
           "date": "2026-12-22",
@@ -18239,6 +18381,15 @@
           "publishedAt": "2026-12-21T11:01:23Z",
           "viewCount": 4981,
           "likeCount": 91,
+          "commentCount": 2,
+          "durationSeconds": 52
+        },
+        {
+          "date": "2027-01-02",
+          "title": "양치 덕후의 입냄새 관리 필수템 BEST 5 🪥❤️",
+          "publishedAt": "2026-12-21T11:01:23Z",
+          "viewCount": 5058,
+          "likeCount": 93,
           "commentCount": 2,
           "durationSeconds": 52
         }
@@ -18797,8 +18948,8 @@
       "publishedAt": "2026-12-05T11:01:19Z",
       "durationSeconds": 60,
       "isShort": true,
-      "likeRate": 0.8417125437918012,
-      "commentRate": 0.009099595068019472,
+      "likeRate": 0.8434029864031866,
+      "commentRate": 0.011126688474976077,
       "dailyStats": [
         {
           "date": "2026-12-06",
@@ -19033,6 +19184,15 @@
           "likeCount": 370,
           "commentCount": 4,
           "durationSeconds": 60
+        },
+        {
+          "date": "2027-01-02",
+          "title": "2026년 1년 동안 제일 잘 쓴 백화점 명품 화장품 BEST 5 🌷",
+          "publishedAt": "2026-12-05T11:01:19Z",
+          "viewCount": 44937,
+          "likeCount": 379,
+          "commentCount": 5,
+          "durationSeconds": 60
         }
       ],
       "thumbnailFeatures": null
@@ -19043,8 +19203,8 @@
       "publishedAt": "2026-12-27T11:03:12Z",
       "durationSeconds": 56,
       "isShort": true,
-      "likeRate": 0.9836300976450316,
-      "commentRate": 0.007179781734635267,
+      "likeRate": 0.9853603603603603,
+      "commentRate": 0.007038288288288288,
       "dailyStats": [
         {
           "date": "2026-12-28",
@@ -19088,6 +19248,15 @@
           "publishedAt": "2026-12-27T11:03:12Z",
           "viewCount": 13928,
           "likeCount": 137,
+          "commentCount": 1,
+          "durationSeconds": 56
+        },
+        {
+          "date": "2027-01-02",
+          "title": "대부분 모르는 화장품 효과 제대로 보는 사용법❤️",
+          "publishedAt": "2026-12-27T11:03:12Z",
+          "viewCount": 14208,
+          "likeCount": 140,
           "commentCount": 1,
           "durationSeconds": 56
         }
@@ -19382,8 +19551,8 @@
       "publishedAt": "2026-12-11T09:00:20Z",
       "durationSeconds": 494,
       "isShort": false,
-      "likeRate": 1.4084507042253522,
-      "commentRate": 1.3256006628003314,
+      "likeRate": 1.400329489291598,
+      "commentRate": 1.3179571663920924,
       "dailyStats": [
         {
           "date": "2026-12-11",
@@ -19570,6 +19739,15 @@
           "title": "🐥 vlog 📽️ 하고 싶은거 다 하면서 사는 30대 여자 일상 브이로그🎁 | 판교에 드디어 최애 카페 생김! | 스킨케어 최애템 소개 | 알밤이 판교 현백에서 뭘 자꾸 사요 |",
           "publishedAt": "2026-12-11T09:00:20Z",
           "viewCount": 1207,
+          "likeCount": 17,
+          "commentCount": 16,
+          "durationSeconds": 494
+        },
+        {
+          "date": "2027-01-02",
+          "title": "🐥 vlog 📽️ 하고 싶은거 다 하면서 사는 30대 여자 일상 브이로그🎁 | 판교에 드디어 최애 카페 생김! | 스킨케어 최애템 소개 | 알밤이 판교 현백에서 뭘 자꾸 사요 |",
+          "publishedAt": "2026-12-11T09:00:20Z",
+          "viewCount": 1214,
           "likeCount": 17,
           "commentCount": 16,
           "durationSeconds": 494
@@ -22634,8 +22812,8 @@
       "publishedAt": "2026-12-08T11:01:02Z",
       "durationSeconds": 60,
       "isShort": true,
-      "likeRate": 2.6303772033975705,
-      "commentRate": 0.03653301671385514,
+      "likeRate": 2.6532645114552205,
+      "commentRate": 0.03622204111201666,
       "dailyStats": [
         {
           "date": "2026-12-09",
@@ -22843,6 +23021,15 @@
           "likeCount": 288,
           "commentCount": 4,
           "durationSeconds": 60
+        },
+        {
+          "date": "2027-01-02",
+          "title": "2026년 1년 동안 잔머리 퐁퐁 나게 해준 두피 앰플 BEST 3 🌱❤️",
+          "publishedAt": "2026-12-08T11:01:02Z",
+          "viewCount": 11043,
+          "likeCount": 293,
+          "commentCount": 4,
+          "durationSeconds": 60
         }
       ],
       "thumbnailFeatures": null
@@ -22853,8 +23040,8 @@
       "publishedAt": "2026-12-12T11:01:02Z",
       "durationSeconds": 55,
       "isShort": true,
-      "likeRate": 2.5918541726003985,
-      "commentRate": 0.02848191398461977,
+      "likeRate": 2.577752871952928,
+      "commentRate": 0.02801905295601009,
       "dailyStats": [
         {
           "date": "2026-12-12",
@@ -23033,6 +23220,15 @@
           "publishedAt": "2026-12-12T11:01:02Z",
           "viewCount": 3511,
           "likeCount": 91,
+          "commentCount": 1,
+          "durationSeconds": 55
+        },
+        {
+          "date": "2027-01-02",
+          "title": "2026년 1년 동안 제일 효과 본 필수 영양제 BEST 3 💊❤️",
+          "publishedAt": "2026-12-12T11:01:02Z",
+          "viewCount": 3569,
+          "likeCount": 92,
           "commentCount": 1,
           "durationSeconds": 55
         }

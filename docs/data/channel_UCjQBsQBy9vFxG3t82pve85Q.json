@@ -1058,6 +1058,13 @@
       "subscriberCount": 36100,
       "totalViewCount": 4120481,
       "videoCount": 120
+    },
+    {
+      "date": "2027-01-02",
+      "title": "준희 JUNEHEE",
+      "subscriberCount": 36100,
+      "totalViewCount": 4121803,
+      "videoCount": 120
     }
   ],
   "videos": [
@@ -5393,8 +5400,8 @@
       "publishedAt": "2026-12-09T10:36:57Z",
       "durationSeconds": 53,
       "isShort": true,
-      "likeRate": 1.1618426416632694,
-      "commentRate": 0.040766408479412965,
+      "likeRate": 1.1849769029925687,
+      "commentRate": 0.04016870857601928,
       "dailyStats": [
         {
           "date": "2026-12-10",
@@ -5591,6 +5598,15 @@
           "publishedAt": "2026-12-09T10:36:57Z",
           "viewCount": 4906,
           "likeCount": 57,
+          "commentCount": 2,
+          "durationSeconds": 53
+        },
+        {
+          "date": "2027-01-02",
+          "title": "광희랑 준희랑. 🧡✌️✨ #성형후기 #성형",
+          "publishedAt": "2026-12-09T10:36:57Z",
+          "viewCount": 4979,
+          "likeCount": 59,
           "commentCount": 2,
           "durationSeconds": 53
         }

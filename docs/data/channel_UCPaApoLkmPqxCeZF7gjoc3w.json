@@ -1058,6 +1058,13 @@
       "subscriberCount": 2390000,
       "totalViewCount": 447904002,
       "videoCount": 336
+    },
+    {
+      "date": "2027-01-02",
+      "title": "planD플랜디",
+      "subscriberCount": 2390000,
+      "totalViewCount": 448170785,
+      "videoCount": 336
     }
   ],
   "videos": [
@@ -2159,8 +2166,8 @@
       "publishedAt": "2026-12-30T11:00:04Z",
       "durationSeconds": 2516,
       "isShort": false,
-      "likeRate": 1.9660636152303967,
-      "commentRate": 0.07695551970960784,
+      "likeRate": 1.8621670541429551,
+      "commentRate": 0.06810024747434429,
       "dailyStats": [
         {
           "date": "2026-12-31",
@@ -2178,6 +2185,15 @@
           "viewCount": 500289,
           "likeCount": 9836,
           "commentCount": 385,
+          "durationSeconds": 2516
+        },
+        {
+          "date": "2027-01-02",
+          "title": "로또4등 당첨금으로 경동시장에서 쇼핑하기.셀프 송년회. 트리파블로바, 호두과자 피자",
+          "publishedAt": "2026-12-30T11:00:04Z",
+          "viewCount": 613801,
+          "likeCount": 11430,
+          "commentCount": 418,
           "durationSeconds": 2516
         }
       ],
@@ -2753,8 +2769,8 @@
       "publishedAt": "2026-12-07T04:55:00Z",
       "durationSeconds": 55,
       "isShort": true,
-      "likeRate": 4.12353718094419,
-      "commentRate": 0.07064532972939767,
+      "likeRate": 4.1129217351388565,
+      "commentRate": 0.07038482136026318,
       "dailyStats": [
         {
           "date": "2026-12-07",
@@ -2978,6 +2994,15 @@
           "publishedAt": "2026-12-07T04:55:00Z",
           "viewCount": 65114,
           "likeCount": 2685,
+          "commentCount": 46,
+          "durationSeconds": 55
+        },
+        {
+          "date": "2027-01-02",
+          "title": "호빵 브런치 2종 만들기 🍔",
+          "publishedAt": "2026-12-07T04:55:00Z",
+          "viewCount": 65355,
+          "likeCount": 2688,
           "commentCount": 46,
           "durationSeconds": 55
         }
@@ -5102,8 +5127,8 @@
       "publishedAt": "2026-12-13T08:00:22Z",
       "durationSeconds": 1848,
       "isShort": false,
-      "likeRate": 1.2105462046920203,
-      "commentRate": 0.023106992188225966,
+      "likeRate": 1.2039341096077594,
+      "commentRate": 0.02291690538443109,
       "dailyStats": [
         {
           "date": "2026-12-13",
@@ -5274,6 +5299,15 @@
           "viewCount": 1614230,
           "likeCount": 19541,
           "commentCount": 373,
+          "durationSeconds": 1848
+        },
+        {
+          "date": "2027-01-02",
+          "title": "코스트코 갔다 20인분 밀프렙 만들기.아슬아슬 머랭롤케익 만드는 자취일상",
+          "publishedAt": "2026-12-13T08:00:22Z",
+          "viewCount": 1631983,
+          "likeCount": 19648,
+          "commentCount": 374,
           "durationSeconds": 1848
         }
       ],
